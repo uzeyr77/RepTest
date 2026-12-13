@@ -1,0 +1,12 @@
+{
+  "title": "Group Anagrams",
+  "function_name": "groupAnagrams",
+  "compare": "unordered_nested",
+  "cases": [
+    {"input": [["act", "pots", "tops", "cat", "stop", "hat"]], "expected": [["hat"], ["act", "cat"], ["stop", "pots", "tops"]]},
+    {"input": [["x"]], "expected": [["x"]]},
+    {"input": [[""]], "expected": [[""]]},
+    {"input": [["eat", "tea", "tan", "ate", "nat", "bat"]], "expected": [["bat"], ["nat", "tan"], ["ate", "eat", "tea"]]},
+    {"input": [["ab", "ba", "abc"]], "expected": [["ab", "ba"], ["abc"]]}
+  ]
+}

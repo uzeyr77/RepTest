@@ -1,0 +1,14 @@
+{
+  "title": "Valid Anagram",
+  "function_name": "isAnagram",
+  "compare": "exact",
+  "cases": [
+    {"input": ["racecar", "carrace"], "expected": true},
+    {"input": ["jar", "jam"], "expected": false},
+    {"input": ["anagram", "nagaram"], "expected": true},
+    {"input": ["rat", "car"], "expected": false},
+    {"input": ["a", "ab"], "expected": false},
+    {"input": ["aacc", "ccac"], "expected": false},
+    {"input": ["x", "x"], "expected": true}
+  ]
+}

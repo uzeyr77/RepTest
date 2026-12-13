@@ -1,0 +1,13 @@
+{
+  "title": "Reverse Linked List",
+  "function_name": "reverseList",
+  "compare": "exact",
+  "args": ["linked_list"],
+  "returns": "linked_list",
+  "cases": [
+    {"input": [[0, 1, 2, 3]], "expected": [3, 2, 1, 0]},
+    {"input": [[]], "expected": []},
+    {"input": [[1]], "expected": [1]},
+    {"input": [[1, 2]], "expected": [2, 1]}
+  ]
+}

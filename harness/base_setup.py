@@ -1,0 +1,34 @@
+"""The base setup: what NeetCode's Python editor provides without an import.
+
+Measured 2026-12-13 by printing globals() from inside a submission on NeetCode
+(Group Anagrams and Binary Tree Right Side View). Python 3.14.2. Keep this exactly
+in step with NeetCode: no wider, no narrower. A name NeetCode doesn't provide must
+fail here too (RepCount-notes/2026-12-13-harness-matches-neetcode.md).
+"""
+
+BASE_SETUP = """\
+from typing import Dict, List, Optional, Protocol, Set
+from collections import *
+from itertools import *
+from copy import deepcopy
+import ast, collections, heapq, math, re, sys, traceback
+"""
+
+# Added only for problems that use them, as NeetCode does. Defined as on LeetCode;
+# NeetCode's constructors are not yet confirmed (see the decision note).
+TREE_NODE = """\
+class TreeNode:
+    def __init__(self, val=0, left=None, right=None):
+        self.val = val
+        self.left = left
+        self.right = right
+"""
+
+LIST_NODE = """\
+class ListNode:
+    def __init__(self, val=0, next=None):
+        self.val = val
+        self.next = next
+"""
+
+CLASSES = {"TreeNode": TREE_NODE, "ListNode": LIST_NODE}

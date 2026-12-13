@@ -1,0 +1,12 @@
+{
+  "title": "Product of Array Except Self",
+  "function_name": "productExceptSelf",
+  "compare": "exact",
+  "cases": [
+    {"input": [[1, 2, 4, 6]], "expected": [48, 24, 12, 8]},
+    {"input": [[-1, 0, 1, 2, 3]], "expected": [0, -6, 0, 0, 0]},
+    {"input": [[1, 2, 3, 4]], "expected": [24, 12, 8, 6]},
+    {"input": [[0, 0]], "expected": [0, 0]},
+    {"input": [[2, 3]], "expected": [3, 2]}
+  ]
+}
