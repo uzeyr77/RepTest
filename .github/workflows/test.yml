@@ -1,0 +1,51 @@
+# The central RepCount test workflow. Each user's sync repo calls it with a short
+# caller file (see README). It tests every submission a push added, shows a summary
+# on the run, and, when results_url is set, reports each result to RepCount.
+name: RepCount tests
+
+on:
+  workflow_call:
+    inputs:
+      results_url:
+        description: RepCount's test results endpoint. Empty runs the tests without reporting.
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+  id-token: write   # the OIDC token that proves which repo a result came from
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out the sync repo
+        uses: actions/checkout@v4
+        with:
+          path: sync
+          fetch-depth: 0   # full history, so each pushed commit's files can be listed
+
+      - name: Check out the harness
+        uses: actions/checkout@v4
+        with:
+          repository: uzeyr77/RepTest
+          ref: main
+          path: reptest
+
+      - name: Set up Python (as on NeetCode)
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+
+      - name: Test new submissions
+        working-directory: reptest
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+          RESULTS_URL: ${{ inputs.results_url }}
+        run: >
+          python -m harness.workflow
+          --repo "$GITHUB_WORKSPACE/sync"
+          --before "$BEFORE" --after "$AFTER"
+          --results-url "$RESULTS_URL"

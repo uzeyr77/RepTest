@@ -50,3 +50,32 @@ python -m harness.run "path/to/<neetcode-slug>/submission-3.py"
 2. Add a correct solution, written as on NeetCode (no imports needed), to
    `tests/reference/<neetcode-slug>.py`.
 3. `python -m pytest`. Every test file must pass with its reference solution.
+
+## Use it from a sync repo
+
+Add this file to the sync repo as `.github/workflows/repcount.yml`:
+
+```yaml
+name: RepCount tests
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  test:
+    uses: uzeyr77/RepTest/.github/workflows/test.yml@main
+    permissions:
+      contents: read
+      id-token: write
+    with:
+      results_url: ""   # RepCount's results endpoint; empty runs the tests without reporting
+```
+
+Each push then runs `harness/workflow.py`. It tests every submission the push added,
+one commit at a time, and writes a summary table on the run. With `results_url` set,
+it POSTs `{"commit_sha", "passed", "reason"}` for each passed or failed submission,
+with a GitHub OIDC token (audience `repcount`) that proves which repo it came from.
+The run shows ✗ only when something was our fault, not when a submission failed.
+
+If the sync repo is ever recreated with NeetCode's "start fresh" option, add the file again.
