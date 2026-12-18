@@ -31,4 +31,28 @@ class ListNode:
         self.next = next
 """
 
-CLASSES = {"TreeNode": TREE_NODE, "ListNode": LIST_NODE}
+# Copy List with Random Pointer and Clone Graph both call their class Node.
+RANDOM_NODE = """\
+class Node:
+    def __init__(self, x: int, next: 'Node' = None, random: 'Node' = None):
+        self.val = int(x)
+        self.next = next
+        self.random = random
+"""
+
+GRAPH_NODE = """\
+class Node:
+    def __init__(self, val = 0, neighbors = None):
+        self.val = val
+        self.neighbors = neighbors if neighbors is not None else []
+"""
+
+INTERVAL = """\
+class Interval(object):
+    def __init__(self, start, end):
+        self.start = start
+        self.end = end
+"""
+
+CLASSES = {"TreeNode": TREE_NODE, "ListNode": LIST_NODE, "RandomNode": RANDOM_NODE,
+           "GraphNode": GRAPH_NODE, "Interval": INTERVAL}

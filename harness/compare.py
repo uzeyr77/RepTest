@@ -8,13 +8,24 @@ A test file names one mode in "compare":
 - float:            numbers within 1e-5 (Find Median), also inside lists
 - in_place:         the method returns nothing; the first argument after the call
                     must equal expected (Rotate Image)
+
+Problems with more than one right answer are checked against their input instead:
+
+- course_order:     any order that takes every course after its prerequisites, or []
+                    exactly when expected is [] (Course Schedule II)
+- alien_order:      any letter order consistent with the sorted words, using every
+                    letter once, or "" exactly when expected is "" (Foreign Dictionary)
+- palindrome:       a palindromic substring of s as long as expected (Longest
+                    Palindromic Substring)
 """
 
 import json
+from collections import defaultdict
 from typing import Any
 
 FLOAT_TOLERANCE = 1e-5
-MODES = ("exact", "unordered", "unordered_nested", "float", "in_place")
+CHECKERS = ("course_order", "alien_order", "palindrome")
+MODES = ("exact", "unordered", "unordered_nested", "float", "in_place", *CHECKERS)
 
 
 def normalise(value: Any) -> Any:
@@ -44,8 +55,47 @@ def _close(a: Any, b: Any) -> bool:
     return a == b
 
 
-def matches(mode: str, got: Any, expected: Any) -> bool:
+def course_order(got: Any, expected: Any, inputs: list) -> bool:
+    num_courses, prerequisites = inputs[0], inputs[1]
+    if expected == []:
+        return got == []
+    if not isinstance(got, list) or sorted(got) != list(range(num_courses)):
+        return False
+    position = {course: i for i, course in enumerate(got)}
+    return all(position[before] < position[course] for course, before in prerequisites)
+
+
+def alien_order(got: Any, expected: Any, inputs: list) -> bool:
+    words = inputs[0]
+    if expected == "":
+        return got == ""
+    letters = {c for w in words for c in w}
+    if not isinstance(got, str) or len(got) != len(letters) or set(got) != letters:
+        return False
+    rank = {c: i for i, c in enumerate(got)}
+    for a, b in zip(words, words[1:]):
+        for x, y in zip(a, b):
+            if x != y:
+                if rank[x] > rank[y]:
+                    return False
+                break
+    return True
+
+
+def palindrome(got: Any, expected: Any, inputs: list) -> bool:
+    s = inputs[0]
+    return (isinstance(got, str) and len(got) == len(expected) and got == got[::-1]
+            and got in s)
+
+
+_CHECK = {"course_order": course_order, "alien_order": alien_order, "palindrome": palindrome}
+
+
+def matches(mode: str, got: Any, expected: Any, inputs: list | None = None) -> bool:
+    """`inputs`, the case's original arguments, is needed only by the checkers."""
     got, expected = normalise(got), normalise(expected)
+    if mode in _CHECK:
+        return _CHECK[mode](got, expected, inputs or [])
     if mode in ("exact", "in_place"):
         return got == expected
     if mode == "unordered":

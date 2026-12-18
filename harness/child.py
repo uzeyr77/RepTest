@@ -23,7 +23,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # -I leaves the re
 from harness import problem as problem_file  # noqa: E402
 from harness.base_setup import BASE_SETUP, CLASSES  # noqa: E402
 from harness.compare import matches  # noqa: E402
-from harness.structures import KINDS, StructureCycle  # noqa: E402
+from harness.structures import KINDS, StructureCycle, find_in_tree  # noqa: E402
 
 RECURSION_LIMIT = 100_000  # deep recursion on trees and DFS is normal in solutions
 SHOW = 300  # longest repr kept in a result
@@ -46,9 +46,125 @@ def crash_detail(e: BaseException) -> str:
     return f"{type(e).__name__}: {e}"[:SHOW]
 
 
+class Fail(Exception):
+    """Stops the run with a result (failed or error) from deep inside a case."""
+
+    def __init__(self, result: dict):
+        self.result = result
+
+
 def to_json_side(kind: str | None, value):
-    """Turn a tree or linked list back into its JSON form; plain values pass through."""
-    return KINDS[kind][2](value) if kind else value
+    """Turn a returned structure back into its JSON form; plain values pass through."""
+    return KINDS[kind].back(value) if kind else value
+
+
+def build_args(spec: dict, case: dict, ns: dict, i: int) -> list:
+    """The case's arguments as the submission gets them: a deep copy, with every
+    structure built from the submission's own classes."""
+    try:
+        args = copy.deepcopy(case["input"])
+        kinds = spec["args"]
+        for j, kind in enumerate(kinds):
+            if kind and kind != "node_in_tree":
+                k = KINDS[kind]
+                args[j] = k.build(args[j], ns[k.class_name])
+        for j, kind in enumerate(kinds):   # after the tree they point into is built
+            if kind == "node_in_tree":
+                args[j] = find_in_tree(args[0], args[j])
+        return args
+    except Exception as e:  # our test data is wrong, not the submission
+        raise Fail(error("bad_test_case", f"case {i}: {crash_detail(e)}"))
+
+
+def node_ids(kind: str, value) -> set[int]:
+    return {id(n) for n in KINDS[kind].nodes(value)}
+
+
+def call(fn, i: int, *args):
+    try:
+        return fn(*args)
+    except BaseException as e:
+        raise Fail(failed("crashed", i, detail=crash_detail(e)))
+
+
+def compare(spec: dict, case: dict, i: int, got, expected=None, **where) -> None:
+    expected = case["expected"] if expected is None and not where else expected
+    try:
+        ok = matches(spec["compare"], got, expected, case["input"])
+    except Exception as e:  # returned something of the wrong shape
+        raise Fail(failed("wrong_answer", i, detail=f"unexpected return value: {crash_detail(e)}", **where))
+    if not ok:
+        raise Fail(failed("wrong_answer", i, input=short(case["input"]), expected=short(expected),
+                          got=short(got), **where))
+
+
+def returned(spec: dict, output, i: int):
+    """The return value in JSON form; a cycle or a bad shape is a wrong answer."""
+    try:
+        return to_json_side(spec["returns"], output)
+    except StructureCycle as e:
+        raise Fail(failed("wrong_answer", i, detail=f"returned {e} has a cycle"))
+    except Exception as e:
+        raise Fail(failed("wrong_answer", i, detail=f"unexpected return value: {crash_detail(e)}"))
+
+
+# --- the three modes ---------------------------------------------------------------
+
+def run_calls(spec: dict, Cls: type, ns: dict) -> None:
+    """One method call per case (most problems)."""
+    name = spec["function_name"]
+    arg_kinds = spec["args"]
+    for i, case in enumerate(spec["cases"]):
+        args = build_args(spec, case, ns, i)
+        given = node_ids(arg_kinds[0], args[0]) if spec["fresh_copy"] else set()
+        output = call(getattr(Cls(), name), i, *args)
+        if spec["compare"] == "in_place":
+            try:
+                got = to_json_side(arg_kinds[0] if arg_kinds else None, args[0])
+            except StructureCycle as e:
+                raise Fail(failed("wrong_answer", i, detail=f"left the {e} with a cycle"))
+        else:
+            got = returned(spec, output, i)
+            if given:
+                try:
+                    shared = node_ids(spec["returns"], output) & given
+                except StructureCycle as e:
+                    raise Fail(failed("wrong_answer", i, detail=f"returned {e} has a cycle"))
+                if shared:
+                    raise Fail(failed("wrong_answer", i, detail="returned nodes of the input, not a copy"))
+        compare(spec, case, i, got)
+
+
+def run_design(spec: dict, Cls: type, ns: dict) -> None:
+    """A sequence of operations on one object per case (LRU Cache, Min Stack…)."""
+    for i, case in enumerate(spec["cases"]):
+        ops, op_args = copy.deepcopy(case["input"])
+        obj = call(Cls, i, *op_args[0])
+        for k in range(1, len(ops)):
+            method = getattr(obj, ops[k], None)
+            if not callable(method):
+                raise Fail(failed("missing_method", detail=f"{spec['class_name']} has no method {ops[k]}"))
+            got = call(method, i, *op_args[k])
+            expected = case["expected"][k]
+            if expected is None:       # a method that returns nothing: not compared
+                continue
+            compare(spec, case, i, got, expected, operation=k, call=f"{ops[k]}{tuple(op_args[k])!r}")
+
+
+def run_roundtrip(spec: dict, Cls: type, ns: dict) -> None:
+    """Encode then decode, on separate objects, so nothing is carried over in state."""
+    encoder, decoder = spec["methods"]
+    for i, case in enumerate(spec["cases"]):
+        args = build_args(spec, case, ns, i)
+        middle = call(getattr(call(Cls, i), encoder), i, *args)
+        if not isinstance(middle, str):
+            raise Fail(failed("wrong_answer", i, detail=f"{encoder} must return a string, "
+                                                       f"got {type(middle).__name__}"))
+        output = call(getattr(call(Cls, i), decoder), i, middle)
+        compare(spec, case, i, returned(spec, output, i))
+
+
+MODES = {"call": run_calls, "design": run_design, "roundtrip": run_roundtrip}
 
 
 def run_submission(submission: Path, problem_path: Path) -> dict:
@@ -64,8 +180,8 @@ def run_submission(submission: Path, problem_path: Path) -> dict:
     # The submission's own namespace: the base setup, then any node classes, then the code.
     ns: dict = {"__name__": "solution"}
     exec(compile(BASE_SETUP, "<base setup>", "exec"), ns)
-    for name in problem_file.classes_needed(spec):
-        exec(compile(CLASSES[name], f"<{name}>", "exec"), ns)
+    for key in problem_file.classes_needed(spec):
+        exec(compile(CLASSES[key], f"<{key}>", "exec"), ns)
 
     try:
         code = compile(source, submission.name, "exec")
@@ -80,42 +196,18 @@ def run_submission(submission: Path, problem_path: Path) -> dict:
         except BaseException as e:  # SystemExit from exit() counts too
             return failed("crashed", detail=crash_detail(e))
 
-        Solution = ns.get("Solution")
-        if not isinstance(Solution, type):
-            return failed("missing_solution", detail="no class Solution")
-        name = spec["function_name"]
-        if not callable(getattr(Solution, name, None)):
-            return failed("missing_method", detail=f"Solution has no method {name}")
-
-        arg_kinds = spec["args"]
-        for i, case in enumerate(spec["cases"]):
-            try:
-                args = copy.deepcopy(case["input"])
-                for j, kind in enumerate(arg_kinds):
-                    if kind:
-                        cls_name, build, _ = KINDS[kind]
-                        args[j] = build(args[j], ns[cls_name])
-            except Exception as e:  # our test data is wrong, not the submission
-                return error("bad_test_case", f"case {i}: {crash_detail(e)}")
-
-            try:
-                output = getattr(Solution(), name)(*args)
-            except BaseException as e:
-                return failed("crashed", i, detail=crash_detail(e))
-
-            try:
-                if spec["compare"] == "in_place":
-                    got = to_json_side(arg_kinds[0] if arg_kinds else None, args[0])
-                else:
-                    got = to_json_side(spec["returns"], output)
-                ok = matches(spec["compare"], got, case["expected"])
-            except StructureCycle as e:
-                return failed("wrong_answer", i, detail=f"returned {e} has a cycle")
-            except Exception as e:  # returned something of the wrong shape
-                return failed("wrong_answer", i, detail=f"unexpected return value: {crash_detail(e)}")
-            if not ok:
-                return failed("wrong_answer", i, input=short(case["input"]),
-                              expected=short(case["expected"]), got=short(got))
+        class_name = spec["class_name"]
+        Cls = ns.get(class_name)
+        if not isinstance(Cls, type):
+            return failed("missing_solution", detail=f"no class {class_name}")
+        needed = {"call": [spec["function_name"]], "design": [], "roundtrip": spec.get("methods", [])}[spec["mode"]]
+        for name in needed:
+            if not callable(getattr(Cls, name, None)):
+                return failed("missing_method", detail=f"{class_name} has no method {name}")
+        try:
+            MODES[spec["mode"]](spec, Cls, ns)
+        except Fail as f:
+            return f.result
 
     return {"status": "passed", "cases": len(spec["cases"])}
 

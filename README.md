@@ -44,9 +44,20 @@ python -m harness.run "path/to/<neetcode-slug>/submission-3.py"
    }
    ```
    - `input` is the list of positional arguments.
-   - `compare`: `exact` (default), `unordered`, `unordered_nested`, `float`, `in_place`.
-   - `args` / `returns`: `null`, `"tree"` (LeetCode level order, `[1, null, 2]`) or
-     `"linked_list"` (`[1, 2, 3]`). Omit for plain values.
+   - `compare`: `exact` (default), `unordered`, `unordered_nested`, `float`, `in_place`, or a
+     checker for problems with more than one right answer: `course_order`, `alien_order`,
+     `palindrome` (`harness/compare.py`).
+   - `args` / `returns`: `null` for plain values, or a kind (`harness/structures.py`): `tree`,
+     `linked_list`, `linked_list_cycle` (`[values, pos]`), `linked_lists`, `random_list`
+     (`[[val, random_index], ...]`), `graph` (adjacency list), `intervals`, `node_in_tree`
+     (argument only: a value in the first argument's tree) and `node_val` (return only).
+   - `fresh_copy: true`: the return must share no node with the first argument (Clone Graph,
+     Copy List with Random Pointer).
+   - `mode: "design"` for classes (LRU Cache): `function_name` is the class, each `input` is
+     `[operations, arguments]` as on LeetCode, `expected` has one value per operation (`null`
+     is not compared).
+   - `mode: "roundtrip"` with `methods: [encoder, decoder]` (and `class_name` if it isn't
+     `Solution`): the encoder must return a string, decoding it must give back `expected`.
 2. Add a correct solution, written as on NeetCode (no imports needed), to
    `tests/reference/<neetcode-slug>.py`.
 3. `python -m pytest`. Every test file must pass with its reference solution.
