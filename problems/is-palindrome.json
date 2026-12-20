@@ -1,0 +1,118 @@
+{
+ "title": "Valid Palindrome",
+ "function_name": "isPalindrome",
+ "compare": "exact",
+ "cases": [
+  {
+   "input": [
+    "A man, a plan, a canal: Panama"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "race a car"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    " "
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    ""
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "a"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "Madam"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "No 'x' in Nixon"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "Mr. Owl ate my metal worm"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "Was it a car or a cat I saw?"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "Madam, I'm Adam"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "Never odd or even"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "Do geese see God?"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "Step on no pets"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "12321"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "hello"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "ab"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "Was it a car or a cat I saw?"
+   ],
+   "expected": true,
+   "id": "neetcode-example-1"
+  },
+  {
+   "input": [
+    "tab a cat"
+   ],
+   "expected": false,
+   "id": "neetcode-example-2"
+  }
+ ],
+ "source": "neetcode-150-tests (leetcode-py cases plus neetcode.io's worked examples)"
+}

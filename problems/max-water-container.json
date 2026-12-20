@@ -1,0 +1,182 @@
+{
+ "title": "Container With Most Water",
+ "function_name": "maxArea",
+ "compare": "exact",
+ "cases": [
+  {
+   "input": [
+    [
+     1,
+     8,
+     6,
+     2,
+     5,
+     4,
+     8,
+     3,
+     7
+    ]
+   ],
+   "expected": 49
+  },
+  {
+   "input": [
+    [
+     1,
+     1
+    ]
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    [
+     1,
+     2,
+     1
+    ]
+   ],
+   "expected": 2
+  },
+  {
+   "input": [
+    [
+     2,
+     1
+    ]
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    [
+     1,
+     2,
+     4,
+     3
+    ]
+   ],
+   "expected": 4
+  },
+  {
+   "input": [
+    [
+     1,
+     3,
+     2,
+     5,
+     25,
+     24,
+     5
+    ]
+   ],
+   "expected": 24
+  },
+  {
+   "input": [
+    [
+     2,
+     3,
+     4,
+     5,
+     18,
+     17,
+     6
+    ]
+   ],
+   "expected": 17
+  },
+  {
+   "input": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   "expected": 6
+  },
+  {
+   "input": [
+    [
+     5,
+     4,
+     3,
+     2,
+     1
+    ]
+   ],
+   "expected": 6
+  },
+  {
+   "input": [
+    [
+     0,
+     2
+    ]
+   ],
+   "expected": 0
+  },
+  {
+   "input": [
+    [
+     3,
+     9,
+     3,
+     4,
+     7,
+     2,
+     12,
+     6
+    ]
+   ],
+   "expected": 45
+  },
+  {
+   "input": [
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     2
+    ]
+   ],
+   "expected": 8
+  },
+  {
+   "input": [
+    [
+     1,
+     7,
+     2,
+     5,
+     4,
+     7,
+     3,
+     6
+    ]
+   ],
+   "expected": 36,
+   "id": "neetcode-example-1"
+  },
+  {
+   "input": [
+    [
+     2,
+     2,
+     2
+    ]
+   ],
+   "expected": 4,
+   "id": "neetcode-example-2"
+  }
+ ],
+ "source": "neetcode-150-tests (leetcode-py cases plus neetcode.io's worked examples)"
+}
