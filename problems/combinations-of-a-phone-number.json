@@ -1,0 +1,301 @@
+{
+ "title": "Letter Combinations of a Phone Number",
+ "function_name": "letterCombinations",
+ "compare": "unordered",
+ "cases": [
+  {
+   "input": [
+    "23"
+   ],
+   "expected": [
+    "ad",
+    "ae",
+    "af",
+    "bd",
+    "be",
+    "bf",
+    "cd",
+    "ce",
+    "cf"
+   ]
+  },
+  {
+   "input": [
+    ""
+   ],
+   "expected": []
+  },
+  {
+   "input": [
+    "2"
+   ],
+   "expected": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
+   "input": [
+    "234"
+   ],
+   "expected": [
+    "adg",
+    "adh",
+    "adi",
+    "aeg",
+    "aeh",
+    "aei",
+    "afg",
+    "afh",
+    "afi",
+    "bdg",
+    "bdh",
+    "bdi",
+    "beg",
+    "beh",
+    "bei",
+    "bfg",
+    "bfh",
+    "bfi",
+    "cdg",
+    "cdh",
+    "cdi",
+    "ceg",
+    "ceh",
+    "cei",
+    "cfg",
+    "cfh",
+    "cfi"
+   ]
+  },
+  {
+   "input": [
+    "7"
+   ],
+   "expected": [
+    "p",
+    "q",
+    "r",
+    "s"
+   ]
+  },
+  {
+   "input": [
+    "9"
+   ],
+   "expected": [
+    "w",
+    "x",
+    "y",
+    "z"
+   ]
+  },
+  {
+   "input": [
+    "79"
+   ],
+   "expected": [
+    "pw",
+    "px",
+    "py",
+    "pz",
+    "qw",
+    "qx",
+    "qy",
+    "qz",
+    "rw",
+    "rx",
+    "ry",
+    "rz",
+    "sw",
+    "sx",
+    "sy",
+    "sz"
+   ]
+  },
+  {
+   "input": [
+    "22"
+   ],
+   "expected": [
+    "aa",
+    "ab",
+    "ac",
+    "ba",
+    "bb",
+    "bc",
+    "ca",
+    "cb",
+    "cc"
+   ]
+  },
+  {
+   "input": [
+    "3456"
+   ],
+   "expected": [
+    "dgjm",
+    "dgjn",
+    "dgjo",
+    "dgkm",
+    "dgkn",
+    "dgko",
+    "dglm",
+    "dgln",
+    "dglo",
+    "dhjm",
+    "dhjn",
+    "dhjo",
+    "dhkm",
+    "dhkn",
+    "dhko",
+    "dhlm",
+    "dhln",
+    "dhlo",
+    "dijm",
+    "dijn",
+    "dijo",
+    "dikm",
+    "dikn",
+    "diko",
+    "dilm",
+    "diln",
+    "dilo",
+    "egjm",
+    "egjn",
+    "egjo",
+    "egkm",
+    "egkn",
+    "egko",
+    "eglm",
+    "egln",
+    "eglo",
+    "ehjm",
+    "ehjn",
+    "ehjo",
+    "ehkm",
+    "ehkn",
+    "ehko",
+    "ehlm",
+    "ehln",
+    "ehlo",
+    "eijm",
+    "eijn",
+    "eijo",
+    "eikm",
+    "eikn",
+    "eiko",
+    "eilm",
+    "eiln",
+    "eilo",
+    "fgjm",
+    "fgjn",
+    "fgjo",
+    "fgkm",
+    "fgkn",
+    "fgko",
+    "fglm",
+    "fgln",
+    "fglo",
+    "fhjm",
+    "fhjn",
+    "fhjo",
+    "fhkm",
+    "fhkn",
+    "fhko",
+    "fhlm",
+    "fhln",
+    "fhlo",
+    "fijm",
+    "fijn",
+    "fijo",
+    "fikm",
+    "fikn",
+    "fiko",
+    "film",
+    "filn",
+    "filo"
+   ]
+  },
+  {
+   "input": [
+    "25"
+   ],
+   "expected": [
+    "aj",
+    "ak",
+    "al",
+    "bj",
+    "bk",
+    "bl",
+    "cj",
+    "ck",
+    "cl"
+   ]
+  },
+  {
+   "input": [
+    "78"
+   ],
+   "expected": [
+    "pt",
+    "pu",
+    "pv",
+    "qt",
+    "qu",
+    "qv",
+    "rt",
+    "ru",
+    "rv",
+    "st",
+    "su",
+    "sv"
+   ]
+  },
+  {
+   "input": [
+    "89"
+   ],
+   "expected": [
+    "tw",
+    "tx",
+    "ty",
+    "tz",
+    "uw",
+    "ux",
+    "uy",
+    "uz",
+    "vw",
+    "vx",
+    "vy",
+    "vz"
+   ]
+  },
+  {
+   "input": [
+    "34"
+   ],
+   "expected": [
+    "dg",
+    "dh",
+    "di",
+    "eg",
+    "eh",
+    "ei",
+    "fg",
+    "fh",
+    "fi"
+   ],
+   "id": "neetcode-example-1"
+  },
+  {
+   "input": [
+    ""
+   ],
+   "expected": [],
+   "id": "neetcode-example-2"
+  }
+ ],
+ "source": "neetcode-150-tests (leetcode-py cases plus neetcode.io's worked examples)"
+}

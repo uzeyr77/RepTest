@@ -1,0 +1,341 @@
+{
+ "title": "Word Search",
+ "function_name": "exist",
+ "compare": "exact",
+ "cases": [
+  {
+   "input": [
+    [
+     [
+      "A",
+      "B",
+      "C",
+      "E"
+     ],
+     [
+      "S",
+      "F",
+      "C",
+      "S"
+     ],
+     [
+      "A",
+      "D",
+      "E",
+      "E"
+     ]
+    ],
+    "ABCCED"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     [
+      "A",
+      "B",
+      "C",
+      "E"
+     ],
+     [
+      "S",
+      "F",
+      "C",
+      "S"
+     ],
+     [
+      "A",
+      "D",
+      "E",
+      "E"
+     ]
+    ],
+    "SEE"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     [
+      "A",
+      "B",
+      "C",
+      "E"
+     ],
+     [
+      "S",
+      "F",
+      "C",
+      "S"
+     ],
+     [
+      "A",
+      "D",
+      "E",
+      "E"
+     ]
+    ],
+    "ABCB"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     [
+      "A"
+     ]
+    ],
+    "A"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     [
+      "A"
+     ]
+    ],
+    "B"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     [
+      "A",
+      "B"
+     ],
+     [
+      "C",
+      "D"
+     ]
+    ],
+    "ACDB"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     [
+      "A",
+      "B"
+     ],
+     [
+      "C",
+      "D"
+     ]
+    ],
+    "ABDC"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     [
+      "A",
+      "B"
+     ],
+     [
+      "C",
+      "D"
+     ]
+    ],
+    "ABCD"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     [
+      "C",
+      "A",
+      "A"
+     ],
+     [
+      "A",
+      "A",
+      "A"
+     ],
+     [
+      "B",
+      "C",
+      "D"
+     ]
+    ],
+    "AAB"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     [
+      "A",
+      "B",
+      "C",
+      "E"
+     ],
+     [
+      "S",
+      "F",
+      "C",
+      "S"
+     ],
+     [
+      "A",
+      "D",
+      "E",
+      "E"
+     ]
+    ],
+    "ABCESEEEFS"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ]
+    ],
+    "AAAAAAAAAAAAAAB"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     [
+      "A",
+      "B",
+      "C",
+      "E"
+     ],
+     [
+      "S",
+      "F",
+      "C",
+      "S"
+     ],
+     [
+      "A",
+      "D",
+      "E",
+      "E"
+     ]
+    ],
+    "SFCS"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     [
+      "S",
+      "A",
+      "A",
+      "T"
+     ],
+     [
+      "A",
+      "C",
+      "A",
+      "E"
+     ]
+    ],
+    "CAT"
+   ],
+   "expected": true,
+   "id": "neetcode-example-1"
+  },
+  {
+   "input": [
+    [
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     [
+      "S",
+      "A",
+      "A",
+      "T"
+     ],
+     [
+      "A",
+      "C",
+      "A",
+      "E"
+     ]
+    ],
+    "BAT"
+   ],
+   "expected": false,
+   "id": "neetcode-example-2"
+  }
+ ],
+ "source": "neetcode-150-tests (leetcode-py cases plus neetcode.io's worked examples)"
+}
