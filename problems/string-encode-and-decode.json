@@ -1,0 +1,273 @@
+{
+ "title": "Encode and Decode Strings",
+ "function_name": "encode",
+ "mode": "roundtrip",
+ "class_name": "Solution",
+ "methods": [
+  "encode",
+  "decode"
+ ],
+ "cases": [
+  {
+   "input": [
+    [
+     "Hello",
+     "World"
+    ]
+   ],
+   "expected": [
+    "Hello",
+    "World"
+   ]
+  },
+  {
+   "input": [
+    [
+     "abc",
+     "def"
+    ]
+   ],
+   "expected": [
+    "abc",
+    "def"
+   ]
+  },
+  {
+   "input": [
+    [
+     ""
+    ]
+   ],
+   "expected": [
+    ""
+   ]
+  },
+  {
+   "input": [
+    [
+     "a",
+     "b",
+     "c"
+    ]
+   ],
+   "expected": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
+   "input": [
+    [
+     "",
+     "",
+     ""
+    ]
+   ],
+   "expected": [
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "input": [
+    [
+     "hello",
+     "",
+     "world"
+    ]
+   ],
+   "expected": [
+    "hello",
+    "",
+    "world"
+   ]
+  },
+  {
+   "input": [
+    [
+     "a#b",
+     "c#d"
+    ]
+   ],
+   "expected": [
+    "a#b",
+    "c#d"
+   ]
+  },
+  {
+   "input": [
+    [
+     "4#3hello",
+     "world"
+    ]
+   ],
+   "expected": [
+    "4#3hello",
+    "world"
+   ]
+  },
+  {
+   "input": [
+    [
+     "#",
+     "##",
+     "###"
+    ]
+   ],
+   "expected": [
+    "#",
+    "##",
+    "###"
+   ]
+  },
+  {
+   "input": [
+    [
+     "abc123",
+     "def456",
+     "ghi789"
+    ]
+   ],
+   "expected": [
+    "abc123",
+    "def456",
+    "ghi789"
+   ]
+  },
+  {
+   "input": [
+    [
+     "special!@#$%^&*()"
+    ]
+   ],
+   "expected": [
+    "special!@#$%^&*()"
+   ]
+  },
+  {
+   "input": [
+    [
+     "with spaces",
+     "and tabs\t",
+     "and newlines\n"
+    ]
+   ],
+   "expected": [
+    "with spaces",
+    "and tabs\t",
+    "and newlines\n"
+   ]
+  },
+  {
+   "input": [
+    [
+     "unicode\u6d4b\u8bd5",
+     "emoji\ud83d\ude00"
+    ]
+   ],
+   "expected": [
+    "unicode\u6d4b\u8bd5",
+    "emoji\ud83d\ude00"
+   ]
+  },
+  {
+   "input": [
+    [
+     "very long string very long string very long string very long string very long string very long string very long string very long string very long string very long string "
+    ]
+   ],
+   "expected": [
+    "very long string very long string very long string very long string very long string very long string very long string very long string very long string very long string "
+   ]
+  },
+  {
+   "input": [
+    [
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    ]
+   ],
+   "expected": [
+    "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+   ]
+  },
+  {
+   "input": [
+    []
+   ],
+   "expected": []
+  },
+  {
+   "input": [
+    [
+     "single"
+    ]
+   ],
+   "expected": [
+    "single"
+   ]
+  },
+  {
+   "input": [
+    [
+     "comma,separated",
+     "values,here"
+    ]
+   ],
+   "expected": [
+    "comma,separated",
+    "values,here"
+   ]
+  },
+  {
+   "input": [
+    [
+     "pipe|separated",
+     "values|here"
+    ]
+   ],
+   "expected": [
+    "pipe|separated",
+    "values|here"
+   ]
+  },
+  {
+   "input": [
+    [
+     "colon:separated",
+     "values:here"
+    ]
+   ],
+   "expected": [
+    "colon:separated",
+    "values:here"
+   ]
+  },
+  {
+   "input": [
+    [
+     "Hello",
+     "World"
+    ]
+   ],
+   "expected": [
+    "Hello",
+    "World"
+   ],
+   "id": "neetcode-example-1"
+  },
+  {
+   "input": [
+    [
+     ""
+    ]
+   ],
+   "expected": [
+    ""
+   ],
+   "id": "neetcode-example-2"
+  }
+ ],
+ "source": "neetcode-150-tests (leetcode-py cases plus neetcode.io's worked examples)"
+}

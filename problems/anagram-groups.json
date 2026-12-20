@@ -1,12 +1,333 @@
 {
-  "title": "Group Anagrams",
-  "function_name": "groupAnagrams",
-  "compare": "unordered_nested",
-  "cases": [
-    {"input": [["act", "pots", "tops", "cat", "stop", "hat"]], "expected": [["hat"], ["act", "cat"], ["stop", "pots", "tops"]]},
-    {"input": [["x"]], "expected": [["x"]]},
-    {"input": [[""]], "expected": [[""]]},
-    {"input": [["eat", "tea", "tan", "ate", "nat", "bat"]], "expected": [["bat"], ["nat", "tan"], ["ate", "eat", "tea"]]},
-    {"input": [["ab", "ba", "abc"]], "expected": [["ab", "ba"], ["abc"]]}
-  ]
+ "title": "Group Anagrams",
+ "function_name": "groupAnagrams",
+ "compare": "unordered_nested",
+ "cases": [
+  {
+   "input": [
+    [
+     "eat",
+     "tea",
+     "tan",
+     "ate",
+     "nat",
+     "bat"
+    ]
+   ],
+   "expected": [
+    [
+     "bat"
+    ],
+    [
+     "nat",
+     "tan"
+    ],
+    [
+     "ate",
+     "eat",
+     "tea"
+    ]
+   ]
+  },
+  {
+   "input": [
+    [
+     ""
+    ]
+   ],
+   "expected": [
+    [
+     ""
+    ]
+   ]
+  },
+  {
+   "input": [
+    [
+     "a"
+    ]
+   ],
+   "expected": [
+    [
+     "a"
+    ]
+   ]
+  },
+  {
+   "input": [
+    [
+     "abc",
+     "bca",
+     "cab",
+     "xyz"
+    ]
+   ],
+   "expected": [
+    [
+     "abc",
+     "bca",
+     "cab"
+    ],
+    [
+     "xyz"
+    ]
+   ]
+  },
+  {
+   "input": [
+    [
+     "ab",
+     "ba"
+    ]
+   ],
+   "expected": [
+    [
+     "ab",
+     "ba"
+    ]
+   ]
+  },
+  {
+   "input": [
+    [
+     "abc"
+    ]
+   ],
+   "expected": [
+    [
+     "abc"
+    ]
+   ]
+  },
+  {
+   "input": [
+    [
+     "listen",
+     "silent",
+     "hello"
+    ]
+   ],
+   "expected": [
+    [
+     "listen",
+     "silent"
+    ],
+    [
+     "hello"
+    ]
+   ]
+  },
+  {
+   "input": [
+    [
+     "aab",
+     "aba",
+     "baa"
+    ]
+   ],
+   "expected": [
+    [
+     "aab",
+     "aba",
+     "baa"
+    ]
+   ]
+  },
+  {
+   "input": [
+    [
+     "race",
+     "care",
+     "acre"
+    ]
+   ],
+   "expected": [
+    [
+     "race",
+     "care",
+     "acre"
+    ]
+   ]
+  },
+  {
+   "input": [
+    [
+     "",
+     "b"
+    ]
+   ],
+   "expected": [
+    [
+     ""
+    ],
+    [
+     "b"
+    ]
+   ]
+  },
+  {
+   "input": [
+    [
+     "a",
+     "aa",
+     "aaa"
+    ]
+   ],
+   "expected": [
+    [
+     "a"
+    ],
+    [
+     "aa"
+    ],
+    [
+     "aaa"
+    ]
+   ]
+  },
+  {
+   "input": [
+    [
+     "abc",
+     "def",
+     "ghi"
+    ]
+   ],
+   "expected": [
+    [
+     "abc"
+    ],
+    [
+     "def"
+    ],
+    [
+     "ghi"
+    ]
+   ]
+  },
+  {
+   "input": [
+    [
+     "abcd",
+     "dcba",
+     "lls",
+     "sll"
+    ]
+   ],
+   "expected": [
+    [
+     "abcd",
+     "dcba"
+    ],
+    [
+     "lls",
+     "sll"
+    ]
+   ]
+  },
+  {
+   "input": [
+    [
+     "ac",
+     "c"
+    ]
+   ],
+   "expected": [
+    [
+     "ac"
+    ],
+    [
+     "c"
+    ]
+   ]
+  },
+  {
+   "input": [
+    [
+     "huh",
+     "tit"
+    ]
+   ],
+   "expected": [
+    [
+     "huh"
+    ],
+    [
+     "tit"
+    ]
+   ]
+  },
+  {
+   "input": [
+    [
+     "act",
+     "pots",
+     "tops",
+     "cat",
+     "stop",
+     "hat"
+    ]
+   ],
+   "expected": [
+    [
+     "hat"
+    ],
+    [
+     "act",
+     "cat"
+    ],
+    [
+     "stop",
+     "pots",
+     "tops"
+    ]
+   ],
+   "id": "neetcode-example-1"
+  },
+  {
+   "input": [
+    [
+     "x"
+    ]
+   ],
+   "expected": [
+    [
+     "x"
+    ]
+   ],
+   "id": "neetcode-example-2"
+  },
+  {
+   "input": [
+    [
+     ""
+    ]
+   ],
+   "expected": [
+    [
+     ""
+    ]
+   ],
+   "id": "neetcode-example-3"
+  },
+  {
+   "input": [
+    [
+     "ab",
+     "ba",
+     "abc"
+    ]
+   ],
+   "expected": [
+    [
+     "ab",
+     "ba"
+    ],
+    [
+     "abc"
+    ]
+   ]
+  }
+ ],
+ "source": "neetcode-150-tests (leetcode-py cases plus neetcode.io's worked examples)"
 }

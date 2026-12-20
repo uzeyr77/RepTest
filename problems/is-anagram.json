@@ -1,14 +1,172 @@
 {
-  "title": "Valid Anagram",
-  "function_name": "isAnagram",
-  "compare": "exact",
-  "cases": [
-    {"input": ["racecar", "carrace"], "expected": true},
-    {"input": ["jar", "jam"], "expected": false},
-    {"input": ["anagram", "nagaram"], "expected": true},
-    {"input": ["rat", "car"], "expected": false},
-    {"input": ["a", "ab"], "expected": false},
-    {"input": ["aacc", "ccac"], "expected": false},
-    {"input": ["x", "x"], "expected": true}
-  ]
+ "title": "Valid Anagram",
+ "function_name": "isAnagram",
+ "compare": "exact",
+ "cases": [
+  {
+   "input": [
+    "anagram",
+    "nagaram"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "rat",
+    "car"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "listen",
+    "silent"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "hello",
+    "bello"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "",
+    ""
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "a",
+    "a"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "a",
+    "b"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "ab",
+    "ba"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "abc",
+    "bca"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "abc",
+    "def"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "aab",
+    "abb"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "aabbcc",
+    "abcabc"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "abcd",
+    "abcde"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "race",
+    "care"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "elbow",
+    "below"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "study",
+    "dusty"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "night",
+    "thing"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "stressed",
+    "desserts"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "racecar",
+    "carrace"
+   ],
+   "expected": true,
+   "id": "neetcode-example-1"
+  },
+  {
+   "input": [
+    "jar",
+    "jam"
+   ],
+   "expected": false,
+   "id": "neetcode-example-2"
+  },
+  {
+   "input": [
+    "x",
+    "x"
+   ],
+   "expected": true,
+   "id": "neetcode-example-3"
+  },
+  {
+   "input": [
+    "a",
+    "ab"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "aacc",
+    "ccac"
+   ],
+   "expected": false
+  }
+ ],
+ "source": "neetcode-150-tests (leetcode-py cases plus neetcode.io's worked examples)"
 }
