@@ -1,0 +1,149 @@
+{
+ "title": "Valid Parentheses",
+ "function_name": "isValid",
+ "compare": "exact",
+ "cases": [
+  {
+   "input": [
+    "()"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "()[]{}"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "(]"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "([])"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "([)]"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    ""
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "("
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    ")"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "{[()]}"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "{[(])}"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "(("
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "))"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "([{}])"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "([{]})"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "{[}]"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "((()))"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "((())"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "(){}[]"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "{[("
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "]})"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "[]"
+   ],
+   "expected": true,
+   "id": "neetcode-example-1"
+  },
+  {
+   "input": [
+    "([{}])"
+   ],
+   "expected": true,
+   "id": "neetcode-example-2"
+  },
+  {
+   "input": [
+    "[(])"
+   ],
+   "expected": false,
+   "id": "neetcode-example-3"
+  }
+ ],
+ "source": "neetcode-150-tests (leetcode-py cases plus neetcode.io's worked examples)"
+}
