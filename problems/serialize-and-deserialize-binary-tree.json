@@ -1,0 +1,289 @@
+{
+ "title": "Serialize and Deserialize Binary Tree",
+ "function_name": "serialize",
+ "mode": "roundtrip",
+ "class_name": "Codec",
+ "methods": [
+  "serialize",
+  "deserialize"
+ ],
+ "args": [
+  "tree"
+ ],
+ "returns": "tree",
+ "cases": [
+  {
+   "input": [
+    [
+     1,
+     2,
+     3,
+     null,
+     null,
+     4,
+     5
+    ]
+   ],
+   "expected": [
+    1,
+    2,
+    3,
+    null,
+    null,
+    4,
+    5
+   ]
+  },
+  {
+   "input": [
+    []
+   ],
+   "expected": []
+  },
+  {
+   "input": [
+    [
+     1
+    ]
+   ],
+   "expected": [
+    1
+   ]
+  },
+  {
+   "input": [
+    [
+     1,
+     2
+    ]
+   ],
+   "expected": [
+    1,
+    2
+   ]
+  },
+  {
+   "input": [
+    [
+     1,
+     null,
+     2
+    ]
+   ],
+   "expected": [
+    1,
+    null,
+    2
+   ]
+  },
+  {
+   "input": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   ],
+   "expected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "input": [
+    [
+     5,
+     2,
+     3,
+     null,
+     null,
+     2,
+     4,
+     3,
+     1
+    ]
+   ],
+   "expected": [
+    5,
+    2,
+    3,
+    null,
+    null,
+    2,
+    4,
+    3,
+    1
+   ]
+  },
+  {
+   "input": [
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   "expected": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "input": [
+    [
+     1,
+     null,
+     null
+    ]
+   ],
+   "expected": [
+    1
+   ]
+  },
+  {
+   "input": [
+    [
+     1,
+     2,
+     null,
+     4
+    ]
+   ],
+   "expected": [
+    1,
+    2,
+    null,
+    4
+   ]
+  },
+  {
+   "input": [
+    [
+     1,
+     null,
+     2,
+     null,
+     3
+    ]
+   ],
+   "expected": [
+    1,
+    null,
+    2,
+    null,
+    3
+   ]
+  },
+  {
+   "input": [
+    [
+     10,
+     5,
+     15,
+     null,
+     6,
+     12,
+     20
+    ]
+   ],
+   "expected": [
+    10,
+    5,
+    15,
+    null,
+    6,
+    12,
+    20
+   ]
+  },
+  {
+   "input": [
+    [
+     0,
+     -1,
+     1
+    ]
+   ],
+   "expected": [
+    0,
+    -1,
+    1
+   ]
+  },
+  {
+   "input": [
+    [
+     100
+    ]
+   ],
+   "expected": [
+    100
+   ]
+  },
+  {
+   "input": [
+    [
+     1,
+     2,
+     3,
+     4,
+     null,
+     null,
+     7,
+     8
+    ]
+   ],
+   "expected": [
+    1,
+    2,
+    3,
+    4,
+    null,
+    null,
+    7,
+    8
+   ]
+  },
+  {
+   "input": [
+    [
+     1,
+     2,
+     3,
+     null,
+     null,
+     4,
+     5
+    ]
+   ],
+   "expected": [
+    1,
+    2,
+    3,
+    null,
+    null,
+    4,
+    5
+   ],
+   "id": "neetcode-example-1"
+  },
+  {
+   "input": [
+    []
+   ],
+   "expected": [],
+   "id": "neetcode-example-2"
+  }
+ ],
+ "source": "neetcode-150-tests (leetcode-py cases plus neetcode.io's worked examples)"
+}

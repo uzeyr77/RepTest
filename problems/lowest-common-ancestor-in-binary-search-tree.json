@@ -1,0 +1,241 @@
+{
+ "title": "Lowest Common Ancestor in Binary Search Tree",
+ "function_name": "lowestCommonAncestor",
+ "compare": "exact",
+ "args": [
+  "tree",
+  "node_in_tree",
+  "node_in_tree"
+ ],
+ "returns": "node_val",
+ "cases": [
+  {
+   "input": [
+    [
+     6,
+     2,
+     8,
+     0,
+     4,
+     7,
+     9,
+     null,
+     null,
+     3,
+     5
+    ],
+    2,
+    8
+   ],
+   "expected": 6
+  },
+  {
+   "input": [
+    [
+     6,
+     2,
+     8,
+     0,
+     4,
+     7,
+     9,
+     null,
+     null,
+     3,
+     5
+    ],
+    2,
+    4
+   ],
+   "expected": 2
+  },
+  {
+   "input": [
+    [
+     2,
+     1
+    ],
+    2,
+    1
+   ],
+   "expected": 2
+  },
+  {
+   "input": [
+    [
+     2,
+     1
+    ],
+    1,
+    2
+   ],
+   "expected": 2
+  },
+  {
+   "input": [
+    [
+     6,
+     2,
+     8,
+     0,
+     4,
+     7,
+     9
+    ],
+    0,
+    4
+   ],
+   "expected": 2
+  },
+  {
+   "input": [
+    [
+     6,
+     2,
+     8,
+     0,
+     4,
+     7,
+     9
+    ],
+    7,
+    9
+   ],
+   "expected": 8
+  },
+  {
+   "input": [
+    [
+     5,
+     3,
+     6,
+     2,
+     4,
+     null,
+     null,
+     1
+    ],
+    1,
+    4
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    [
+     10,
+     5,
+     15,
+     3,
+     7,
+     12,
+     20
+    ],
+    3,
+    7
+   ],
+   "expected": 5
+  },
+  {
+   "input": [
+    [
+     1,
+     null,
+     2
+    ],
+    1,
+    2
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    [
+     3,
+     1,
+     4,
+     null,
+     2
+    ],
+    1,
+    2
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    [
+     20,
+     8,
+     22,
+     4,
+     12,
+     null,
+     null,
+     null,
+     null,
+     10,
+     14
+    ],
+    10,
+    14
+   ],
+   "expected": 12
+  },
+  {
+   "input": [
+    [
+     50,
+     30,
+     70,
+     20,
+     40,
+     60,
+     80
+    ],
+    20,
+    40
+   ],
+   "expected": 30
+  },
+  {
+   "input": [
+    [
+     5,
+     3,
+     8,
+     1,
+     4,
+     7,
+     9,
+     null,
+     2
+    ],
+    3,
+    8
+   ],
+   "expected": 5,
+   "id": "neetcode-example-1"
+  },
+  {
+   "input": [
+    [
+     5,
+     3,
+     8,
+     1,
+     4,
+     7,
+     9,
+     null,
+     2
+    ],
+    3,
+    4
+   ],
+   "expected": 3,
+   "id": "neetcode-example-2"
+  }
+ ],
+ "source": "neetcode-150-tests (leetcode-py cases plus neetcode.io's worked examples)"
+}
