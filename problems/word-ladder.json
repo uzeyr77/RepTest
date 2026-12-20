@@ -1,0 +1,339 @@
+{
+ "title": "Word Ladder",
+ "function_name": "ladderLength",
+ "compare": "exact",
+ "cases": [
+  {
+   "input": [
+    "hit",
+    "cog",
+    [
+     "hot",
+     "dot",
+     "dog",
+     "lot",
+     "log",
+     "cog"
+    ]
+   ],
+   "expected": 5
+  },
+  {
+   "input": [
+    "hit",
+    "cog",
+    [
+     "hot",
+     "dot",
+     "dog",
+     "lot",
+     "log"
+    ]
+   ],
+   "expected": 0
+  },
+  {
+   "input": [
+    "a",
+    "c",
+    [
+     "a",
+     "b",
+     "c"
+    ]
+   ],
+   "expected": 2
+  },
+  {
+   "input": [
+    "hot",
+    "dog",
+    [
+     "hot",
+     "dog"
+    ]
+   ],
+   "expected": 0
+  },
+  {
+   "input": [
+    "hot",
+    "dog",
+    [
+     "hot",
+     "hog",
+     "dog"
+    ]
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    "red",
+    "tax",
+    [
+     "ted",
+     "tex",
+     "red",
+     "tax",
+     "tad",
+     "den",
+     "rex",
+     "pee"
+    ]
+   ],
+   "expected": 4
+  },
+  {
+   "input": [
+    "talk",
+    "tail",
+    [
+     "talk",
+     "tons",
+     "fall",
+     "tail",
+     "gale",
+     "hall",
+     "negs"
+    ]
+   ],
+   "expected": 0
+  },
+  {
+   "input": [
+    "qa",
+    "sq",
+    [
+     "si",
+     "go",
+     "se",
+     "cm",
+     "so",
+     "ph",
+     "mt",
+     "db",
+     "mb",
+     "sb",
+     "kr",
+     "ln",
+     "tm",
+     "le",
+     "av",
+     "sm",
+     "ar",
+     "ci",
+     "ca",
+     "br",
+     "ti",
+     "ba",
+     "to",
+     "ra",
+     "fa",
+     "yo",
+     "ow",
+     "sn",
+     "ya",
+     "cr",
+     "po",
+     "fe",
+     "ho",
+     "ma",
+     "re",
+     "or",
+     "rn",
+     "au",
+     "ur",
+     "rh",
+     "sr",
+     "tc",
+     "lt",
+     "lo",
+     "as",
+     "fr",
+     "nb",
+     "yb",
+     "if",
+     "pb",
+     "ge",
+     "th",
+     "pm",
+     "rb",
+     "sh",
+     "co",
+     "ga",
+     "li",
+     "ha",
+     "hz",
+     "no",
+     "bi",
+     "di",
+     "hi",
+     "qa",
+     "pi",
+     "os",
+     "uh",
+     "wm",
+     "an",
+     "me",
+     "mo",
+     "na",
+     "la",
+     "st",
+     "er",
+     "sc",
+     "ne",
+     "mn",
+     "mi",
+     "am",
+     "ex",
+     "pt",
+     "io",
+     "be",
+     "fm",
+     "ta",
+     "tb",
+     "ni",
+     "mr",
+     "pa",
+     "he",
+     "lr",
+     "sq",
+     "ye"
+    ]
+   ],
+   "expected": 5
+  },
+  {
+   "input": [
+    "cet",
+    "ism",
+    [
+     "kid",
+     "tag",
+     "pup",
+     "ail",
+     "tun",
+     "woo"
+    ]
+   ],
+   "expected": 0
+  },
+  {
+   "input": [
+    "lost",
+    "miss",
+    [
+     "most",
+     "mist",
+     "miss",
+     "lost",
+     "fist",
+     "fish"
+    ]
+   ],
+   "expected": 4
+  },
+  {
+   "input": [
+    "cat",
+    "dog",
+    [
+     "bat",
+     "bag",
+     "dag",
+     "dog",
+     "cat"
+    ]
+   ],
+   "expected": 5
+  },
+  {
+   "input": [
+    "game",
+    "thee",
+    [
+     "frye",
+     "heat",
+     "tree",
+     "thee",
+     "game",
+     "free"
+    ]
+   ],
+   "expected": 0
+  },
+  {
+   "input": [
+    "teach",
+    "place",
+    [
+     "peale",
+     "wilts",
+     "place",
+     "fetch"
+    ]
+   ],
+   "expected": 0
+  },
+  {
+   "input": [
+    "sail",
+    "boat",
+    [
+     "bail",
+     "foil",
+     "coat",
+     "boat",
+     "sail"
+    ]
+   ],
+   "expected": 0
+  },
+  {
+   "input": [
+    "cold",
+    "warm",
+    [
+     "cold",
+     "cord",
+     "word",
+     "ward",
+     "warm"
+    ]
+   ],
+   "expected": 5
+  },
+  {
+   "input": [
+    "cat",
+    "sag",
+    [
+     "bat",
+     "bag",
+     "sag",
+     "dag",
+     "dot"
+    ]
+   ],
+   "expected": 4,
+   "id": "neetcode-example-1"
+  },
+  {
+   "input": [
+    "cat",
+    "sag",
+    [
+     "bat",
+     "bag",
+     "sat",
+     "dag",
+     "dot"
+    ]
+   ],
+   "expected": 0,
+   "id": "neetcode-example-2"
+  }
+ ],
+ "source": "neetcode-150-tests (leetcode-py cases plus neetcode.io's worked examples)"
+}
