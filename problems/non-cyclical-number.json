@@ -1,0 +1,106 @@
+{
+ "title": "Non-Cyclical Number",
+ "function_name": "isHappy",
+ "compare": "exact",
+ "cases": [
+  {
+   "input": [
+    19
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    2
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    1
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    7
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    10
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    13
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    4
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    3
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    20
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    100
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    82
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    68
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    5
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    1111111
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    100
+   ],
+   "expected": true,
+   "id": "neetcode-example-1"
+  },
+  {
+   "input": [
+    101
+   ],
+   "expected": false,
+   "id": "neetcode-example-2"
+  }
+ ],
+ "source": "neetcode-150-tests (leetcode-py cases plus neetcode.io's worked examples)"
+}
