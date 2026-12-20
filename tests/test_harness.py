@@ -101,7 +101,7 @@ class Solution:
 """
     result = submit(tmp_path, "anagram-groups", code)
     assert result["status"] == "failed" and result["reason"] == "wrong_answer"
-    assert result["case"] == 0 and "act" in result["got"]
+    assert result["case"] == 0 and "eat" in result["got"]
 
 
 def test_syntax_error(tmp_path):

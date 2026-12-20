@@ -15,6 +15,7 @@ GitHub repo and reports pass or fail. Standard library only.
 | `harness/problem.py` | Loads and checks a test file |
 | `problems/<neetcode-slug>.json` | One problem's test cases |
 | `tests/reference/<neetcode-slug>.py` | A known-correct solution for each problem, used to check its test file |
+| `tools/convert.py` | Builds `problems/` from the NeetCode 150 pytest suite |
 
 ## Run one submission
 
@@ -28,6 +29,22 @@ python -m harness.run "path/to/<neetcode-slug>/submission-3.py"
 | `failed` | The submission's fault; `reason` is `syntax_error`, `crashed`, `timeout`, `wrong_answer`, `missing_solution` or `missing_method` | passed = false |
 | `no_result` | No test file for this problem, or not Python | nothing |
 | `error` | Our fault (bad test file, harness bug). Exit code 2 | nothing; the run shows ✗ |
+
+## Where the test cases come from
+
+All 150 NeetCode 150 problems have a test file. The cases come from a pytest suite of
+the NeetCode 150 (leetcode-py's cases plus neetcode.io's worked examples), converted by
+`tools/convert.py`:
+
+```
+python tools/convert.py <suite>/tests --seed <RepCount>/seed/problems.json
+```
+
+It reads the suite's literal values with `ast`; it never imports or runs it. How each
+problem maps onto RepTest (argument kinds, compare mode, design classes, round trips)
+is a table at the top of the script. Cases already in a test file that the suite lacks
+are kept, so it is safe to rerun. The suite's own prelude is not used: submissions run
+with NeetCode's base setup (`harness/base_setup.py`).
 
 ## Add a problem
 
