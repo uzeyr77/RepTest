@@ -1,0 +1,414 @@
+{
+ "title": "Reconstruct Flight Path",
+ "function_name": "findItinerary",
+ "compare": "exact",
+ "cases": [
+  {
+   "input": [
+    [
+     [
+      "MUC",
+      "LHR"
+     ],
+     [
+      "JFK",
+      "MUC"
+     ],
+     [
+      "SFO",
+      "SJC"
+     ],
+     [
+      "LHR",
+      "SFO"
+     ]
+    ]
+   ],
+   "expected": [
+    "JFK",
+    "MUC",
+    "LHR",
+    "SFO",
+    "SJC"
+   ]
+  },
+  {
+   "input": [
+    [
+     [
+      "JFK",
+      "SFO"
+     ],
+     [
+      "JFK",
+      "ATL"
+     ],
+     [
+      "SFO",
+      "ATL"
+     ],
+     [
+      "ATL",
+      "JFK"
+     ],
+     [
+      "ATL",
+      "SFO"
+     ]
+    ]
+   ],
+   "expected": [
+    "JFK",
+    "ATL",
+    "JFK",
+    "SFO",
+    "ATL",
+    "SFO"
+   ]
+  },
+  {
+   "input": [
+    [
+     [
+      "JFK",
+      "AAA"
+     ],
+     [
+      "AAA",
+      "JFK"
+     ],
+     [
+      "JFK",
+      "BBB"
+     ],
+     [
+      "BBB",
+      "JFK"
+     ]
+    ]
+   ],
+   "expected": [
+    "JFK",
+    "AAA",
+    "JFK",
+    "BBB",
+    "JFK"
+   ]
+  },
+  {
+   "input": [
+    [
+     [
+      "JFK",
+      "LAX"
+     ]
+    ]
+   ],
+   "expected": [
+    "JFK",
+    "LAX"
+   ]
+  },
+  {
+   "input": [
+    [
+     [
+      "JFK",
+      "KKK"
+     ],
+     [
+      "KKK",
+      "LLL"
+     ]
+    ]
+   ],
+   "expected": [
+    "JFK",
+    "KKK",
+    "LLL"
+   ]
+  },
+  {
+   "input": [
+    [
+     [
+      "JFK",
+      "ATL"
+     ],
+     [
+      "ATL",
+      "JFK"
+     ]
+    ]
+   ],
+   "expected": [
+    "JFK",
+    "ATL",
+    "JFK"
+   ]
+  },
+  {
+   "input": [
+    [
+     [
+      "JFK",
+      "SFO"
+     ],
+     [
+      "SFO",
+      "JFK"
+     ]
+    ]
+   ],
+   "expected": [
+    "JFK",
+    "SFO",
+    "JFK"
+   ]
+  },
+  {
+   "input": [
+    [
+     [
+      "JFK",
+      "S"
+     ],
+     [
+      "JFK",
+      "T"
+     ],
+     [
+      "T",
+      "JFK"
+     ]
+    ]
+   ],
+   "expected": [
+    "JFK",
+    "T",
+    "JFK",
+    "S"
+   ]
+  },
+  {
+   "input": [
+    [
+     [
+      "JFK",
+      "A"
+     ],
+     [
+      "A",
+      "B"
+     ],
+     [
+      "B",
+      "JFK"
+     ],
+     [
+      "JFK",
+      "C"
+     ]
+    ]
+   ],
+   "expected": [
+    "JFK",
+    "A",
+    "B",
+    "JFK",
+    "C"
+   ]
+  },
+  {
+   "input": [
+    [
+     [
+      "JFK",
+      "Z"
+     ],
+     [
+      "JFK",
+      "A"
+     ],
+     [
+      "A",
+      "JFK"
+     ],
+     [
+      "JFK",
+      "B"
+     ]
+    ]
+   ],
+   "expected": [
+    "JFK",
+    "A",
+    "JFK",
+    "Z",
+    "B"
+   ]
+  },
+  {
+   "input": [
+    [
+     [
+      "JFK",
+      "C"
+     ],
+     [
+      "C",
+      "JFK"
+     ],
+     [
+      "JFK",
+      "A"
+     ],
+     [
+      "A",
+      "JFK"
+     ]
+    ]
+   ],
+   "expected": [
+    "JFK",
+    "A",
+    "JFK",
+    "C",
+    "JFK"
+   ]
+  },
+  {
+   "input": [
+    [
+     [
+      "JFK",
+      "D"
+     ],
+     [
+      "JFK",
+      "A"
+     ],
+     [
+      "A",
+      "JFK"
+     ]
+    ]
+   ],
+   "expected": [
+    "JFK",
+    "A",
+    "JFK",
+    "D"
+   ]
+  },
+  {
+   "input": [
+    [
+     [
+      "JFK",
+      "A"
+     ],
+     [
+      "A",
+      "C"
+     ],
+     [
+      "A",
+      "B"
+     ],
+     [
+      "B",
+      "A"
+     ]
+    ]
+   ],
+   "expected": [
+    "JFK",
+    "A",
+    "B",
+    "A",
+    "C"
+   ]
+  },
+  {
+   "input": [
+    [
+     [
+      "JFK",
+      "NRT"
+     ],
+     [
+      "JFK",
+      "PEK"
+     ],
+     [
+      "PEK",
+      "JFK"
+     ]
+    ]
+   ],
+   "expected": [
+    "JFK",
+    "PEK",
+    "JFK",
+    "NRT"
+   ]
+  },
+  {
+   "input": [
+    [
+     [
+      "BUF",
+      "HOU"
+     ],
+     [
+      "HOU",
+      "SEA"
+     ],
+     [
+      "JFK",
+      "BUF"
+     ]
+    ]
+   ],
+   "expected": [
+    "JFK",
+    "BUF",
+    "HOU",
+    "SEA"
+   ],
+   "id": "neetcode-example-1"
+  },
+  {
+   "input": [
+    [
+     [
+      "HOU",
+      "JFK"
+     ],
+     [
+      "SEA",
+      "JFK"
+     ],
+     [
+      "JFK",
+      "SEA"
+     ],
+     [
+      "JFK",
+      "HOU"
+     ]
+    ]
+   ],
+   "expected": [
+    "JFK",
+    "HOU",
+    "JFK",
+    "SEA",
+    "JFK"
+   ],
+   "id": "neetcode-example-2"
+  }
+ ],
+ "source": "neetcode-150-tests (leetcode-py cases plus neetcode.io's worked examples)"
+}

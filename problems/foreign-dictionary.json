@@ -1,0 +1,218 @@
+{
+ "title": "Alien Dictionary",
+ "function_name": "foreignDictionary",
+ "compare": "alien_order",
+ "cases": [
+  {
+   "input": [
+    [
+     "wrt",
+     "wrf",
+     "er",
+     "ett",
+     "rftt"
+    ]
+   ],
+   "expected": "wertf"
+  },
+  {
+   "input": [
+    [
+     "z",
+     "x"
+    ]
+   ],
+   "expected": "zx"
+  },
+  {
+   "input": [
+    [
+     "z",
+     "x",
+     "z"
+    ]
+   ],
+   "expected": ""
+  },
+  {
+   "input": [
+    [
+     "z",
+     "z"
+    ]
+   ],
+   "expected": "z"
+  },
+  {
+   "input": [
+    [
+     "abc",
+     "ab"
+    ]
+   ],
+   "expected": ""
+  },
+  {
+   "input": [
+    [
+     "ab",
+     "adc"
+    ]
+   ],
+   "expected": "abdc"
+  },
+  {
+   "input": [
+    [
+     "ac",
+     "ab",
+     "zc",
+     "zb"
+    ]
+   ],
+   "expected": "acbz"
+  },
+  {
+   "input": [
+    [
+     "z"
+    ]
+   ],
+   "expected": "z"
+  },
+  {
+   "input": [
+    [
+     "za",
+     "zb",
+     "ca",
+     "cb"
+    ]
+   ],
+   "expected": "zcab"
+  },
+  {
+   "input": [
+    [
+     "zy",
+     "zx"
+    ]
+   ],
+   "expected": "zyx"
+  },
+  {
+   "input": [
+    [
+     "a",
+     "b",
+     "ca",
+     "cc"
+    ]
+   ],
+   "expected": "abc"
+  },
+  {
+   "input": [
+    [
+     "abc",
+     "bcd",
+     "cde"
+    ]
+   ],
+   "expected": "abcde"
+  },
+  {
+   "input": [
+    [
+     "a",
+     "aa"
+    ]
+   ],
+   "expected": "a"
+  },
+  {
+   "input": [
+    [
+     "ab",
+     "abc"
+    ]
+   ],
+   "expected": "abc"
+  },
+  {
+   "input": [
+    [
+     "abc",
+     "ab"
+    ]
+   ],
+   "expected": ""
+  },
+  {
+   "input": [
+    [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   ],
+   "expected": "abcd"
+  },
+  {
+   "input": [
+    [
+     "d",
+     "c",
+     "b",
+     "a"
+    ]
+   ],
+   "expected": "dcba"
+  },
+  {
+   "input": [
+    [
+     "ac",
+     "ab",
+     "b"
+    ]
+   ],
+   "expected": "acb"
+  },
+  {
+   "input": [
+    [
+     "z",
+     "o"
+    ]
+   ],
+   "expected": "zo",
+   "id": "neetcode-example-1"
+  },
+  {
+   "input": [
+    [
+     "hrn",
+     "hrf",
+     "er",
+     "enn",
+     "rfnn"
+    ]
+   ],
+   "expected": "hernf",
+   "id": "neetcode-example-2"
+  },
+  {
+   "input": [
+    [
+     "abc",
+     "ab"
+    ]
+   ],
+   "expected": "",
+   "id": "neetcode-example-3"
+  }
+ ],
+ "source": "neetcode-150-tests (leetcode-py cases plus neetcode.io's worked examples)"
+}
