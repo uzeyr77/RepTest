@@ -1,0 +1,144 @@
+{
+ "title": "Partition Labels",
+ "function_name": "partitionLabels",
+ "compare": "exact",
+ "cases": [
+  {
+   "input": [
+    "ababcbacadefegdehijhklij"
+   ],
+   "expected": [
+    9,
+    7,
+    8
+   ]
+  },
+  {
+   "input": [
+    "eccbbbbdec"
+   ],
+   "expected": [
+    10
+   ]
+  },
+  {
+   "input": [
+    "a"
+   ],
+   "expected": [
+    1
+   ]
+  },
+  {
+   "input": [
+    "ab"
+   ],
+   "expected": [
+    1,
+    1
+   ]
+  },
+  {
+   "input": [
+    "aaa"
+   ],
+   "expected": [
+    3
+   ]
+  },
+  {
+   "input": [
+    "abc"
+   ],
+   "expected": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "input": [
+    "abac"
+   ],
+   "expected": [
+    3,
+    1
+   ]
+  },
+  {
+   "input": [
+    "aab"
+   ],
+   "expected": [
+    2,
+    1
+   ]
+  },
+  {
+   "input": [
+    "ababcc"
+   ],
+   "expected": [
+    4,
+    2
+   ]
+  },
+  {
+   "input": [
+    "xxyxx"
+   ],
+   "expected": [
+    5
+   ]
+  },
+  {
+   "input": [
+    "abba"
+   ],
+   "expected": [
+    4
+   ]
+  },
+  {
+   "input": [
+    "z"
+   ],
+   "expected": [
+    1
+   ]
+  },
+  {
+   "input": [
+    "aabbcc"
+   ],
+   "expected": [
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "input": [
+    "xyxxyzbzbbisl"
+   ],
+   "expected": [
+    5,
+    5,
+    1,
+    1,
+    1
+   ],
+   "id": "neetcode-example-1"
+  },
+  {
+   "input": [
+    "abcabc"
+   ],
+   "expected": [
+    6
+   ],
+   "id": "neetcode-example-2"
+  }
+ ],
+ "source": "neetcode-150-tests (leetcode-py cases plus neetcode.io's worked examples)"
+}

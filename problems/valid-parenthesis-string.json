@@ -1,0 +1,106 @@
+{
+ "title": "Valid Parenthesis String",
+ "function_name": "checkValidString",
+ "compare": "exact",
+ "cases": [
+  {
+   "input": [
+    "()"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "(*)"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "(*))"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "("
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    ")"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "*"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "***"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "((*)"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "())"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "(()"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "(((******))"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "(*()"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    ")*"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "(()*"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "((**)"
+   ],
+   "expected": true,
+   "id": "neetcode-example-1"
+  },
+  {
+   "input": [
+    "(((*)"
+   ],
+   "expected": false,
+   "id": "neetcode-example-2"
+  }
+ ],
+ "source": "neetcode-150-tests (leetcode-py cases plus neetcode.io's worked examples)"
+}
