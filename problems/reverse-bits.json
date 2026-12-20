@@ -1,0 +1,111 @@
+{
+ "title": "Reverse Bits",
+ "function_name": "reverseBits",
+ "compare": "exact",
+ "cases": [
+  {
+   "input": [
+    43261596
+   ],
+   "expected": 964176192
+  },
+  {
+   "input": [
+    2147483644
+   ],
+   "expected": 1073741822
+  },
+  {
+   "input": [
+    0
+   ],
+   "expected": 0
+  },
+  {
+   "input": [
+    1
+   ],
+   "expected": 2147483648
+  },
+  {
+   "input": [
+    2
+   ],
+   "expected": 1073741824
+  },
+  {
+   "input": [
+    3
+   ],
+   "expected": 3221225472
+  },
+  {
+   "input": [
+    4
+   ],
+   "expected": 536870912
+  },
+  {
+   "input": [
+    5
+   ],
+   "expected": 2684354560
+  },
+  {
+   "input": [
+    6
+   ],
+   "expected": 1610612736
+  },
+  {
+   "input": [
+    7
+   ],
+   "expected": 3758096384
+  },
+  {
+   "input": [
+    8
+   ],
+   "expected": 268435456
+  },
+  {
+   "input": [
+    9
+   ],
+   "expected": 2415919104
+  },
+  {
+   "input": [
+    10
+   ],
+   "expected": 1342177280
+  },
+  {
+   "input": [
+    11
+   ],
+   "expected": 3489660928
+  },
+  {
+   "input": [
+    12
+   ],
+   "expected": 805306368
+  },
+  {
+   "input": [
+    13
+   ],
+   "expected": 2952790016
+  },
+  {
+   "input": [
+    21
+   ],
+   "expected": 2818572288,
+   "id": "neetcode-example-1"
+  }
+ ],
+ "source": "neetcode-150-tests (leetcode-py cases plus neetcode.io's worked examples)"
+}

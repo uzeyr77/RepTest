@@ -1,0 +1,162 @@
+{
+ "title": "Single Number",
+ "function_name": "singleNumber",
+ "compare": "exact",
+ "cases": [
+  {
+   "input": [
+    [
+     2,
+     2,
+     1
+    ]
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    [
+     4,
+     1,
+     2,
+     1,
+     2
+    ]
+   ],
+   "expected": 4
+  },
+  {
+   "input": [
+    [
+     1
+    ]
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    [
+     1,
+     1,
+     2
+    ]
+   ],
+   "expected": 2
+  },
+  {
+   "input": [
+    [
+     -1,
+     -1,
+     -2
+    ]
+   ],
+   "expected": -2
+  },
+  {
+   "input": [
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    [
+     1,
+     2,
+     1,
+     2,
+     3
+    ]
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    [
+     10
+    ]
+   ],
+   "expected": 10
+  },
+  {
+   "input": [
+    [
+     -3,
+     -3,
+     5
+    ]
+   ],
+   "expected": 5
+  },
+  {
+   "input": [
+    [
+     0,
+     1,
+     0
+    ]
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    [
+     100,
+     99,
+     100
+    ]
+   ],
+   "expected": 99
+  },
+  {
+   "input": [
+    [
+     2,
+     2,
+     3,
+     3,
+     5
+    ]
+   ],
+   "expected": 5
+  },
+  {
+   "input": [
+    [
+     6
+    ]
+   ],
+   "expected": 6
+  },
+  {
+   "input": [
+    [
+     3,
+     2,
+     3
+    ]
+   ],
+   "expected": 2,
+   "id": "neetcode-example-1"
+  },
+  {
+   "input": [
+    [
+     7,
+     6,
+     6,
+     7,
+     8
+    ]
+   ],
+   "expected": 8,
+   "id": "neetcode-example-2"
+  }
+ ],
+ "source": "neetcode-150-tests (leetcode-py cases plus neetcode.io's worked examples)"
+}
