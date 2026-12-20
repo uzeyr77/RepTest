@@ -1,0 +1,187 @@
+{
+ "title": "Task Scheduler",
+ "function_name": "leastInterval",
+ "compare": "exact",
+ "cases": [
+  {
+   "input": [
+    [
+     "A",
+     "A",
+     "A",
+     "B",
+     "B",
+     "B"
+    ],
+    2
+   ],
+   "expected": 8
+  },
+  {
+   "input": [
+    [
+     "A",
+     "C",
+     "A",
+     "B",
+     "D",
+     "B"
+    ],
+    1
+   ],
+   "expected": 6
+  },
+  {
+   "input": [
+    [
+     "A",
+     "A",
+     "A",
+     "B",
+     "B",
+     "B"
+    ],
+    3
+   ],
+   "expected": 10
+  },
+  {
+   "input": [
+    [
+     "A"
+    ],
+    0
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    [
+     "A",
+     "A"
+    ],
+    1
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    [
+     "A",
+     "B"
+    ],
+    0
+   ],
+   "expected": 2
+  },
+  {
+   "input": [
+    [
+     "A",
+     "A",
+     "A"
+    ],
+    0
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E",
+     "F"
+    ],
+    2
+   ],
+   "expected": 6
+  },
+  {
+   "input": [
+    [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "B",
+     "C",
+     "D",
+     "E",
+     "F",
+     "G"
+    ],
+    2
+   ],
+   "expected": 16
+  },
+  {
+   "input": [
+    [
+     "A",
+     "A",
+     "B",
+     "B"
+    ],
+    2
+   ],
+   "expected": 5
+  },
+  {
+   "input": [
+    [
+     "A",
+     "B",
+     "A",
+     "B"
+    ],
+    1
+   ],
+   "expected": 4
+  },
+  {
+   "input": [
+    [
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    3
+   ],
+   "expected": 13
+  },
+  {
+   "input": [
+    [
+     "X",
+     "X",
+     "Y",
+     "Y"
+    ],
+    2
+   ],
+   "expected": 5,
+   "id": "neetcode-example-1"
+  },
+  {
+   "input": [
+    [
+     "A",
+     "A",
+     "A",
+     "B",
+     "C"
+    ],
+    3
+   ],
+   "expected": 9,
+   "id": "neetcode-example-2"
+  }
+ ],
+ "source": "neetcode-150-tests (leetcode-py cases plus neetcode.io's worked examples)"
+}
