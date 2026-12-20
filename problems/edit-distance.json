@@ -1,0 +1,122 @@
+{
+ "title": "Edit Distance",
+ "function_name": "minDistance",
+ "compare": "exact",
+ "cases": [
+  {
+   "input": [
+    "horse",
+    "ros"
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    "intention",
+    "execution"
+   ],
+   "expected": 5
+  },
+  {
+   "input": [
+    "",
+    ""
+   ],
+   "expected": 0
+  },
+  {
+   "input": [
+    "",
+    "a"
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    "a",
+    ""
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    "a",
+    "a"
+   ],
+   "expected": 0
+  },
+  {
+   "input": [
+    "ab",
+    "a"
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    "a",
+    "ab"
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    "ab",
+    "ba"
+   ],
+   "expected": 2
+  },
+  {
+   "input": [
+    "abc",
+    "abc"
+   ],
+   "expected": 0
+  },
+  {
+   "input": [
+    "abc",
+    "abd"
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    "kitten",
+    "sitting"
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    "saturday",
+    "sunday"
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    "",
+    "abc"
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    "monkeys",
+    "money"
+   ],
+   "expected": 2,
+   "id": "neetcode-example-1"
+  },
+  {
+   "input": [
+    "neatcdee",
+    "neetcode"
+   ],
+   "expected": 3,
+   "id": "neetcode-example-2"
+  }
+ ],
+ "source": "neetcode-150-tests (leetcode-py cases plus neetcode.io's worked examples)"
+}

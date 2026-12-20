@@ -1,0 +1,179 @@
+{
+ "title": "Interleaving String",
+ "function_name": "isInterleave",
+ "compare": "exact",
+ "cases": [
+  {
+   "input": [
+    "aabcc",
+    "dbbca",
+    "aadbbcbcac"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "aabcc",
+    "dbbca",
+    "aadbbbaccc"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "",
+    "",
+    ""
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "",
+    "",
+    "a"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "a",
+    "",
+    "a"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "",
+    "b",
+    "b"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "a",
+    "b",
+    "ab"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "a",
+    "b",
+    "ba"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "a",
+    "b",
+    "a"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "ab",
+    "cd",
+    "acbd"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "ab",
+    "cd",
+    "abcd"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "ab",
+    "cd",
+    "cdab"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "ab",
+    "cd",
+    "acdb"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "aa",
+    "ab",
+    "aaab"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "aa",
+    "ab",
+    "aaba"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "abc",
+    "def",
+    "abcdef"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "abc",
+    "def",
+    "adbecf"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "abc",
+    "def",
+    "defabc"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "aaaa",
+    "bbbb",
+    "aabbbbaa"
+   ],
+   "expected": true,
+   "id": "neetcode-example-1"
+  },
+  {
+   "input": [
+    "",
+    "",
+    ""
+   ],
+   "expected": true,
+   "id": "neetcode-example-2"
+  },
+  {
+   "input": [
+    "abc",
+    "xyz",
+    "abxzcy"
+   ],
+   "expected": false,
+   "id": "neetcode-example-3"
+  }
+ ],
+ "source": "neetcode-150-tests (leetcode-py cases plus neetcode.io's worked examples)"
+}

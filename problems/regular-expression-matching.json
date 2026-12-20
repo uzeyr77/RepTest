@@ -1,0 +1,151 @@
+{
+ "title": "Regular Expression Matching",
+ "function_name": "isMatch",
+ "compare": "exact",
+ "cases": [
+  {
+   "input": [
+    "aa",
+    "a"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "aa",
+    "a*"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "ab",
+    ".*"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "aab",
+    "c*a*b"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "mississippi",
+    "mis*is*p*."
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "a",
+    "ab*"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "",
+    "a*"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "",
+    ".*"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "ab",
+    ".*c"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "aaa",
+    "a*a"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "aaa",
+    "aaaa"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "abc",
+    "a.c"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "abc",
+    "a.*c"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "a",
+    "."
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "abcdef",
+    ".*"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "abbbbc",
+    "ab*c"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "abbbbc",
+    "ab*bc"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "aa",
+    ".b"
+   ],
+   "expected": false,
+   "id": "neetcode-example-1"
+  },
+  {
+   "input": [
+    "nnn",
+    "n*"
+   ],
+   "expected": true,
+   "id": "neetcode-example-2"
+  },
+  {
+   "input": [
+    "xyz",
+    ".*z"
+   ],
+   "expected": true,
+   "id": "neetcode-example-3"
+  }
+ ],
+ "source": "neetcode-150-tests (leetcode-py cases plus neetcode.io's worked examples)"
+}

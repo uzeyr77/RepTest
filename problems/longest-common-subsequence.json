@@ -1,0 +1,158 @@
+{
+ "title": "Longest Common Subsequence",
+ "function_name": "longestCommonSubsequence",
+ "compare": "exact",
+ "cases": [
+  {
+   "input": [
+    "abcde",
+    "ace"
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    "abc",
+    "abc"
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    "abc",
+    "def"
+   ],
+   "expected": 0
+  },
+  {
+   "input": [
+    "",
+    ""
+   ],
+   "expected": 0
+  },
+  {
+   "input": [
+    "a",
+    "a"
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    "a",
+    "b"
+   ],
+   "expected": 0
+  },
+  {
+   "input": [
+    "ab",
+    "ba"
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    "abc",
+    "bca"
+   ],
+   "expected": 2
+  },
+  {
+   "input": [
+    "abcdef",
+    "ace"
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    "abcdef",
+    "adf"
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    "abcdef",
+    "xyz"
+   ],
+   "expected": 0
+  },
+  {
+   "input": [
+    "abcdef",
+    "abcdef"
+   ],
+   "expected": 6
+  },
+  {
+   "input": [
+    "abcdef",
+    "fedcba"
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    "abcdef",
+    "aceg"
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    "abcdef",
+    "bdf"
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    "abcdef",
+    "bdfh"
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    "abcdef",
+    "bdfhj"
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    "abcdef",
+    "bdfhjl"
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    "cat",
+    "crabt"
+   ],
+   "expected": 3,
+   "id": "neetcode-example-1"
+  },
+  {
+   "input": [
+    "abcd",
+    "abcd"
+   ],
+   "expected": 4,
+   "id": "neetcode-example-2"
+  },
+  {
+   "input": [
+    "abcd",
+    "efgh"
+   ],
+   "expected": 0,
+   "id": "neetcode-example-3"
+  }
+ ],
+ "source": "neetcode-150-tests (leetcode-py cases plus neetcode.io's worked examples)"
+}

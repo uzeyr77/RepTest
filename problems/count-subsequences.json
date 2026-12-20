@@ -1,0 +1,129 @@
+{
+ "title": "Distinct Subsequences",
+ "function_name": "numDistinct",
+ "compare": "exact",
+ "cases": [
+  {
+   "input": [
+    "rabbbit",
+    "rabbit"
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    "babgbag",
+    "bag"
+   ],
+   "expected": 5
+  },
+  {
+   "input": [
+    "a",
+    "a"
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    "a",
+    "b"
+   ],
+   "expected": 0
+  },
+  {
+   "input": [
+    "aaa",
+    "a"
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    "aaa",
+    "aa"
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    "aaaa",
+    "aa"
+   ],
+   "expected": 6
+  },
+  {
+   "input": [
+    "abc",
+    "abc"
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    "abc",
+    "abcd"
+   ],
+   "expected": 0
+  },
+  {
+   "input": [
+    "abab",
+    "ab"
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    "abab",
+    "bab"
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    "abcabc",
+    "abc"
+   ],
+   "expected": 4
+  },
+  {
+   "input": [
+    "dddd",
+    "dd"
+   ],
+   "expected": 6
+  },
+  {
+   "input": [
+    "aab",
+    "ab"
+   ],
+   "expected": 2
+  },
+  {
+   "input": [
+    "bbb",
+    "bb"
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    "caaat",
+    "cat"
+   ],
+   "expected": 3,
+   "id": "neetcode-example-1"
+  },
+  {
+   "input": [
+    "xxyxy",
+    "xy"
+   ],
+   "expected": 5,
+   "id": "neetcode-example-2"
+  }
+ ],
+ "source": "neetcode-150-tests (leetcode-py cases plus neetcode.io's worked examples)"
+}
