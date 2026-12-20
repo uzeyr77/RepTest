@@ -1,0 +1,94 @@
+{
+ "title": "Longest Palindromic Substring",
+ "function_name": "longestPalindrome",
+ "compare": "palindrome",
+ "cases": [
+  {
+   "input": [
+    "babad"
+   ],
+   "expected": "aba"
+  },
+  {
+   "input": [
+    "cbbd"
+   ],
+   "expected": "bb"
+  },
+  {
+   "input": [
+    "a"
+   ],
+   "expected": "a"
+  },
+  {
+   "input": [
+    "ac"
+   ],
+   "expected": "a"
+  },
+  {
+   "input": [
+    "racecar"
+   ],
+   "expected": "racecar"
+  },
+  {
+   "input": [
+    "aabbaa"
+   ],
+   "expected": "aabbaa"
+  },
+  {
+   "input": [
+    "abacabad"
+   ],
+   "expected": "abacaba"
+  },
+  {
+   "input": [
+    "noon"
+   ],
+   "expected": "noon"
+  },
+  {
+   "input": [
+    "abccba"
+   ],
+   "expected": "abccba"
+  },
+  {
+   "input": [
+    "aa"
+   ],
+   "expected": "aa"
+  },
+  {
+   "input": [
+    "aba"
+   ],
+   "expected": "aba"
+  },
+  {
+   "input": [
+    "abcba"
+   ],
+   "expected": "abcba"
+  },
+  {
+   "input": [
+    "ababd"
+   ],
+   "expected": "aba",
+   "id": "neetcode-example-1"
+  },
+  {
+   "input": [
+    "abbc"
+   ],
+   "expected": "bb",
+   "id": "neetcode-example-2"
+  }
+ ],
+ "source": "neetcode-150-tests (leetcode-py cases plus neetcode.io's worked examples)"
+}

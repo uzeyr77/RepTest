@@ -1,0 +1,112 @@
+{
+ "title": "Palindromic Substrings",
+ "function_name": "countSubstrings",
+ "compare": "exact",
+ "cases": [
+  {
+   "input": [
+    "abc"
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    "aaa"
+   ],
+   "expected": 6
+  },
+  {
+   "input": [
+    "a"
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    "aa"
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    "aba"
+   ],
+   "expected": 4
+  },
+  {
+   "input": [
+    "abccba"
+   ],
+   "expected": 9
+  },
+  {
+   "input": [
+    "racecar"
+   ],
+   "expected": 10
+  },
+  {
+   "input": [
+    "abcdef"
+   ],
+   "expected": 6
+  },
+  {
+   "input": [
+    "aab"
+   ],
+   "expected": 4
+  },
+  {
+   "input": [
+    "ababa"
+   ],
+   "expected": 9
+  },
+  {
+   "input": [
+    "aaaaa"
+   ],
+   "expected": 15
+  },
+  {
+   "input": [
+    "ab"
+   ],
+   "expected": 2
+  },
+  {
+   "input": [
+    "abcba"
+   ],
+   "expected": 7
+  },
+  {
+   "input": [
+    "abacaba"
+   ],
+   "expected": 12
+  },
+  {
+   "input": [
+    "xyz"
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    "abc"
+   ],
+   "expected": 3,
+   "id": "neetcode-example-1"
+  },
+  {
+   "input": [
+    "aaa"
+   ],
+   "expected": 6,
+   "id": "neetcode-example-2"
+  }
+ ],
+ "source": "neetcode-150-tests (leetcode-py cases plus neetcode.io's worked examples)"
+}

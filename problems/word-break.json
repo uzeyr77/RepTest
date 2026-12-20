@@ -1,0 +1,202 @@
+{
+ "title": "Word Break",
+ "function_name": "wordBreak",
+ "compare": "exact",
+ "cases": [
+  {
+   "input": [
+    "leetcode",
+    [
+     "leet",
+     "code"
+    ]
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "applepenapple",
+    [
+     "apple",
+     "pen"
+    ]
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "catsandog",
+    [
+     "cats",
+     "dog",
+     "sand",
+     "and",
+     "cat"
+    ]
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "",
+    []
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "a",
+    [
+     "a"
+    ]
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "ab",
+    [
+     "a",
+     "b"
+    ]
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "abcd",
+    [
+     "a",
+     "abc",
+     "d"
+    ]
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "aaaaaaa",
+    [
+     "aaaa",
+     "aaa"
+    ]
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "aaaaaaa",
+    [
+     "aaaa",
+     "aa"
+    ]
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "cars",
+    [
+     "car",
+     "ca",
+     "rs"
+    ]
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "raceacar",
+    [
+     "race",
+     "a",
+     "car"
+    ]
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "abcdef",
+    [
+     "abc",
+     "def"
+    ]
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "abcdef",
+    [
+     "ab",
+     "cd",
+     "ef"
+    ]
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "goalspecial",
+    [
+     "go",
+     "goal",
+     "goals",
+     "special"
+    ]
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "bb",
+    [
+     "a",
+     "b",
+     "bbb",
+     "bbbb"
+    ]
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "neetcode",
+    [
+     "neet",
+     "code"
+    ]
+   ],
+   "expected": true,
+   "id": "neetcode-example-1"
+  },
+  {
+   "input": [
+    "applepenapple",
+    [
+     "apple",
+     "pen",
+     "ape"
+    ]
+   ],
+   "expected": true,
+   "id": "neetcode-example-2"
+  },
+  {
+   "input": [
+    "catsincars",
+    [
+     "cats",
+     "cat",
+     "sin",
+     "in",
+     "car"
+    ]
+   ],
+   "expected": false,
+   "id": "neetcode-example-3"
+  }
+ ],
+ "source": "neetcode-150-tests (leetcode-py cases plus neetcode.io's worked examples)"
+}

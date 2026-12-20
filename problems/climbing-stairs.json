@@ -1,0 +1,124 @@
+{
+ "title": "Climbing Stairs",
+ "function_name": "climbStairs",
+ "compare": "exact",
+ "cases": [
+  {
+   "input": [
+    1
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    2
+   ],
+   "expected": 2
+  },
+  {
+   "input": [
+    3
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    4
+   ],
+   "expected": 5
+  },
+  {
+   "input": [
+    5
+   ],
+   "expected": 8
+  },
+  {
+   "input": [
+    6
+   ],
+   "expected": 13
+  },
+  {
+   "input": [
+    7
+   ],
+   "expected": 21
+  },
+  {
+   "input": [
+    8
+   ],
+   "expected": 34
+  },
+  {
+   "input": [
+    9
+   ],
+   "expected": 55
+  },
+  {
+   "input": [
+    10
+   ],
+   "expected": 89
+  },
+  {
+   "input": [
+    15
+   ],
+   "expected": 987
+  },
+  {
+   "input": [
+    20
+   ],
+   "expected": 10946
+  },
+  {
+   "input": [
+    25
+   ],
+   "expected": 121393
+  },
+  {
+   "input": [
+    30
+   ],
+   "expected": 1346269
+  },
+  {
+   "input": [
+    35
+   ],
+   "expected": 14930352
+  },
+  {
+   "input": [
+    40
+   ],
+   "expected": 165580141
+  },
+  {
+   "input": [
+    45
+   ],
+   "expected": 1836311903
+  },
+  {
+   "input": [
+    2
+   ],
+   "expected": 2,
+   "id": "neetcode-example-1"
+  },
+  {
+   "input": [
+    3
+   ],
+   "expected": 3,
+   "id": "neetcode-example-2"
+  }
+ ],
+ "source": "neetcode-150-tests (leetcode-py cases plus neetcode.io's worked examples)"
+}
