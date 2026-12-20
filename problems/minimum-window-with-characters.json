@@ -1,0 +1,109 @@
+{
+ "title": "Minimum Window Substring",
+ "function_name": "minWindow",
+ "compare": "exact",
+ "cases": [
+  {
+   "input": [
+    "ADOBECODEBANC",
+    "ABC"
+   ],
+   "expected": "BANC"
+  },
+  {
+   "input": [
+    "a",
+    "a"
+   ],
+   "expected": "a"
+  },
+  {
+   "input": [
+    "a",
+    "aa"
+   ],
+   "expected": ""
+  },
+  {
+   "input": [
+    "ab",
+    "b"
+   ],
+   "expected": "b"
+  },
+  {
+   "input": [
+    "abc",
+    "cba"
+   ],
+   "expected": "abc"
+  },
+  {
+   "input": [
+    "aa",
+    "aa"
+   ],
+   "expected": "aa"
+  },
+  {
+   "input": [
+    "a",
+    "b"
+   ],
+   "expected": ""
+  },
+  {
+   "input": [
+    "ab",
+    "a"
+   ],
+   "expected": "a"
+  },
+  {
+   "input": [
+    "bba",
+    "ab"
+   ],
+   "expected": "ba"
+  },
+  {
+   "input": [
+    "acbbaca",
+    "aba"
+   ],
+   "expected": "baca"
+  },
+  {
+   "input": [
+    "cabwefgewcwaefgcf",
+    "cae"
+   ],
+   "expected": "cwae"
+  },
+  {
+   "input": [
+    "OUZODYXAZV",
+    "XYZ"
+   ],
+   "expected": "YXAZ",
+   "id": "neetcode-example-1"
+  },
+  {
+   "input": [
+    "xyz",
+    "xyz"
+   ],
+   "expected": "xyz",
+   "id": "neetcode-example-2"
+  },
+  {
+   "input": [
+    "x",
+    "xy"
+   ],
+   "expected": "",
+   "id": "neetcode-example-3"
+  }
+ ],
+ "source": "neetcode-150-tests (leetcode-py cases plus neetcode.io's worked examples)"
+}

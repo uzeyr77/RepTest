@@ -1,0 +1,129 @@
+{
+ "title": "Permutation in String",
+ "function_name": "checkInclusion",
+ "compare": "exact",
+ "cases": [
+  {
+   "input": [
+    "ab",
+    "eidbaooo"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "ab",
+    "eidboaoo"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "a",
+    "a"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "ab",
+    "ab"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "abc",
+    "bbbca"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "abcd",
+    "abc"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "hello",
+    "ooolleoooleh"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "adc",
+    "dcda"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "ab",
+    "a"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "a",
+    "b"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "abc",
+    "ccccbbbbaaaa"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    "abc",
+    "babcabc"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "ky",
+    "ainwkckifykxlribaypk"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "roxyz",
+    "xyzro"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "abcdxabcd",
+    "abcdxabcdabcdxabcd"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    "abc",
+    "lecabee"
+   ],
+   "expected": true,
+   "id": "neetcode-example-1"
+  },
+  {
+   "input": [
+    "abc",
+    "lecaabee"
+   ],
+   "expected": false,
+   "id": "neetcode-example-2"
+  }
+ ],
+ "source": "neetcode-150-tests (leetcode-py cases plus neetcode.io's worked examples)"
+}

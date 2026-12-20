@@ -1,0 +1,100 @@
+{
+ "title": "Longest Substring Without Repeating Characters",
+ "function_name": "lengthOfLongestSubstring",
+ "compare": "exact",
+ "cases": [
+  {
+   "input": [
+    "abcabcbb"
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    "bbbbb"
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    "pwwkew"
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    ""
+   ],
+   "expected": 0
+  },
+  {
+   "input": [
+    "a"
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    "au"
+   ],
+   "expected": 2
+  },
+  {
+   "input": [
+    "dvdf"
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    "abcdef"
+   ],
+   "expected": 6
+  },
+  {
+   "input": [
+    "aab"
+   ],
+   "expected": 2
+  },
+  {
+   "input": [
+    "tmmzuxt"
+   ],
+   "expected": 5
+  },
+  {
+   "input": [
+    " "
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    "  "
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    "abba"
+   ],
+   "expected": 2
+  },
+  {
+   "input": [
+    "zxyzxyz"
+   ],
+   "expected": 3,
+   "id": "neetcode-example-1"
+  },
+  {
+   "input": [
+    "xxxx"
+   ],
+   "expected": 1,
+   "id": "neetcode-example-2"
+  }
+ ],
+ "source": "neetcode-150-tests (leetcode-py cases plus neetcode.io's worked examples)"
+}

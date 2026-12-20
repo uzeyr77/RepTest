@@ -1,0 +1,129 @@
+{
+ "title": "Longest Repeating Character Replacement",
+ "function_name": "characterReplacement",
+ "compare": "exact",
+ "cases": [
+  {
+   "input": [
+    "ABAB",
+    2
+   ],
+   "expected": 4
+  },
+  {
+   "input": [
+    "AABABBA",
+    1
+   ],
+   "expected": 4
+  },
+  {
+   "input": [
+    "AAAA",
+    0
+   ],
+   "expected": 4
+  },
+  {
+   "input": [
+    "ABCDE",
+    0
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    "ABCDE",
+    4
+   ],
+   "expected": 5
+  },
+  {
+   "input": [
+    "A",
+    0
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    "A",
+    1
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    "AAAB",
+    0
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    "AAAB",
+    1
+   ],
+   "expected": 4
+  },
+  {
+   "input": [
+    "ABABAB",
+    2
+   ],
+   "expected": 5
+  },
+  {
+   "input": [
+    "ABABAB",
+    3
+   ],
+   "expected": 6
+  },
+  {
+   "input": [
+    "ABCDEF",
+    0
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    "ABCDEF",
+    1
+   ],
+   "expected": 2
+  },
+  {
+   "input": [
+    "ABCDEF",
+    5
+   ],
+   "expected": 6
+  },
+  {
+   "input": [
+    "AABABBA",
+    2
+   ],
+   "expected": 5
+  },
+  {
+   "input": [
+    "XYYX",
+    2
+   ],
+   "expected": 4,
+   "id": "neetcode-example-1"
+  },
+  {
+   "input": [
+    "AAABABB",
+    1
+   ],
+   "expected": 5,
+   "id": "neetcode-example-2"
+  }
+ ],
+ "source": "neetcode-150-tests (leetcode-py cases plus neetcode.io's worked examples)"
+}
