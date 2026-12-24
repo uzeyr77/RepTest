@@ -1,0 +1,132 @@
+{
+ "title": "Simplify Path",
+ "function_name": "simplifyPath",
+ "cases": [
+  {
+   "input": [
+    "/neetcode/practice//...///../courses"
+   ],
+   "expected": "/neetcode/practice/courses"
+  },
+  {
+   "input": [
+    "/..//"
+   ],
+   "expected": "/"
+  },
+  {
+   "input": [
+    "/..//_home/a/b/..///"
+   ],
+   "expected": "/_home/a"
+  },
+  {
+   "input": [
+    "/"
+   ],
+   "expected": "/"
+  },
+  {
+   "input": [
+    "/../"
+   ],
+   "expected": "/"
+  },
+  {
+   "input": [
+    "/home/"
+   ],
+   "expected": "/home"
+  },
+  {
+   "input": [
+    "/a/./b/../../c/"
+   ],
+   "expected": "/c"
+  },
+  {
+   "input": [
+    "/.../a/../b"
+   ],
+   "expected": "/.../b"
+  },
+  {
+   "input": [
+    "/./neet/.../.."
+   ],
+   "expected": "/neet"
+  },
+  {
+   "input": [
+    "/home/../_x"
+   ],
+   "expected": "/_x"
+  },
+  {
+   "input": [
+    "/b/../b"
+   ],
+   "expected": "/b"
+  },
+  {
+   "input": [
+    "/.../.../"
+   ],
+   "expected": "/.../..."
+  },
+  {
+   "input": [
+    "/home/.../_x/./home/..."
+   ],
+   "expected": "/home/.../_x/home/..."
+  },
+  {
+   "input": [
+    "/./b/_x/"
+   ],
+   "expected": "/b/_x"
+  },
+  {
+   "input": [
+    "/b"
+   ],
+   "expected": "/b"
+  },
+  {
+   "input": [
+    "/..//home/neet/.../"
+   ],
+   "expected": "/home/neet/..."
+  },
+  {
+   "input": [
+    "/_x/a/b//_x/home/a/a"
+   ],
+   "expected": "/_x/a/b/_x/home/a/a"
+  },
+  {
+   "input": [
+    "/./../home"
+   ],
+   "expected": "/home"
+  },
+  {
+   "input": [
+    "/b/b/b/neet/"
+   ],
+   "expected": "/b/b/b/neet"
+  },
+  {
+   "input": [
+    "/a//./_x/b/a/b"
+   ],
+   "expected": "/a/_x/b/a/b"
+  },
+  {
+   "input": [
+    "/../home/neet"
+   ],
+   "expected": "/home/neet"
+  }
+ ]
+}

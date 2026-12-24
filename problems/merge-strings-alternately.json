@@ -1,0 +1,139 @@
+{
+ "title": "Merge Strings Alternately",
+ "function_name": "mergeAlternately",
+ "cases": [
+  {
+   "input": [
+    "abc",
+    "xyz"
+   ],
+   "expected": "axbycz"
+  },
+  {
+   "input": [
+    "ab",
+    "abbxxc"
+   ],
+   "expected": "aabbbxxc"
+  },
+  {
+   "input": [
+    "a",
+    "b"
+   ],
+   "expected": "ab"
+  },
+  {
+   "input": [
+    "abc",
+    "x"
+   ],
+   "expected": "axbc"
+  },
+  {
+   "input": [
+    "x",
+    "abc"
+   ],
+   "expected": "xabc"
+  },
+  {
+   "input": [
+    "ebyxmi",
+    "vzgk"
+   ],
+   "expected": "evbzygxkmi"
+  },
+  {
+   "input": [
+    "igvzh",
+    "uefq"
+   ],
+   "expected": "iugevfzqh"
+  },
+  {
+   "input": [
+    "rbkn",
+    "ege"
+   ],
+   "expected": "rebgken"
+  },
+  {
+   "input": [
+    "xwmz",
+    "usrb"
+   ],
+   "expected": "xuwsmrzb"
+  },
+  {
+   "input": [
+    "zfkso",
+    "ukua"
+   ],
+   "expected": "zufkkusao"
+  },
+  {
+   "input": [
+    "nfhie",
+    "g"
+   ],
+   "expected": "ngfhie"
+  },
+  {
+   "input": [
+    "hcdba",
+    "pp"
+   ],
+   "expected": "hpcpdba"
+  },
+  {
+   "input": [
+    "qnrfvr",
+    "maajom"
+   ],
+   "expected": "qmnarafjvorm"
+  },
+  {
+   "input": [
+    "nmfr",
+    "gsdon"
+   ],
+   "expected": "ngmsfdron"
+  },
+  {
+   "input": [
+    "bfa",
+    "qenb"
+   ],
+   "expected": "bqfeanb"
+  },
+  {
+   "input": [
+    "vc",
+    "fwpvv"
+   ],
+   "expected": "vfcwpvv"
+  },
+  {
+   "input": [
+    "oxbyhy",
+    "cwgyq"
+   ],
+   "expected": "ocxwbgyyhqy"
+  },
+  {
+   "input": [
+    "pibwfl",
+    "ss"
+   ],
+   "expected": "psisbwfl"
+  },
+  {
+   "input": [
+    "fh",
+    "lof"
+   ],
+   "expected": "flhof"
+  }
+ ]
+}

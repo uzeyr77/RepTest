@@ -16,6 +16,7 @@ GitHub repo and reports pass or fail. Standard library only.
 | `problems/<neetcode-slug>.json` | One problem's test cases |
 | `tests/reference/<neetcode-slug>.py` | A known-correct solution for each problem, used to check its test file |
 | `tools/convert.py` | Builds `problems/` from the NeetCode 150 pytest suite |
+| `tools/build_250.py` | Builds the test files for the NeetCode 250 problems outside the 150 |
 
 ## Run one submission
 
@@ -32,7 +33,8 @@ python -m harness.run "path/to/<neetcode-slug>/submission-3.py"
 
 ## Where the test cases come from
 
-All 150 NeetCode 150 problems have a test file. The cases come from a pytest suite of
+All 250 NeetCode 250 problems have a test file (the NeetCode 150 and the Blind 75 are
+inside it). For the NeetCode 150, the cases come from a pytest suite of
 the NeetCode 150 (leetcode-py's cases plus neetcode.io's worked examples), converted by
 `tools/convert.py`:
 
@@ -45,6 +47,15 @@ problem maps onto RepTest (argument kinds, compare mode, design classes, round t
 is a table at the top of the script. Cases already in a test file that the suite lacks
 are kept, so it is safe to rerun. The suite's own prelude is not used: submissions run
 with NeetCode's base setup (`harness/base_setup.py`).
+
+The other 100 NeetCode 250 problems are built by `tools/build_250.py`: NeetCode's own
+examples for each problem (`tools/neetcode250_examples.json`), hand-picked edge cases and
+random inputs from a fixed seed. Expected values come from the reference solution in
+`tests/reference/`; each file was also checked against NeetCode's published solution.
+
+```
+python tools/build_250.py [slug ...]
+```
 
 ## Add a problem
 
@@ -67,7 +78,10 @@ with NeetCode's base setup (`harness/base_setup.py`).
    - `args` / `returns`: `null` for plain values, or a kind (`harness/structures.py`): `tree`,
      `linked_list`, `linked_list_cycle` (`[values, pos]`), `linked_lists`, `random_list`
      (`[[val, random_index], ...]`), `graph` (adjacency list), `intervals`, `node_in_tree`
-     (argument only: a value in the first argument's tree) and `node_val` (return only).
+     (argument only: a value in the first argument's tree), `node_val` (return only),
+     `quad_tree` (return only) and `mountain_array` (argument only).
+   - `api: "guess"` gives the submission NeetCode's `guess(num)`, answering for each case's
+     `"pick"` (Guess Number Higher or Lower).
    - `fresh_copy: true`: the return must share no node with the first argument (Clone Graph,
      Copy List with Random Pointer).
    - `mode: "design"` for classes (LRU Cache): `function_name` is the class, each `input` is

@@ -1,0 +1,267 @@
+{
+ "title": "Word Break II",
+ "function_name": "wordBreak",
+ "compare": "unordered",
+ "cases": [
+  {
+   "input": [
+    "neetcode",
+    [
+     "neet",
+     "code"
+    ]
+   ],
+   "expected": [
+    "neet code"
+   ]
+  },
+  {
+   "input": [
+    "racecariscar",
+    [
+     "racecar",
+     "race",
+     "car",
+     "is"
+    ]
+   ],
+   "expected": [
+    "race car is car",
+    "racecar is car"
+   ]
+  },
+  {
+   "input": [
+    "catsincars",
+    [
+     "cats",
+     "cat",
+     "sin",
+     "in",
+     "car"
+    ]
+   ],
+   "expected": []
+  },
+  {
+   "input": [
+    "a",
+    [
+     "a"
+    ]
+   ],
+   "expected": [
+    "a"
+   ]
+  },
+  {
+   "input": [
+    "a",
+    [
+     "b"
+    ]
+   ],
+   "expected": []
+  },
+  {
+   "input": [
+    "aaaa",
+    [
+     "a",
+     "aa"
+    ]
+   ],
+   "expected": [
+    "a a a a",
+    "a a aa",
+    "a aa a",
+    "aa a a",
+    "aa aa"
+   ]
+  },
+  {
+   "input": [
+    "abaabaaba",
+    [
+     "aba"
+    ]
+   ],
+   "expected": [
+    "aba aba aba"
+   ]
+  },
+  {
+   "input": [
+    "baaabaabaa",
+    [
+     "aaa",
+     "b",
+     "baa",
+     "c",
+     "aca"
+    ]
+   ],
+   "expected": [
+    "b aaa baa baa"
+   ]
+  },
+  {
+   "input": [
+    "b",
+    [
+     "b",
+     "cc"
+    ]
+   ],
+   "expected": [
+    "b"
+   ]
+  },
+  {
+   "input": [
+    "bccabccabccabcca",
+    [
+     "bcca"
+    ]
+   ],
+   "expected": [
+    "bcca bcca bcca bcca"
+   ]
+  },
+  {
+   "input": [
+    "abacbccbab",
+    [
+     "ab",
+     "abac",
+     "bccb",
+     "bb",
+     "cba"
+    ]
+   ],
+   "expected": [
+    "abac bccb ab"
+   ]
+  },
+  {
+   "input": [
+    "c",
+    [
+     "a",
+     "abc",
+     "ca",
+     "c"
+    ]
+   ],
+   "expected": [
+    "c"
+   ]
+  },
+  {
+   "input": [
+    "c",
+    [
+     "aba",
+     "c",
+     "bb",
+     "ac"
+    ]
+   ],
+   "expected": [
+    "c"
+   ]
+  },
+  {
+   "input": [
+    "c",
+    [
+     "bbc",
+     "cbc",
+     "aba",
+     "c",
+     "acbb"
+    ]
+   ],
+   "expected": [
+    "c"
+   ]
+  },
+  {
+   "input": [
+    "aacaacc",
+    [
+     "cca",
+     "bcbb",
+     "aac"
+    ]
+   ],
+   "expected": []
+  },
+  {
+   "input": [
+    "acacac",
+    [
+     "b",
+     "a",
+     "abca",
+     "ac"
+    ]
+   ],
+   "expected": [
+    "ac ac ac"
+   ]
+  },
+  {
+   "input": [
+    "acabacab",
+    [
+     "acab"
+    ]
+   ],
+   "expected": [
+    "acab acab"
+   ]
+  },
+  {
+   "input": [
+    "bac",
+    [
+     "caca",
+     "abc",
+     "ac",
+     "b",
+     "baac",
+     "cbb"
+    ]
+   ],
+   "expected": [
+    "b ac"
+   ]
+  },
+  {
+   "input": [
+    "acbbacbbc",
+    [
+     "acbb"
+    ]
+   ],
+   "expected": []
+  },
+  {
+   "input": [
+    "abccc",
+    [
+     "bacb",
+     "bcaa",
+     "ccb",
+     "abcc",
+     "ccc",
+     "c"
+    ]
+   ],
+   "expected": [
+    "abcc c"
+   ]
+  }
+ ]
+}

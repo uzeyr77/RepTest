@@ -1,0 +1,146 @@
+{
+ "title": "Bitwise AND of Numbers Range",
+ "function_name": "rangeBitwiseAnd",
+ "cases": [
+  {
+   "input": [
+    1,
+    5
+   ],
+   "expected": 0
+  },
+  {
+   "input": [
+    10,
+    12
+   ],
+   "expected": 8
+  },
+  {
+   "input": [
+    0,
+    0
+   ],
+   "expected": 0
+  },
+  {
+   "input": [
+    1,
+    1
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    0,
+    2147483647
+   ],
+   "expected": 0
+  },
+  {
+   "input": [
+    2147483646,
+    2147483647
+   ],
+   "expected": 2147483646
+  },
+  {
+   "input": [
+    729399,
+    730423
+   ],
+   "expected": 729088
+  },
+  {
+   "input": [
+    184945,
+    184948
+   ],
+   "expected": 184944
+  },
+  {
+   "input": [
+    367305,
+    367308
+   ],
+   "expected": 367304
+  },
+  {
+   "input": [
+    734708,
+    735732
+   ],
+   "expected": 733184
+  },
+  {
+   "input": [
+    591743,
+    591746
+   ],
+   "expected": 591616
+  },
+  {
+   "input": [
+    198784,
+    198787
+   ],
+   "expected": 198784
+  },
+  {
+   "input": [
+    286269,
+    287269
+   ],
+   "expected": 278528
+  },
+  {
+   "input": [
+    47979,
+    47996
+   ],
+   "expected": 47968
+  },
+  {
+   "input": [
+    575538,
+    575539
+   ],
+   "expected": 575538
+  },
+  {
+   "input": [
+    616312,
+    616313
+   ],
+   "expected": 616312
+  },
+  {
+   "input": [
+    488290,
+    488290
+   ],
+   "expected": 488290
+  },
+  {
+   "input": [
+    247834,
+    247837
+   ],
+   "expected": 247832
+  },
+  {
+   "input": [
+    528962,
+    528965
+   ],
+   "expected": 528960
+  },
+  {
+   "input": [
+    486152,
+    486169
+   ],
+   "expected": 486144
+  }
+ ]
+}

@@ -1,0 +1,316 @@
+{
+ "title": "Reverse String",
+ "function_name": "reverseString",
+ "compare": "in_place",
+ "args": [
+  null
+ ],
+ "cases": [
+  {
+   "input": [
+    [
+     "n",
+     "e",
+     "e",
+     "t"
+    ]
+   ],
+   "expected": [
+    "t",
+    "e",
+    "e",
+    "n"
+   ]
+  },
+  {
+   "input": [
+    [
+     "r",
+     "a",
+     "c",
+     "e",
+     "c",
+     "a",
+     "r"
+    ]
+   ],
+   "expected": [
+    "r",
+    "a",
+    "c",
+    "e",
+    "c",
+    "a",
+    "r"
+   ]
+  },
+  {
+   "input": [
+    [
+     "a"
+    ]
+   ],
+   "expected": [
+    "a"
+   ]
+  },
+  {
+   "input": [
+    [
+     "a",
+     "b"
+    ]
+   ],
+   "expected": [
+    "b",
+    "a"
+   ]
+  },
+  {
+   "input": [
+    [
+     "H",
+     "a",
+     "n",
+     "n",
+     "a",
+     "h"
+    ]
+   ],
+   "expected": [
+    "h",
+    "a",
+    "n",
+    "n",
+    "a",
+    "H"
+   ]
+  },
+  {
+   "input": [
+    [
+     "s",
+     "d",
+     "M",
+     "N",
+     "Z",
+     "P"
+    ]
+   ],
+   "expected": [
+    "P",
+    "Z",
+    "N",
+    "M",
+    "d",
+    "s"
+   ]
+  },
+  {
+   "input": [
+    [
+     "K",
+     "g"
+    ]
+   ],
+   "expected": [
+    "g",
+    "K"
+   ]
+  },
+  {
+   "input": [
+    [
+     "V"
+    ]
+   ],
+   "expected": [
+    "V"
+   ]
+  },
+  {
+   "input": [
+    [
+     "S",
+     "Q",
+     "s"
+    ]
+   ],
+   "expected": [
+    "s",
+    "Q",
+    "S"
+   ]
+  },
+  {
+   "input": [
+    [
+     "c",
+     "S",
+     "R",
+     "R"
+    ]
+   ],
+   "expected": [
+    "R",
+    "R",
+    "S",
+    "c"
+   ]
+  },
+  {
+   "input": [
+    [
+     "N",
+     "B",
+     "I",
+     "v",
+     "D"
+    ]
+   ],
+   "expected": [
+    "D",
+    "v",
+    "I",
+    "B",
+    "N"
+   ]
+  },
+  {
+   "input": [
+    [
+     "y",
+     "W",
+     "h",
+     "L"
+    ]
+   ],
+   "expected": [
+    "L",
+    "h",
+    "W",
+    "y"
+   ]
+  },
+  {
+   "input": [
+    [
+     "D"
+    ]
+   ],
+   "expected": [
+    "D"
+   ]
+  },
+  {
+   "input": [
+    [
+     "w",
+     "C",
+     "D"
+    ]
+   ],
+   "expected": [
+    "D",
+    "C",
+    "w"
+   ]
+  },
+  {
+   "input": [
+    [
+     "h",
+     "E",
+     "c",
+     "N",
+     "S",
+     "I",
+     "f",
+     "a"
+    ]
+   ],
+   "expected": [
+    "a",
+    "f",
+    "I",
+    "S",
+    "N",
+    "c",
+    "E",
+    "h"
+   ]
+  },
+  {
+   "input": [
+    [
+     "o",
+     "S",
+     "T"
+    ]
+   ],
+   "expected": [
+    "T",
+    "S",
+    "o"
+   ]
+  },
+  {
+   "input": [
+    [
+     "t",
+     "i",
+     "T",
+     "q",
+     "l",
+     "G",
+     "R",
+     "g",
+     "s",
+     "c"
+    ]
+   ],
+   "expected": [
+    "c",
+    "s",
+    "g",
+    "R",
+    "G",
+    "l",
+    "q",
+    "T",
+    "i",
+    "t"
+   ]
+  },
+  {
+   "input": [
+    [
+     "c",
+     "M",
+     "E",
+     "s"
+    ]
+   ],
+   "expected": [
+    "s",
+    "E",
+    "M",
+    "c"
+   ]
+  },
+  {
+   "input": [
+    [
+     "J",
+     "q",
+     "X"
+    ]
+   ],
+   "expected": [
+    "X",
+    "q",
+    "J"
+   ]
+  }
+ ]
+}

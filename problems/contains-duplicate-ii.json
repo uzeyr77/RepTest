@@ -1,0 +1,280 @@
+{
+ "title": "Contains Duplicate II",
+ "function_name": "containsNearbyDuplicate",
+ "cases": [
+  {
+   "input": [
+    [
+     1,
+     2,
+     3,
+     1
+    ],
+    3
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     2,
+     1,
+     2
+    ],
+    1
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     1
+    ],
+    0
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     1,
+     1
+    ],
+    0
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     1,
+     1
+    ],
+    1
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     1,
+     2,
+     1
+    ],
+    1
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     1
+    ],
+    1
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     1,
+     0
+    ],
+    1
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     6,
+     5,
+     3,
+     4,
+     0,
+     2,
+     6,
+     4
+    ],
+    3
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     1,
+     5,
+     1,
+     2,
+     1,
+     5
+    ],
+    2
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     1,
+     4,
+     1,
+     6,
+     3,
+     1,
+     4,
+     5,
+     3
+    ],
+    1
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     6,
+     5,
+     4
+    ],
+    1
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     3,
+     1,
+     0,
+     2,
+     4,
+     1,
+     1,
+     3,
+     1,
+     4,
+     5,
+     2
+    ],
+    5
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     1,
+     0,
+     6,
+     1,
+     3,
+     2,
+     6,
+     5,
+     1,
+     4,
+     0,
+     5
+    ],
+    1
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     4,
+     1,
+     2,
+     5,
+     2,
+     3,
+     4,
+     3,
+     1,
+     3,
+     0
+    ],
+    2
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     0,
+     0
+    ],
+    1
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     0,
+     0,
+     1,
+     1,
+     1,
+     2,
+     5
+    ],
+    2
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     1,
+     3,
+     1,
+     3,
+     1
+    ],
+    4
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     5,
+     4,
+     4,
+     3,
+     6,
+     4,
+     3,
+     5,
+     5
+    ],
+    5
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     0,
+     3,
+     4,
+     1,
+     6,
+     6,
+     5,
+     3,
+     3,
+     4,
+     6,
+     5
+    ],
+    1
+   ],
+   "expected": true
+  }
+ ]
+}

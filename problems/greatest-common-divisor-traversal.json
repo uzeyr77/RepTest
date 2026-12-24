@@ -1,0 +1,249 @@
+{
+ "title": "Greatest Common Divisor Traversal",
+ "function_name": "canTraverseAllPairs",
+ "cases": [
+  {
+   "input": [
+    [
+     4,
+     3,
+     12
+    ]
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     2,
+     3,
+     7
+    ]
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     1
+    ]
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     1,
+     1
+    ]
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     5
+    ]
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     2,
+     3
+    ]
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     4,
+     6,
+     9
+    ]
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     4,
+     29
+    ]
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     38,
+     20,
+     7,
+     28,
+     39,
+     26
+    ]
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     29,
+     17,
+     19,
+     9,
+     1,
+     16
+    ]
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     8,
+     31,
+     1,
+     28
+    ]
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     26,
+     10,
+     38,
+     15,
+     29,
+     15,
+     19
+    ]
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     6,
+     23,
+     28,
+     2,
+     34,
+     14
+    ]
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     36,
+     31,
+     26,
+     10,
+     33,
+     6,
+     36
+    ]
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     5,
+     15,
+     40,
+     14
+    ]
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     32,
+     25,
+     14,
+     38,
+     24,
+     1
+    ]
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     10,
+     12,
+     40,
+     20,
+     6,
+     21
+    ]
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     3,
+     22,
+     2,
+     16,
+     25,
+     25,
+     15,
+     22
+    ]
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     30,
+     14,
+     29,
+     17,
+     39,
+     34,
+     37
+    ]
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     31,
+     11,
+     35,
+     21,
+     11
+    ]
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     26,
+     6,
+     17,
+     20,
+     3,
+     32,
+     7
+    ]
+   ],
+   "expected": false
+  }
+ ]
+}

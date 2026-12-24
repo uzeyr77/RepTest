@@ -1,0 +1,209 @@
+{
+ "title": "Verifying an Alien Dictionary",
+ "function_name": "isAlienSorted",
+ "cases": [
+  {
+   "input": [
+    [
+     "dag",
+     "disk",
+     "dog"
+    ],
+    "hlabcdefgijkmnopqrstuvwxyz"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     "neetcode",
+     "neet"
+    ],
+    "worldabcefghijkmnpqstuvxyz"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     "a"
+    ],
+    "abcdefghijklmnopqrstuvwxyz"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     "apple",
+     "app"
+    ],
+    "abcdefghijklmnopqrstuvwxyz"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     "app",
+     "apple"
+    ],
+    "abcdefghijklmnopqrstuvwxyz"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     "h",
+     "f"
+    ],
+    "hcrfkqonebjtysauzmdlgvixpw"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     "sns",
+     "nssk",
+     "gggg"
+    ],
+    "skngzpocmehbdvqjrytuawxilf"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     "ezz"
+    ],
+    "hdzeiwfmqsujygklbpnrxcvtoa"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     "vvvs",
+     "am",
+     "mvv",
+     "sa",
+     "ssmm"
+    ],
+    "vamswpjdyflckhzetgqoruinxb"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     "wwe",
+     "zy"
+    ],
+    "wyezvnsprtqlichdbjgmauofkx"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     "q"
+    ],
+    "qcetyrkbzjvxfldmpnisowhgua"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     "jtt",
+     "t",
+     "wc",
+     "ww"
+    ],
+    "jtcwnfagozbivpydmlhxrueksq"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     "xbl",
+     "l",
+     "l",
+     "bl",
+     "bb"
+    ],
+    "xlvbcthdypnzfksqruajmgiowe"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     "ip"
+    ],
+    "jidpgbxsulrtcmnkhqfwzyvoae"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     "euv",
+     "evvu"
+    ],
+    "sevuqfghxnztcwkorbdailjpmy"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     "em",
+     "e",
+     "dms"
+    ],
+    "mesdwqzxbvtcpfoiulhgajyrkn"
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     "d",
+     "t",
+     "xxx"
+    ],
+    "dqtxocyapvzlgekwfibmhnrujs"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     "gzrr",
+     "r",
+     "zgrg"
+    ],
+    "grzfokjvltspxwehmqinbudcay"
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     "gupg",
+     "cu",
+     "ppug",
+     "ucg",
+     "up",
+     "uu"
+    ],
+    "upcgbalrfdxievstnymkzqwojh"
+   ],
+   "expected": false
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "title": "Excel Sheet Column Title",
+ "function_name": "convertToTitle",
+ "cases": [
+  {
+   "input": [
+    32
+   ],
+   "expected": "AF"
+  },
+  {
+   "input": [
+    53
+   ],
+   "expected": "BA"
+  },
+  {
+   "input": [
+    1
+   ],
+   "expected": "A"
+  },
+  {
+   "input": [
+    26
+   ],
+   "expected": "Z"
+  },
+  {
+   "input": [
+    27
+   ],
+   "expected": "AA"
+  },
+  {
+   "input": [
+    28
+   ],
+   "expected": "AB"
+  },
+  {
+   "input": [
+    52
+   ],
+   "expected": "AZ"
+  },
+  {
+   "input": [
+    701
+   ],
+   "expected": "ZY"
+  },
+  {
+   "input": [
+    702
+   ],
+   "expected": "ZZ"
+  },
+  {
+   "input": [
+    2147483647
+   ],
+   "expected": "FXSHRXW"
+  },
+  {
+   "input": [
+    7610
+   ],
+   "expected": "KFR"
+  },
+  {
+   "input": [
+    9851
+   ],
+   "expected": "NNW"
+  },
+  {
+   "input": [
+    13235
+   ],
+   "expected": "SOA"
+  },
+  {
+   "input": [
+    5801
+   ],
+   "expected": "HOC"
+  },
+  {
+   "input": [
+    5922
+   ],
+   "expected": "HST"
+  },
+  {
+   "input": [
+    3762
+   ],
+   "expected": "ENR"
+  },
+  {
+   "input": [
+    15826
+   ],
+   "expected": "WJR"
+  },
+  {
+   "input": [
+    1870
+   ],
+   "expected": "BSX"
+  },
+  {
+   "input": [
+    2989
+   ],
+   "expected": "DJY"
+  },
+  {
+   "input": [
+    9054
+   ],
+   "expected": "MJF"
+  },
+  {
+   "input": [
+    8948
+   ],
+   "expected": "MFD"
+  },
+  {
+   "input": [
+    18446
+   ],
+   "expected": "AAGL"
+  },
+  {
+   "input": [
+    2756
+   ],
+   "expected": "DAZ"
+  },
+  {
+   "input": [
+    19941
+   ],
+   "expected": "ACLY"
+  }
+ ]
+}

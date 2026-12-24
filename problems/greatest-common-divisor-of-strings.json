@@ -1,0 +1,139 @@
+{
+ "title": "Greatest Common Divisor of Strings",
+ "function_name": "gcdOfStrings",
+ "cases": [
+  {
+   "input": [
+    "ABAB",
+    "AB"
+   ],
+   "expected": "AB"
+  },
+  {
+   "input": [
+    "NANANA",
+    "NANA"
+   ],
+   "expected": "NA"
+  },
+  {
+   "input": [
+    "A",
+    "A"
+   ],
+   "expected": "A"
+  },
+  {
+   "input": [
+    "A",
+    "B"
+   ],
+   "expected": ""
+  },
+  {
+   "input": [
+    "ABAB",
+    "ABA"
+   ],
+   "expected": ""
+  },
+  {
+   "input": [
+    "bbbbbbbbb",
+    "bbbbbbbbbb"
+   ],
+   "expected": "b"
+  },
+  {
+   "input": [
+    "abbabb",
+    "abbb"
+   ],
+   "expected": ""
+  },
+  {
+   "input": [
+    "bbabbabba",
+    "bbabbabba"
+   ],
+   "expected": "bbabbabba"
+  },
+  {
+   "input": [
+    "abbabb",
+    "abbabbabbabb"
+   ],
+   "expected": "abbabb"
+  },
+  {
+   "input": [
+    "aaaa",
+    "aaaaaa"
+   ],
+   "expected": "aa"
+  },
+  {
+   "input": [
+    "aaaa",
+    "aaa"
+   ],
+   "expected": "a"
+  },
+  {
+   "input": [
+    "bb",
+    "bb"
+   ],
+   "expected": "bb"
+  },
+  {
+   "input": [
+    "b",
+    "bb"
+   ],
+   "expected": "b"
+  },
+  {
+   "input": [
+    "aaaa",
+    "aaaa"
+   ],
+   "expected": "aaaa"
+  },
+  {
+   "input": [
+    "b",
+    "b"
+   ],
+   "expected": "b"
+  },
+  {
+   "input": [
+    "abaabaabaaba",
+    "abaa"
+   ],
+   "expected": ""
+  },
+  {
+   "input": [
+    "bab",
+    "babbabbab"
+   ],
+   "expected": "bab"
+  },
+  {
+   "input": [
+    "ab",
+    "abab"
+   ],
+   "expected": "ab"
+  },
+  {
+   "input": [
+    "a",
+    "aaaa"
+   ],
+   "expected": "a"
+  }
+ ]
+}

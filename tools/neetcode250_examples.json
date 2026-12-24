@@ -1,0 +1,3245 @@
+{
+ "4sum": {
+  "title": "4Sum",
+  "examples": [
+   {
+    "input": [
+     [
+      3,
+      2,
+      3,
+      -3,
+      1,
+      0
+     ],
+     3
+    ]
+   },
+   {
+    "input": [
+     [
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      -1
+     ],
+     2
+    ]
+   }
+  ]
+ },
+ "accounts-merge": {
+  "title": "Accounts Merge",
+  "examples": [
+   {
+    "input": [
+     [
+      [
+       "neet",
+       "neet@gmail.com",
+       "neet_dsa@gmail.com"
+      ],
+      [
+       "alice",
+       "alice@gmail.com"
+      ],
+      [
+       "neet",
+       "bob@gmail.com",
+       "neet@gmail.com"
+      ],
+      [
+       "neet",
+       "neetcode@gmail.com"
+      ]
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       "James",
+       "james@mail.com"
+      ],
+      [
+       "James",
+       "james@mail.co"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "add-binary": {
+  "title": "Add Binary",
+  "examples": [
+   {
+    "input": [
+     "101",
+     "10"
+    ]
+   },
+   {
+    "input": [
+     "10010",
+     "111"
+    ]
+   }
+  ]
+ },
+ "asteroid-collision": {
+  "title": "Asteroid Collision",
+  "examples": [
+   {
+    "input": [
+     [
+      2,
+      4,
+      -4,
+      -1
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      5,
+      5
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      7,
+      -3,
+      9
+     ]
+    ]
+   }
+  ]
+ },
+ "baseball-game": {
+  "title": "Baseball Game",
+  "examples": [
+   {
+    "input": [
+     [
+      "1",
+      "2",
+      "+",
+      "C",
+      "5",
+      "D"
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      "5",
+      "D",
+      "+",
+      "C"
+     ]
+    ]
+   }
+  ]
+ },
+ "best-time-to-buy-and-sell-stock-ii": {
+  "title": "Best Time to Buy and Sell Stock II",
+  "examples": [
+   {
+    "input": [
+     [
+      7,
+      1,
+      5,
+      3,
+      6,
+      4
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ "binary-tree-inorder-traversal": {
+  "title": "Binary Tree Inorder Traversal",
+  "examples": [
+   {
+    "input": [
+     [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      1,
+      2,
+      3,
+      null,
+      4,
+      5,
+      null
+     ]
+    ]
+   },
+   {
+    "input": [
+     []
+    ]
+   }
+  ]
+ },
+ "binary-tree-postorder-traversal": {
+  "title": "Binary Tree Postorder Traversal",
+  "examples": [
+   {
+    "input": [
+     [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      1,
+      2,
+      3,
+      null,
+      4,
+      5,
+      null
+     ]
+    ]
+   },
+   {
+    "input": [
+     []
+    ]
+   }
+  ]
+ },
+ "binary-tree-preorder-traversal": {
+  "title": "Binary Tree Preorder Traversal",
+  "examples": [
+   {
+    "input": [
+     [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      1,
+      2,
+      3,
+      null,
+      4,
+      5,
+      null
+     ]
+    ]
+   },
+   {
+    "input": [
+     []
+    ]
+   }
+  ]
+ },
+ "bitwise-and-of-numbers-range": {
+  "title": "Bitwise AND of Numbers Range",
+  "examples": [
+   {
+    "input": [
+     1,
+     5
+    ]
+   },
+   {
+    "input": [
+     10,
+     12
+    ]
+   }
+  ]
+ },
+ "boats-to-save-people": {
+  "title": "Boats to Save People",
+  "examples": [
+   {
+    "input": [
+     [
+      5,
+      1,
+      4,
+      2
+     ],
+     6
+    ]
+   },
+   {
+    "input": [
+     [
+      1,
+      3,
+      2,
+      3,
+      2
+     ],
+     3
+    ]
+   }
+  ]
+ },
+ "build-a-matrix-with-conditions": {
+  "title": "Build a Matrix With Conditions",
+  "examples": [
+   {
+    "input": [
+     3,
+     [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      [
+       3,
+       1
+      ],
+      [
+       2,
+       3
+      ]
+     ]
+    ]
+   },
+   {
+    "input": [
+     3,
+     [
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      [
+       2,
+       1
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "candy": {
+  "title": "Candy",
+  "examples": [
+   {
+    "input": [
+     [
+      4,
+      3,
+      5
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      2,
+      3,
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ "capacity-to-ship-packages-within-d-days": {
+  "title": "Capacity to Ship Packages Within D Days",
+  "examples": [
+   {
+    "input": [
+     [
+      2,
+      4,
+      6,
+      1,
+      3,
+      10
+     ],
+     4
+    ]
+   },
+   {
+    "input": [
+     [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     5
+    ]
+   },
+   {
+    "input": [
+     [
+      1,
+      5,
+      4,
+      4,
+      2,
+      3
+     ],
+     3
+    ]
+   }
+  ]
+ },
+ "car-pooling": {
+  "title": "Car Pooling",
+  "examples": [
+   {
+    "input": [
+     [
+      [
+       4,
+       1,
+       2
+      ],
+      [
+       3,
+       2,
+       4
+      ]
+     ],
+     4
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       2,
+       1,
+       3
+      ],
+      [
+       3,
+       2,
+       4
+      ]
+     ],
+     4
+    ]
+   }
+  ]
+ },
+ "combination-sum-iv": {
+  "title": "Combination Sum IV",
+  "examples": [
+   {
+    "input": [
+     [
+      3,
+      1,
+      2
+     ],
+     4
+    ]
+   },
+   {
+    "input": [
+     [
+      1
+     ],
+     3
+    ]
+   }
+  ]
+ },
+ "combinations": {
+  "title": "Combinations",
+  "examples": [
+   {
+    "input": [
+     3,
+     2
+    ]
+   },
+   {
+    "input": [
+     3,
+     3
+    ]
+   }
+  ]
+ },
+ "concatenation-of-array": {
+  "title": "Concatenation of Array",
+  "examples": [
+   {
+    "input": [
+     [
+      1,
+      4,
+      1,
+      2
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      22,
+      21,
+      20,
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ "construct-quad-tree": {
+  "title": "Construct Quad Tree",
+  "examples": [
+   {
+    "input": [
+     [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       1,
+       1,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "contains-duplicate-ii": {
+  "title": "Contains Duplicate II",
+  "examples": [
+   {
+    "input": [
+     [
+      1,
+      2,
+      3,
+      1
+     ],
+     3
+    ]
+   },
+   {
+    "input": [
+     [
+      2,
+      1,
+      2
+     ],
+     1
+    ]
+   }
+  ]
+ },
+ "course-schedule-iv": {
+  "title": "Course Schedule IV",
+  "examples": [
+   {
+    "input": [
+     4,
+     [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ]
+    ]
+   },
+   {
+    "input": [
+     2,
+     [
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      [
+       0,
+       1
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "decode-string": {
+  "title": "Decode String",
+  "examples": [
+   {
+    "input": [
+     "2[a3[b]]c"
+    ]
+   },
+   {
+    "input": [
+     "axb3[z]4[c]"
+    ]
+   },
+   {
+    "input": [
+     "ab2[c]3[d]1[x]"
+    ]
+   }
+  ]
+ },
+ "delete-leaves-with-a-given-value": {
+  "title": "Delete Leaves With a Given Value",
+  "examples": [
+   {
+    "input": [
+     [
+      1,
+      2,
+      3,
+      5,
+      2,
+      2,
+      5
+     ],
+     2
+    ]
+   },
+   {
+    "input": [
+     [
+      3,
+      null,
+      3,
+      3
+     ],
+     3
+    ]
+   }
+  ]
+ },
+ "delete-node-in-a-bst": {
+  "title": "Delete Node in a BST",
+  "examples": [
+   {
+    "input": [
+     [
+      5,
+      3,
+      9,
+      1,
+      4
+     ],
+     3
+    ]
+   },
+   {
+    "input": [
+     [
+      5,
+      3,
+      6,
+      null,
+      4,
+      null,
+      10,
+      null,
+      null,
+      7
+     ],
+     3
+    ]
+   }
+  ]
+ },
+ "design-circular-queue": {
+  "title": "Design Circular Queue",
+  "examples": [
+   {
+    "input": [
+     [
+      "MyCircularQueue",
+      "enQueue",
+      "enQueue",
+      "enQueue",
+      "enQueue",
+      "Rear",
+      "isFull",
+      "deQueue",
+      "enQueue",
+      "Rear"
+     ],
+     [
+      [
+       3
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [],
+      [],
+      [],
+      [
+       4
+      ],
+      []
+     ]
+    ]
+   }
+  ]
+ },
+ "design-hashmap": {
+  "title": "Design HashMap",
+  "examples": [
+   {
+    "input": [
+     [
+      "MyHashMap",
+      "put",
+      "put",
+      "get",
+      "get",
+      "put",
+      "get",
+      "remove",
+      "get"
+     ],
+     [
+      [],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       1
+      ],
+      [
+       3
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       2
+      ],
+      [
+       2
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "design-hashset": {
+  "title": "Design HashSet",
+  "examples": [
+   {
+    "input": [
+     [
+      "MyHashSet",
+      "add",
+      "add",
+      "contains",
+      "contains",
+      "add",
+      "contains",
+      "remove",
+      "contains"
+     ],
+     [
+      [],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ],
+      [
+       3
+      ],
+      [
+       2
+      ],
+      [
+       2
+      ],
+      [
+       2
+      ],
+      [
+       2
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "dota2-senate": {
+  "title": "Dota2 Senate",
+  "examples": [
+   {
+    "input": [
+     "RRDDD"
+    ]
+   },
+   {
+    "input": [
+     "RD"
+    ]
+   }
+  ]
+ },
+ "evaluate-division": {
+  "title": "Evaluate Division",
+  "examples": [
+   {
+    "input": [
+     [
+      [
+       "a",
+       "b"
+      ],
+      [
+       "b",
+       "c"
+      ],
+      [
+       "ab",
+       "bc"
+      ]
+     ],
+     [
+      4.0,
+      1.0,
+      3.25
+     ],
+     [
+      [
+       "a",
+       "c"
+      ],
+      [
+       "b",
+       "a"
+      ],
+      [
+       "c",
+       "c"
+      ],
+      [
+       "ab",
+       "a"
+      ],
+      [
+       "d",
+       "d"
+      ]
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       "a",
+       "b"
+      ]
+     ],
+     [
+      0.5
+     ],
+     [
+      [
+       "a",
+       "b"
+      ],
+      [
+       "b",
+       "a"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "excel-sheet-column-title": {
+  "title": "Excel Sheet Column Title",
+  "examples": [
+   {
+    "input": [
+     32
+    ]
+   },
+   {
+    "input": [
+     53
+    ]
+   }
+  ]
+ },
+ "extra-characters-in-a-string": {
+  "title": "Extra Characters in a String",
+  "examples": [
+   {
+    "input": [
+     "neetcodes",
+     [
+      "neet",
+      "code",
+      "neetcode"
+     ]
+    ]
+   },
+   {
+    "input": [
+     "neetcodde",
+     [
+      "neet",
+      "code",
+      "neetcode"
+     ]
+    ]
+   }
+  ]
+ },
+ "find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree": {
+  "title": "Find Critical and Pseudo Critical Edges in Minimum Spanning Tree",
+  "examples": [
+   {
+    "input": [
+     4,
+     [
+      [
+       0,
+       3,
+       2
+      ],
+      [
+       0,
+       2,
+       5
+      ],
+      [
+       1,
+       2,
+       4
+      ]
+     ]
+    ]
+   },
+   {
+    "input": [
+     5,
+     [
+      [
+       0,
+       3,
+       2
+      ],
+      [
+       0,
+       4,
+       2
+      ],
+      [
+       1,
+       3,
+       2
+      ],
+      [
+       3,
+       4,
+       2
+      ],
+      [
+       2,
+       3,
+       1
+      ],
+      [
+       1,
+       2,
+       3
+      ],
+      [
+       0,
+       1,
+       1
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "find-in-mountain-array": {
+  "title": "Find in Mountain Array",
+  "examples": [
+   {
+    "input": [
+     2,
+     [
+      2,
+      4,
+      5,
+      2,
+      1
+     ]
+    ]
+   },
+   {
+    "input": [
+     6,
+     [
+      1,
+      2,
+      3,
+      4,
+      2,
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ "find-k-closest-elements": {
+  "title": "Find K Closest Elements",
+  "examples": [
+   {
+    "input": [
+     [
+      2,
+      4,
+      5,
+      8
+     ],
+     2,
+     6
+    ]
+   },
+   {
+    "input": [
+     [
+      2,
+      3,
+      4
+     ],
+     3,
+     1
+    ]
+   }
+  ]
+ },
+ "find-the-town-judge": {
+  "title": "Find the Town Judge",
+  "examples": [
+   {
+    "input": [
+     4,
+     [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       3
+      ],
+      [
+       2,
+       3
+      ]
+     ]
+    ]
+   },
+   {
+    "input": [
+     3,
+     [
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       2
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "first-missing-positive": {
+  "title": "First Missing Positive",
+  "examples": [
+   {
+    "input": [
+     [
+      -2,
+      -1,
+      0
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      1,
+      2,
+      4
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      1,
+      2,
+      4,
+      5,
+      6,
+      3,
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ "greatest-common-divisor-of-strings": {
+  "title": "Greatest Common Divisor of Strings",
+  "examples": [
+   {
+    "input": [
+     "ABAB",
+     "AB"
+    ]
+   },
+   {
+    "input": [
+     "NANANA",
+     "NANA"
+    ]
+   }
+  ]
+ },
+ "greatest-common-divisor-traversal": {
+  "title": "Greatest Common Divisor Traversal",
+  "examples": [
+   {
+    "input": [
+     [
+      4,
+      3,
+      12
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      2,
+      3,
+      7
+     ]
+    ]
+   }
+  ]
+ },
+ "guess-number-higher-or-lower": {
+  "title": "Guess Number Higher or Lower",
+  "examples": [
+   {
+    "input": [
+     5
+    ],
+    "pick": 3
+   },
+   {
+    "input": [
+     15
+    ],
+    "pick": 10
+   },
+   {
+    "input": [
+     1
+    ],
+    "pick": 1
+   }
+  ]
+ },
+ "house-robber-iii": {
+  "title": "House Robber III",
+  "examples": [
+   {
+    "input": [
+     [
+      1,
+      4,
+      null,
+      2,
+      3,
+      3
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      1,
+      null,
+      2,
+      3,
+      5,
+      4,
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ "implement-queue-using-stacks": {
+  "title": "Implement Queue using Stacks",
+  "examples": [
+   {
+    "input": [
+     [
+      "MyQueue",
+      "push",
+      "push",
+      "peek",
+      "pop",
+      "empty"
+     ],
+     [
+      [],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [],
+      [],
+      []
+     ]
+    ]
+   }
+  ]
+ },
+ "implement-stack-using-queues": {
+  "title": "Implement Stack Using Queues",
+  "examples": [
+   {
+    "input": [
+     [
+      "MyStack",
+      "push",
+      "push",
+      "top",
+      "pop",
+      "empty"
+     ],
+     [
+      [],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [],
+      [],
+      []
+     ]
+    ]
+   }
+  ]
+ },
+ "insert-greatest-common-divisors-in-linked-list": {
+  "title": "Insert Greatest Common Divisors in Linked List",
+  "examples": [
+   {
+    "input": [
+     [
+      12,
+      3,
+      4,
+      6
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      2,
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ "insert-into-a-binary-search-tree": {
+  "title": "Insert into a Binary Search Tree",
+  "examples": [
+   {
+    "input": [
+     [
+      5,
+      3,
+      9,
+      1,
+      4
+     ],
+     6
+    ]
+   },
+   {
+    "input": [
+     [
+      5,
+      3,
+      6,
+      null,
+      4,
+      null,
+      10,
+      null,
+      null,
+      7
+     ],
+     9
+    ]
+   }
+  ]
+ },
+ "integer-break": {
+  "title": "Integer Break",
+  "examples": [
+   {
+    "input": [
+     4
+    ]
+   },
+   {
+    "input": [
+     12
+    ]
+   }
+  ]
+ },
+ "ipo": {
+  "title": "IPO",
+  "examples": [
+   {
+    "input": [
+     3,
+     0,
+     [
+      1,
+      4,
+      2,
+      3
+     ],
+     [
+      0,
+      3,
+      1,
+      1
+     ]
+    ]
+   },
+   {
+    "input": [
+     4,
+     2,
+     [
+      2,
+      3,
+      1,
+      5,
+      3
+     ],
+     [
+      4,
+      4,
+      2,
+      3,
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ "island-perimeter": {
+  "title": "Island Perimeter",
+  "examples": [
+   {
+    "input": [
+     [
+      [
+       1,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ]
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       1,
+       0
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "jump-game-vii": {
+  "title": "Jump Game VII",
+  "examples": [
+   {
+    "input": [
+     "00110010",
+     2,
+     4
+    ]
+   },
+   {
+    "input": [
+     "0010",
+     1,
+     1
+    ]
+   }
+  ]
+ },
+ "last-stone-weight-ii": {
+  "title": "Last Stone Weight II",
+  "examples": [
+   {
+    "input": [
+     [
+      2,
+      4,
+      1,
+      5,
+      6,
+      3
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      4,
+      4,
+      1,
+      7,
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ "lemonade-change": {
+  "title": "Lemonade Change",
+  "examples": [
+   {
+    "input": [
+     [
+      5,
+      10,
+      5,
+      5,
+      20
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      5,
+      20,
+      10,
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ "lfu-cache": {
+  "title": "LFU Cache",
+  "examples": [
+   {
+    "input": [
+     [
+      "LFUCache",
+      "put",
+      "put",
+      "get",
+      "put",
+      "get",
+      "get",
+      "put",
+      "get",
+      "get",
+      "get"
+     ],
+     [
+      [
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       1
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       1
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "longest-common-prefix": {
+  "title": "Longest Common Prefix",
+  "examples": [
+   {
+    "input": [
+     [
+      "bat",
+      "bag",
+      "bank",
+      "band"
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      "dance",
+      "dag",
+      "danger",
+      "damage"
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      "neet",
+      "feet"
+     ]
+    ]
+   }
+  ]
+ },
+ "longest-happy-string": {
+  "title": "Longest Happy String",
+  "examples": [
+   {
+    "input": [
+     3,
+     4,
+     2
+    ]
+   },
+   {
+    "input": [
+     0,
+     1,
+     5
+    ]
+   }
+  ]
+ },
+ "longest-turbulent-subarray": {
+  "title": "Longest Turbulent Subarray",
+  "examples": [
+   {
+    "input": [
+     [
+      2,
+      4,
+      3,
+      2,
+      2,
+      5,
+      1,
+      4
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      1,
+      1,
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ "majority-element": {
+  "title": "Majority Element",
+  "examples": [
+   {
+    "input": [
+     [
+      5,
+      5,
+      1,
+      1,
+      1,
+      5,
+      5
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      2,
+      2,
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ "majority-element-ii": {
+  "title": "Majority Element II",
+  "examples": [
+   {
+    "input": [
+     [
+      5,
+      2,
+      3,
+      2,
+      2,
+      2,
+      2,
+      5,
+      5,
+      5
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      4,
+      4,
+      4,
+      4,
+      4
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      1,
+      2,
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ "matchsticks-to-square": {
+  "title": "Matchsticks to Square",
+  "examples": [
+   {
+    "input": [
+     [
+      1,
+      3,
+      4,
+      2,
+      2,
+      4
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      1,
+      5,
+      6,
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ "maximum-frequency-stack": {
+  "title": "Maximum Frequency Stack",
+  "examples": [
+   {
+    "input": [
+     [
+      "FreqStack",
+      "push",
+      "push",
+      "push",
+      "push",
+      "push",
+      "push",
+      "pop",
+      "pop",
+      "pop",
+      "pop"
+     ],
+     [
+      [],
+      [
+       5
+      ],
+      [
+       7
+      ],
+      [
+       5
+      ],
+      [
+       7
+      ],
+      [
+       4
+      ],
+      [
+       5
+      ],
+      [],
+      [],
+      [],
+      []
+     ]
+    ]
+   }
+  ]
+ },
+ "maximum-sum-circular-subarray": {
+  "title": "Maximum Sum Circular Subarray",
+  "examples": [
+   {
+    "input": [
+     [
+      -2,
+      4,
+      -5,
+      4,
+      -5,
+      9,
+      4
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      2,
+      3,
+      -4
+     ]
+    ]
+   }
+  ]
+ },
+ "meeting-rooms-iii": {
+  "title": "Meeting Rooms III",
+  "examples": [
+   {
+    "input": [
+     2,
+     [
+      [
+       1,
+       10
+      ],
+      [
+       2,
+       10
+      ],
+      [
+       3,
+       10
+      ],
+      [
+       4,
+       10
+      ]
+     ]
+    ]
+   },
+   {
+    "input": [
+     3,
+     [
+      [
+       1,
+       20
+      ],
+      [
+       2,
+       10
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       6,
+       8
+      ],
+      [
+       4,
+       9
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "merge-sorted-array": {
+  "title": "Merge Sorted Array",
+  "examples": [
+   {
+    "input": [
+     [
+      10,
+      20,
+      20,
+      40,
+      0,
+      0
+     ],
+     4,
+     [
+      1,
+      2
+     ],
+     2
+    ]
+   },
+   {
+    "input": [
+     [
+      0,
+      0
+     ],
+     0,
+     [
+      1,
+      2
+     ],
+     2
+    ]
+   }
+  ]
+ },
+ "merge-strings-alternately": {
+  "title": "Merge Strings Alternately",
+  "examples": [
+   {
+    "input": [
+     "abc",
+     "xyz"
+    ]
+   },
+   {
+    "input": [
+     "ab",
+     "abbxxc"
+    ]
+   }
+  ]
+ },
+ "minimum-array-end": {
+  "title": "Minimum Array End",
+  "examples": [
+   {
+    "input": [
+     3,
+     2
+    ]
+   },
+   {
+    "input": [
+     5,
+     3
+    ]
+   }
+  ]
+ },
+ "minimum-height-trees": {
+  "title": "Minimum Height Trees",
+  "examples": [
+   {
+    "input": [
+     5,
+     [
+      [
+       0,
+       1
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4,
+       1
+      ]
+     ]
+    ]
+   },
+   {
+    "input": [
+     4,
+     [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       0
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "minimum-path-sum": {
+  "title": "Minimum Path Sum",
+  "examples": [
+   {
+    "input": [
+     [
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       5,
+       4,
+       2
+      ],
+      [
+       1,
+       1,
+       3
+      ]
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "minimum-size-subarray-sum": {
+  "title": "Minimum Size Subarray Sum",
+  "examples": [
+   {
+    "input": [
+     10,
+     [
+      2,
+      1,
+      5,
+      1,
+      5,
+      3
+     ]
+    ]
+   },
+   {
+    "input": [
+     5,
+     [
+      1,
+      2,
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ "n-queens-ii": {
+  "title": "N-Queens II",
+  "examples": [
+   {
+    "input": [
+     4
+    ]
+   },
+   {
+    "input": [
+     1
+    ]
+   }
+  ]
+ },
+ "n-th-tribonacci-number": {
+  "title": "N-th Tribonacci Number",
+  "examples": [
+   {
+    "input": [
+     3
+    ]
+   },
+   {
+    "input": [
+     21
+    ]
+   }
+  ]
+ },
+ "online-stock-span": {
+  "title": "Online Stock Span",
+  "examples": [
+   {
+    "input": [
+     [
+      "StockSpanner",
+      "next",
+      "next",
+      "next",
+      "next",
+      "next",
+      "next",
+      "next"
+     ],
+     [
+      [],
+      [
+       100
+      ],
+      [
+       80
+      ],
+      [
+       60
+      ],
+      [
+       70
+      ],
+      [
+       60
+      ],
+      [
+       75
+      ],
+      [
+       85
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "open-the-lock": {
+  "title": "Open the Lock",
+  "examples": [
+   {
+    "input": [
+     [
+      "1111",
+      "0120",
+      "2020",
+      "3333"
+     ],
+     "5555"
+    ]
+   },
+   {
+    "input": [
+     [
+      "4443",
+      "4445",
+      "4434",
+      "4454",
+      "4344",
+      "4544",
+      "3444",
+      "5444"
+     ],
+     "4444"
+    ]
+   }
+  ]
+ },
+ "partition-to-k-equal-sum-subsets": {
+  "title": "Partition to K Equal Sum Subsets",
+  "examples": [
+   {
+    "input": [
+     [
+      2,
+      4,
+      1,
+      3,
+      5
+     ],
+     3
+    ]
+   },
+   {
+    "input": [
+     [
+      1,
+      2,
+      3,
+      4
+     ],
+     3
+    ]
+   }
+  ]
+ },
+ "path-with-minimum-effort": {
+  "title": "Path with Minimum Effort",
+  "examples": [
+   {
+    "input": [
+     [
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       3,
+       2,
+       4
+      ],
+      [
+       2,
+       5,
+       4
+      ]
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       2
+      ],
+      [
+       6,
+       5,
+       2
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "perfect-squares": {
+  "title": "Perfect Squares",
+  "examples": [
+   {
+    "input": [
+     13
+    ]
+   },
+   {
+    "input": [
+     6
+    ]
+   }
+  ]
+ },
+ "permutations-ii": {
+  "title": "Permutations II",
+  "examples": [
+   {
+    "input": [
+     [
+      1,
+      1,
+      2
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      2,
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ "range-sum-query-2d-immutable": {
+  "title": "Range Sum Query 2D Immutable",
+  "examples": [
+   {
+    "input": [
+     [
+      "NumMatrix",
+      "sumRegion",
+      "sumRegion",
+      "sumRegion"
+     ],
+     [
+      [
+       [
+        [
+         3,
+         0,
+         1,
+         4,
+         2
+        ],
+        [
+         5,
+         6,
+         3,
+         2,
+         1
+        ],
+        [
+         1,
+         2,
+         0,
+         1,
+         5
+        ],
+        [
+         4,
+         1,
+         0,
+         1,
+         7
+        ],
+        [
+         1,
+         0,
+         3,
+         0,
+         5
+        ]
+       ]
+      ],
+      [
+       2,
+       1,
+       4,
+       3
+      ],
+      [
+       1,
+       1,
+       2,
+       2
+      ],
+      [
+       1,
+       2,
+       2,
+       4
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "remove-duplicates-from-sorted-array": {
+  "title": "Remove Duplicates From Sorted Array",
+  "examples": [
+   {
+    "input": [
+     [
+      1,
+      1,
+      2,
+      3,
+      4
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      2,
+      10,
+      10,
+      30,
+      30,
+      30
+     ]
+    ]
+   }
+  ]
+ },
+ "remove-element": {
+  "title": "Remove Element",
+  "examples": [
+   {
+    "input": [
+     [
+      3,
+      2,
+      2,
+      3
+     ],
+     3
+    ]
+   },
+   {
+    "input": [
+     [
+      0,
+      1,
+      2,
+      2,
+      3,
+      0,
+      4,
+      2
+     ],
+     2
+    ]
+   }
+  ]
+ },
+ "reorganize-string": {
+  "title": "Reorganize String",
+  "examples": [
+   {
+    "input": [
+     "axyy"
+    ]
+   },
+   {
+    "input": [
+     "abbccdd"
+    ]
+   },
+   {
+    "input": [
+     "ccccd"
+    ]
+   }
+  ]
+ },
+ "reverse-linked-list-ii": {
+  "title": "Reverse Linked List II",
+  "examples": [
+   {
+    "input": [
+     [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     1,
+     3
+    ]
+   },
+   {
+    "input": [
+     [
+      1,
+      1
+     ],
+     1,
+     1
+    ]
+   }
+  ]
+ },
+ "reverse-string": {
+  "title": "Reverse String",
+  "examples": [
+   {
+    "input": [
+     [
+      "n",
+      "e",
+      "e",
+      "t"
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      "r",
+      "a",
+      "c",
+      "e",
+      "c",
+      "a",
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "roman-to-integer": {
+  "title": "Roman to Integer",
+  "examples": [
+   {
+    "input": [
+     "III"
+    ]
+   },
+   {
+    "input": [
+     "XLIX"
+    ]
+   }
+  ]
+ },
+ "rotate-array": {
+  "title": "Rotate Array",
+  "examples": [
+   {
+    "input": [
+     [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     4
+    ]
+   },
+   {
+    "input": [
+     [
+      1000,
+      2,
+      4,
+      -3
+     ],
+     2
+    ]
+   }
+  ]
+ },
+ "search-in-rotated-sorted-array-ii": {
+  "title": "Search in Rotated Sorted Array II",
+  "examples": [
+   {
+    "input": [
+     [
+      3,
+      4,
+      4,
+      5,
+      6,
+      1,
+      2,
+      2
+     ],
+     1
+    ]
+   },
+   {
+    "input": [
+     [
+      3,
+      5,
+      6,
+      0,
+      0,
+      1,
+      2
+     ],
+     4
+    ]
+   }
+  ]
+ },
+ "search-insert-position": {
+  "title": "Search Insert Position",
+  "examples": [
+   {
+    "input": [
+     [
+      -1,
+      0,
+      2,
+      4,
+      6,
+      8
+     ],
+     5
+    ]
+   },
+   {
+    "input": [
+     [
+      -1,
+      0,
+      2,
+      4,
+      6,
+      8
+     ],
+     10
+    ]
+   }
+  ]
+ },
+ "simplify-path": {
+  "title": "Simplify Path",
+  "examples": [
+   {
+    "input": [
+     "/neetcode/practice//...///../courses"
+    ]
+   },
+   {
+    "input": [
+     "/..//"
+    ]
+   },
+   {
+    "input": [
+     "/..//_home/a/b/..///"
+    ]
+   }
+  ]
+ },
+ "single-threaded-cpu": {
+  "title": "Single Threaded CPU",
+  "examples": [
+   {
+    "input": [
+     [
+      [
+       1,
+       4
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       2,
+       1
+      ]
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       5,
+       2
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       4,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "sort-an-array": {
+  "title": "Sort an Array",
+  "examples": [
+   {
+    "input": [
+     [
+      10,
+      9,
+      1,
+      1,
+      1,
+      2,
+      3,
+      1
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      5,
+      10,
+      2,
+      1,
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ "sort-colors": {
+  "title": "Sort Colors",
+  "examples": [
+   {
+    "input": [
+     [
+      1,
+      0,
+      1,
+      2
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      2,
+      1,
+      0
+     ]
+    ]
+   }
+  ]
+ },
+ "split-array-largest-sum": {
+  "title": "Split Array Largest Sum",
+  "examples": [
+   {
+    "input": [
+     [
+      2,
+      4,
+      10,
+      1,
+      5
+     ],
+     2
+    ]
+   },
+   {
+    "input": [
+     [
+      1,
+      0,
+      2,
+      3,
+      5
+     ],
+     4
+    ]
+   }
+  ]
+ },
+ "sqrtx": {
+  "title": "Sqrt(x)",
+  "examples": [
+   {
+    "input": [
+     9
+    ]
+   },
+   {
+    "input": [
+     13
+    ]
+   }
+  ]
+ },
+ "stone-game": {
+  "title": "Stone Game",
+  "examples": [
+   {
+    "input": [
+     [
+      1,
+      2,
+      3,
+      1
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      2,
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ "stone-game-ii": {
+  "title": "Stone Game II",
+  "examples": [
+   {
+    "input": [
+     [
+      3,
+      1,
+      2,
+      5,
+      7
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      4,
+      3,
+      2,
+      5,
+      10
+     ]
+    ]
+   }
+  ]
+ },
+ "stone-game-iii": {
+  "title": "Stone Game III",
+  "examples": [
+   {
+    "input": [
+     [
+      2,
+      4,
+      3,
+      1
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      1,
+      2,
+      1,
+      5
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      5,
+      -3,
+      3,
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ "subarray-sum-equals-k": {
+  "title": "Subarray Sum Equals K",
+  "examples": [
+   {
+    "input": [
+     [
+      2,
+      -1,
+      1,
+      2
+     ],
+     2
+    ]
+   },
+   {
+    "input": [
+     [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ],
+     4
+    ]
+   }
+  ]
+ },
+ "sum-of-all-subset-xor-totals": {
+  "title": "Sum of All Subsets XOR Total",
+  "examples": [
+   {
+    "input": [
+     [
+      2,
+      4
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      3,
+      1,
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ "transpose-matrix": {
+  "title": "Transpose Matrix",
+  "examples": [
+   {
+    "input": [
+     [
+      [
+       2,
+       1
+      ],
+      [
+       -1,
+       3
+      ]
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       1,
+       0,
+       5
+      ],
+      [
+       2,
+       4,
+       3
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "unique-paths-ii": {
+  "title": "Unique Paths II",
+  "examples": [
+   {
+    "input": [
+     [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0
+      ]
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       0
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "valid-palindrome-ii": {
+  "title": "Valid Palindrome II",
+  "examples": [
+   {
+    "input": [
+     "aca"
+    ]
+   },
+   {
+    "input": [
+     "abbadc"
+    ]
+   },
+   {
+    "input": [
+     "abbda"
+    ]
+   }
+  ]
+ },
+ "verifying-an-alien-dictionary": {
+  "title": "Verifying an Alien Dictionary",
+  "examples": [
+   {
+    "input": [
+     [
+      "dag",
+      "disk",
+      "dog"
+     ],
+     "hlabcdefgijkmnopqrstuvwxyz"
+    ]
+   },
+   {
+    "input": [
+     [
+      "neetcode",
+      "neet"
+     ],
+     "worldabcefghijkmnpqstuvxyz"
+    ]
+   }
+  ]
+ },
+ "word-break-ii": {
+  "title": "Word Break II",
+  "examples": [
+   {
+    "input": [
+     "neetcode",
+     [
+      "neet",
+      "code"
+     ]
+    ]
+   },
+   {
+    "input": [
+     "racecariscar",
+     [
+      "racecar",
+      "race",
+      "car",
+      "is"
+     ]
+    ]
+   },
+   {
+    "input": [
+     "catsincars",
+     [
+      "cats",
+      "cat",
+      "sin",
+      "in",
+      "car"
+     ]
+    ]
+   }
+  ]
+ }
+}

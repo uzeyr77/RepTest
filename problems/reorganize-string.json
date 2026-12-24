@@ -1,0 +1,133 @@
+{
+ "title": "Reorganize String",
+ "function_name": "reorganizeString",
+ "compare": "reorganized",
+ "cases": [
+  {
+   "input": [
+    "axyy"
+   ],
+   "expected": "yaxy"
+  },
+  {
+   "input": [
+    "abbccdd"
+   ],
+   "expected": "bcdabcd"
+  },
+  {
+   "input": [
+    "ccccd"
+   ],
+   "expected": ""
+  },
+  {
+   "input": [
+    "a"
+   ],
+   "expected": "a"
+  },
+  {
+   "input": [
+    "aa"
+   ],
+   "expected": ""
+  },
+  {
+   "input": [
+    "aab"
+   ],
+   "expected": "aba"
+  },
+  {
+   "input": [
+    "aaab"
+   ],
+   "expected": ""
+  },
+  {
+   "input": [
+    "abab"
+   ],
+   "expected": "abab"
+  },
+  {
+   "input": [
+    "eeecee"
+   ],
+   "expected": ""
+  },
+  {
+   "input": [
+    "bbbdccddcc"
+   ],
+   "expected": "cbcdbcdbcd"
+  },
+  {
+   "input": [
+    "dddd"
+   ],
+   "expected": ""
+  },
+  {
+   "input": [
+    "bb"
+   ],
+   "expected": ""
+  },
+  {
+   "input": [
+    "ccc"
+   ],
+   "expected": ""
+  },
+  {
+   "input": [
+    "bcb"
+   ],
+   "expected": "bcb"
+  },
+  {
+   "input": [
+    "bbabae"
+   ],
+   "expected": "bababe"
+  },
+  {
+   "input": [
+    "bbbbb"
+   ],
+   "expected": ""
+  },
+  {
+   "input": [
+    "abbabbb"
+   ],
+   "expected": ""
+  },
+  {
+   "input": [
+    "ee"
+   ],
+   "expected": ""
+  },
+  {
+   "input": [
+    "aaaa"
+   ],
+   "expected": ""
+  },
+  {
+   "input": [
+    "eebebb"
+   ],
+   "expected": "bebebe"
+  },
+  {
+   "input": [
+    "aaaaaaa"
+   ],
+   "expected": ""
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "title": "Decode String",
+ "function_name": "decodeString",
+ "cases": [
+  {
+   "input": [
+    "2[a3[b]]c"
+   ],
+   "expected": "abbbabbbc"
+  },
+  {
+   "input": [
+    "axb3[z]4[c]"
+   ],
+   "expected": "axbzzzcccc"
+  },
+  {
+   "input": [
+    "ab2[c]3[d]1[x]"
+   ],
+   "expected": "abccdddx"
+  },
+  {
+   "input": [
+    "a"
+   ],
+   "expected": "a"
+  },
+  {
+   "input": [
+    "10[a]"
+   ],
+   "expected": "aaaaaaaaaa"
+  },
+  {
+   "input": [
+    "2[a2[bc]]"
+   ],
+   "expected": "abcbcabcbc"
+  },
+  {
+   "input": [
+    "abc3[d]ef"
+   ],
+   "expected": "abcdddef"
+  },
+  {
+   "input": [
+    "ababc"
+   ],
+   "expected": "ababc"
+  },
+  {
+   "input": [
+    "3[cb3[bcbbc]]1[bbb]"
+   ],
+   "expected": "cbbcbbcbcbbcbcbbccbbcbbcbcbbcbcbbccbbcbbcbcbbcbcbbcbbb"
+  },
+  {
+   "input": [
+    "2[aaaac]a1[2[abaa]3[b]]"
+   ],
+   "expected": "aaaacaaaacaabaaabaabbb"
+  },
+  {
+   "input": [
+    "bcbab"
+   ],
+   "expected": "bcbab"
+  },
+  {
+   "input": [
+    "1[1[cbc]ccb]"
+   ],
+   "expected": "cbcccb"
+  },
+  {
+   "input": [
+    "2[cc1[bbbca]1[ab]]"
+   ],
+   "expected": "ccbbbcaabccbbbcaab"
+  },
+  {
+   "input": [
+    "b1[ccbc]2[bbabc]"
+   ],
+   "expected": "bccbcbbabcbbabc"
+  },
+  {
+   "input": [
+    "bacb"
+   ],
+   "expected": "bacb"
+  },
+  {
+   "input": [
+    "1[4[b]4[abcbabc]bb]"
+   ],
+   "expected": "bbbbabcbabcabcbabcabcbabcabcbabcbb"
+  },
+  {
+   "input": [
+    "abaa4[caca]"
+   ],
+   "expected": "abaacacacacacacacaca"
+  },
+  {
+   "input": [
+    "3[2[ca]]cabc"
+   ],
+   "expected": "cacacacacacacabc"
+  },
+  {
+   "input": [
+    "ab"
+   ],
+   "expected": "ab"
+  },
+  {
+   "input": [
+    "cb4[1[c]4[cabbcb]ca]"
+   ],
+   "expected": "cbccabbcbcabbcbcabbcbcabbcbcaccabbcbcabbcbcabbcbcabbcbcaccabbcbcabbcbcabbcbcabbcbcaccabbcbcabbcbcabbcbcabbcbca"
+  }
+ ]
+}

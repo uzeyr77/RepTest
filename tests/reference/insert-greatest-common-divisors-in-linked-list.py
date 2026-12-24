@@ -1,0 +1,7 @@
+class Solution:
+    def insertGreatestCommonDivisors(self, head: Optional[ListNode]) -> Optional[ListNode]:
+        cur = head
+        while cur and cur.next:
+            cur.next = ListNode(math.gcd(cur.val, cur.next.val), cur.next)
+            cur = cur.next.next
+        return head

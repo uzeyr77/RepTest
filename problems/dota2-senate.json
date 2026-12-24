@@ -1,0 +1,114 @@
+{
+ "title": "Dota2 Senate",
+ "function_name": "predictPartyVictory",
+ "cases": [
+  {
+   "input": [
+    "RRDDD"
+   ],
+   "expected": "Radiant"
+  },
+  {
+   "input": [
+    "RD"
+   ],
+   "expected": "Radiant"
+  },
+  {
+   "input": [
+    "R"
+   ],
+   "expected": "Radiant"
+  },
+  {
+   "input": [
+    "D"
+   ],
+   "expected": "Dire"
+  },
+  {
+   "input": [
+    "DR"
+   ],
+   "expected": "Dire"
+  },
+  {
+   "input": [
+    "RDD"
+   ],
+   "expected": "Dire"
+  },
+  {
+   "input": [
+    "DDRRR"
+   ],
+   "expected": "Dire"
+  },
+  {
+   "input": [
+    "DRD"
+   ],
+   "expected": "Dire"
+  },
+  {
+   "input": [
+    "RRR"
+   ],
+   "expected": "Radiant"
+  },
+  {
+   "input": [
+    "DRDDDD"
+   ],
+   "expected": "Dire"
+  },
+  {
+   "input": [
+    "DDRRRRR"
+   ],
+   "expected": "Radiant"
+  },
+  {
+   "input": [
+    "DDDR"
+   ],
+   "expected": "Dire"
+  },
+  {
+   "input": [
+    "DDDRRRD"
+   ],
+   "expected": "Dire"
+  },
+  {
+   "input": [
+    "DRR"
+   ],
+   "expected": "Radiant"
+  },
+  {
+   "input": [
+    "DD"
+   ],
+   "expected": "Dire"
+  },
+  {
+   "input": [
+    "DDDRRR"
+   ],
+   "expected": "Dire"
+  },
+  {
+   "input": [
+    "DRDRR"
+   ],
+   "expected": "Dire"
+  },
+  {
+   "input": [
+    "RRRRDRD"
+   ],
+   "expected": "Radiant"
+  }
+ ]
+}

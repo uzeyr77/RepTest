@@ -1,0 +1,308 @@
+{
+ "title": "House Robber III",
+ "function_name": "rob",
+ "args": [
+  "tree"
+ ],
+ "cases": [
+  {
+   "input": [
+    [
+     1,
+     4,
+     null,
+     2,
+     3,
+     3
+    ]
+   ],
+   "expected": 7
+  },
+  {
+   "input": [
+    [
+     1,
+     null,
+     2,
+     3,
+     5,
+     4,
+     2
+    ]
+   ],
+   "expected": 12
+  },
+  {
+   "input": [
+    [
+     5
+    ]
+   ],
+   "expected": 5
+  },
+  {
+   "input": [
+    [
+     3,
+     2,
+     3,
+     null,
+     3,
+     null,
+     1
+    ]
+   ],
+   "expected": 7
+  },
+  {
+   "input": [
+    [
+     4,
+     1,
+     null,
+     2,
+     null,
+     3
+    ]
+   ],
+   "expected": 7
+  },
+  {
+   "input": [
+    [
+     7,
+     18,
+     null,
+     0
+    ]
+   ],
+   "expected": 18
+  },
+  {
+   "input": [
+    [
+     8,
+     15,
+     16,
+     5,
+     14,
+     11,
+     10,
+     7,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     5,
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "expected": 56
+  },
+  {
+   "input": [
+    [
+     18,
+     3,
+     13,
+     0,
+     null,
+     7,
+     4,
+     null,
+     null,
+     null,
+     17
+    ]
+   ],
+   "expected": 39
+  },
+  {
+   "input": [
+    [
+     16,
+     13,
+     11,
+     20,
+     null,
+     null,
+     4,
+     10,
+     3
+    ]
+   ],
+   "expected": 40
+  },
+  {
+   "input": [
+    [
+     14,
+     12,
+     5
+    ]
+   ],
+   "expected": 17
+  },
+  {
+   "input": [
+    [
+     17,
+     18,
+     16,
+     3,
+     19,
+     null,
+     null,
+     null,
+     20,
+     10,
+     10,
+     null,
+     null,
+     2,
+     null,
+     null,
+     15
+    ]
+   ],
+   "expected": 79
+  },
+  {
+   "input": [
+    [
+     3,
+     14,
+     null,
+     18,
+     10,
+     15,
+     null,
+     3
+    ]
+   ],
+   "expected": 32
+  },
+  {
+   "input": [
+    [
+     10,
+     8,
+     13,
+     3,
+     null,
+     19,
+     null,
+     null,
+     null,
+     15
+    ]
+   ],
+   "expected": 36
+  },
+  {
+   "input": [
+    [
+     8,
+     13,
+     11,
+     8,
+     null,
+     12,
+     null,
+     13,
+     14,
+     9,
+     null,
+     13
+    ]
+   ],
+   "expected": 60
+  },
+  {
+   "input": [
+    [
+     9,
+     19,
+     null,
+     3,
+     null,
+     18,
+     null,
+     20,
+     14,
+     null,
+     7,
+     null,
+     null,
+     14
+    ]
+   ],
+   "expected": 67
+  },
+  {
+   "input": [
+    [
+     11,
+     0,
+     18
+    ]
+   ],
+   "expected": 18
+  },
+  {
+   "input": [
+    [
+     12,
+     8,
+     20,
+     8,
+     18,
+     null,
+     null,
+     18,
+     null,
+     16,
+     null,
+     null,
+     9
+    ]
+   ],
+   "expected": 62
+  },
+  {
+   "input": [
+    [
+     1,
+     7
+    ]
+   ],
+   "expected": 7
+  },
+  {
+   "input": [
+    [
+     9,
+     20,
+     null,
+     15,
+     9,
+     null,
+     null,
+     null,
+     2,
+     null,
+     16,
+     3,
+     null,
+     6
+    ]
+   ],
+   "expected": 55
+  }
+ ]
+}

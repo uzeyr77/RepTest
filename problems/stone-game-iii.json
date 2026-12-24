@@ -1,0 +1,287 @@
+{
+ "title": "Stone Game III",
+ "function_name": "stoneGameIII",
+ "cases": [
+  {
+   "input": [
+    [
+     2,
+     4,
+     3,
+     1
+    ]
+   ],
+   "expected": "Alice"
+  },
+  {
+   "input": [
+    [
+     1,
+     2,
+     1,
+     5
+    ]
+   ],
+   "expected": "Bob"
+  },
+  {
+   "input": [
+    [
+     5,
+     -3,
+     3,
+     5
+    ]
+   ],
+   "expected": "Tie"
+  },
+  {
+   "input": [
+    [
+     1
+    ]
+   ],
+   "expected": "Alice"
+  },
+  {
+   "input": [
+    [
+     -1
+    ]
+   ],
+   "expected": "Bob"
+  },
+  {
+   "input": [
+    [
+     0
+    ]
+   ],
+   "expected": "Tie"
+  },
+  {
+   "input": [
+    [
+     1,
+     2,
+     3,
+     7
+    ]
+   ],
+   "expected": "Bob"
+  },
+  {
+   "input": [
+    [
+     1,
+     2,
+     3,
+     -9
+    ]
+   ],
+   "expected": "Alice"
+  },
+  {
+   "input": [
+    [
+     1,
+     2,
+     3,
+     6
+    ]
+   ],
+   "expected": "Tie"
+  },
+  {
+   "input": [
+    [
+     -3,
+     -2,
+     8,
+     8,
+     3
+    ]
+   ],
+   "expected": "Bob"
+  },
+  {
+   "input": [
+    [
+     2,
+     -4,
+     10,
+     4,
+     -2,
+     -4,
+     8
+    ]
+   ],
+   "expected": "Alice"
+  },
+  {
+   "input": [
+    [
+     -8,
+     9,
+     -4,
+     -3,
+     6,
+     -8,
+     -1,
+     -9,
+     5
+    ]
+   ],
+   "expected": "Bob"
+  },
+  {
+   "input": [
+    [
+     -5,
+     -4,
+     -3,
+     0
+    ]
+   ],
+   "expected": "Bob"
+  },
+  {
+   "input": [
+    [
+     6,
+     9,
+     -2,
+     -3,
+     9,
+     -5,
+     1,
+     3,
+     5,
+     -2,
+     6
+    ]
+   ],
+   "expected": "Alice"
+  },
+  {
+   "input": [
+    [
+     7,
+     -1,
+     10,
+     -5,
+     5,
+     10,
+     -5,
+     0,
+     6,
+     -2,
+     10
+    ]
+   ],
+   "expected": "Alice"
+  },
+  {
+   "input": [
+    [
+     -8
+    ]
+   ],
+   "expected": "Bob"
+  },
+  {
+   "input": [
+    [
+     -1,
+     -10,
+     -2,
+     3,
+     -6,
+     -8
+    ]
+   ],
+   "expected": "Alice"
+  },
+  {
+   "input": [
+    [
+     0,
+     -5,
+     8,
+     3,
+     -4,
+     -3,
+     6,
+     1,
+     -3,
+     -2
+    ]
+   ],
+   "expected": "Bob"
+  },
+  {
+   "input": [
+    [
+     9,
+     -8
+    ]
+   ],
+   "expected": "Alice"
+  },
+  {
+   "input": [
+    [
+     -9,
+     8,
+     6
+    ]
+   ],
+   "expected": "Alice"
+  },
+  {
+   "input": [
+    [
+     7,
+     4,
+     -10,
+     9,
+     9,
+     0
+    ]
+   ],
+   "expected": "Alice"
+  },
+  {
+   "input": [
+    [
+     -3,
+     6,
+     -6,
+     10,
+     -1,
+     -2,
+     -5,
+     -9,
+     5,
+     9,
+     3
+    ]
+   ],
+   "expected": "Alice"
+  },
+  {
+   "input": [
+    [
+     -10,
+     10,
+     0,
+     -6,
+     -4,
+     5,
+     -3
+    ]
+   ],
+   "expected": "Alice"
+  }
+ ]
+}

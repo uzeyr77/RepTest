@@ -1,0 +1,262 @@
+{
+ "title": "Lemonade Change",
+ "function_name": "lemonadeChange",
+ "cases": [
+  {
+   "input": [
+    [
+     5,
+     10,
+     5,
+     5,
+     20
+    ]
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     5,
+     20,
+     10,
+     5
+    ]
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     5
+    ]
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     10
+    ]
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     5,
+     20
+    ]
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     5,
+     5,
+     10,
+     10,
+     20
+    ]
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     5,
+     5,
+     5,
+     20
+    ]
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     10,
+     5
+    ]
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     5,
+     10,
+     5,
+     5,
+     5
+    ]
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     5,
+     10
+    ]
+   ],
+   "expected": true
+  },
+  {
+   "input": [
+    [
+     10,
+     5,
+     10,
+     5
+    ]
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     10,
+     5,
+     10,
+     5,
+     20,
+     10,
+     10,
+     20,
+     20,
+     20,
+     20
+    ]
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     20,
+     20
+    ]
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     10,
+     20,
+     10,
+     10,
+     5,
+     20,
+     20,
+     20,
+     10,
+     10
+    ]
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     10,
+     5,
+     10,
+     10,
+     5,
+     5,
+     20,
+     5
+    ]
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     5,
+     5,
+     20,
+     10,
+     5,
+     20,
+     10
+    ]
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     5,
+     20,
+     10
+    ]
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     5,
+     5,
+     20,
+     5,
+     10,
+     20,
+     5,
+     10,
+     10,
+     10,
+     5
+    ]
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     5,
+     5,
+     20,
+     5,
+     5,
+     10,
+     5
+    ]
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     5,
+     20,
+     5,
+     20,
+     20,
+     5,
+     10,
+     10,
+     10,
+     5
+    ]
+   ],
+   "expected": false
+  },
+  {
+   "input": [
+    [
+     10,
+     20,
+     5,
+     10,
+     5
+    ]
+   ],
+   "expected": false
+  }
+ ]
+}

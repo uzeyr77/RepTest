@@ -1,0 +1,138 @@
+{
+ "title": "Roman to Integer",
+ "function_name": "romanToInt",
+ "cases": [
+  {
+   "input": [
+    "III"
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    "XLIX"
+   ],
+   "expected": 49
+  },
+  {
+   "input": [
+    "I"
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    "IV"
+   ],
+   "expected": 4
+  },
+  {
+   "input": [
+    "IX"
+   ],
+   "expected": 9
+  },
+  {
+   "input": [
+    "XL"
+   ],
+   "expected": 40
+  },
+  {
+   "input": [
+    "MCMXCIV"
+   ],
+   "expected": 1994
+  },
+  {
+   "input": [
+    "MMMCMXCIX"
+   ],
+   "expected": 3999
+  },
+  {
+   "input": [
+    "CMXXXIV"
+   ],
+   "expected": 934
+  },
+  {
+   "input": [
+    "MDCCXI"
+   ],
+   "expected": 1711
+  },
+  {
+   "input": [
+    "MMDCXXV"
+   ],
+   "expected": 2625
+  },
+  {
+   "input": [
+    "MXX"
+   ],
+   "expected": 1020
+  },
+  {
+   "input": [
+    "MMDLXXX"
+   ],
+   "expected": 2580
+  },
+  {
+   "input": [
+    "DCCLI"
+   ],
+   "expected": 751
+  },
+  {
+   "input": [
+    "DCCLXXXVIII"
+   ],
+   "expected": 788
+  },
+  {
+   "input": [
+    "MMDCXLI"
+   ],
+   "expected": 2641
+  },
+  {
+   "input": [
+    "MCCCXX"
+   ],
+   "expected": 1320
+  },
+  {
+   "input": [
+    "DCXXXVIII"
+   ],
+   "expected": 638
+  },
+  {
+   "input": [
+    "MMMCCLXVI"
+   ],
+   "expected": 3266
+  },
+  {
+   "input": [
+    "MMDCCCXVIII"
+   ],
+   "expected": 2818
+  },
+  {
+   "input": [
+    "MMMCLXXX"
+   ],
+   "expected": 3180
+  },
+  {
+   "input": [
+    "CMLXII"
+   ],
+   "expected": 962
+  }
+ ]
+}

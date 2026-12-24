@@ -1,0 +1,219 @@
+{
+ "title": "Extra Characters in a String",
+ "function_name": "minExtraChar",
+ "cases": [
+  {
+   "input": [
+    "neetcodes",
+    [
+     "neet",
+     "code",
+     "neetcode"
+    ]
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    "neetcodde",
+    [
+     "neet",
+     "code",
+     "neetcode"
+    ]
+   ],
+   "expected": 5
+  },
+  {
+   "input": [
+    "a",
+    [
+     "a"
+    ]
+   ],
+   "expected": 0
+  },
+  {
+   "input": [
+    "a",
+    [
+     "b"
+    ]
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    "abc",
+    [
+     "ab",
+     "bc"
+    ]
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    "ac",
+    [
+     "a",
+     "bb",
+     "acc"
+    ]
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    "bbcabbaac",
+    [
+     "cac",
+     "cc"
+    ]
+   ],
+   "expected": 9
+  },
+  {
+   "input": [
+    "b",
+    [
+     "bab",
+     "a",
+     "ccb",
+     "b",
+     "bba",
+     "cc"
+    ]
+   ],
+   "expected": 0
+  },
+  {
+   "input": [
+    "ccbacaacabcc",
+    [
+     "cc"
+    ]
+   ],
+   "expected": 8
+  },
+  {
+   "input": [
+    "acca",
+    [
+     "a",
+     "c",
+     "ab",
+     "bab"
+    ]
+   ],
+   "expected": 0
+  },
+  {
+   "input": [
+    "aa",
+    [
+     "b",
+     "c",
+     "ca",
+     "aa"
+    ]
+   ],
+   "expected": 0
+  },
+  {
+   "input": [
+    "bcccaabcbb",
+    [
+     "cbb",
+     "ac"
+    ]
+   ],
+   "expected": 7
+  },
+  {
+   "input": [
+    "cacba",
+    [
+     "acb",
+     "ba",
+     "bb",
+     "ca",
+     "cc"
+    ]
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    "abb",
+    [
+     "c",
+     "bab",
+     "aaa",
+     "b",
+     "bbb"
+    ]
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    "bbcaa",
+    [
+     "cbc",
+     "bca",
+     "a",
+     "cb",
+     "aab",
+     "caa"
+    ]
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    "ccbaabc",
+    [
+     "bb"
+    ]
+   ],
+   "expected": 7
+  },
+  {
+   "input": [
+    "abcaabacbcbc",
+    [
+     "b",
+     "a",
+     "ccb",
+     "aa"
+    ]
+   ],
+   "expected": 4
+  },
+  {
+   "input": [
+    "cacccccb",
+    [
+     "cb",
+     "c",
+     "bc",
+     "bab"
+    ]
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    "babbbaaa",
+    [
+     "b",
+     "c",
+     "ab",
+     "ba"
+    ]
+   ],
+   "expected": 2
+  }
+ ]
+}

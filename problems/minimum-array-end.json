@@ -1,0 +1,153 @@
+{
+ "title": "Minimum Array End",
+ "function_name": "minEnd",
+ "cases": [
+  {
+   "input": [
+    3,
+    2
+   ],
+   "expected": 6
+  },
+  {
+   "input": [
+    5,
+    3
+   ],
+   "expected": 19
+  },
+  {
+   "input": [
+    1,
+    1
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    1,
+    7
+   ],
+   "expected": 7
+  },
+  {
+   "input": [
+    2,
+    7
+   ],
+   "expected": 15
+  },
+  {
+   "input": [
+    3,
+    4
+   ],
+   "expected": 6
+  },
+  {
+   "input": [
+    100000000,
+    100000000
+   ],
+   "expected": 409632367103
+  },
+  {
+   "input": [
+    41,
+    26
+   ],
+   "expected": 346
+  },
+  {
+   "input": [
+    57,
+    27
+   ],
+   "expected": 923
+  },
+  {
+   "input": [
+    49,
+    29
+   ],
+   "expected": 797
+  },
+  {
+   "input": [
+    2,
+    57
+   ],
+   "expected": 59
+  },
+  {
+   "input": [
+    32,
+    34
+   ],
+   "expected": 127
+  },
+  {
+   "input": [
+    10,
+    36
+   ],
+   "expected": 53
+  },
+  {
+   "input": [
+    25,
+    25
+   ],
+   "expected": 217
+  },
+  {
+   "input": [
+    18,
+    34
+   ],
+   "expected": 99
+  },
+  {
+   "input": [
+    54,
+    59
+   ],
+   "expected": 1727
+  },
+  {
+   "input": [
+    25,
+    55
+   ],
+   "expected": 823
+  },
+  {
+   "input": [
+    51,
+    47
+   ],
+   "expected": 1647
+  },
+  {
+   "input": [
+    57,
+    21
+   ],
+   "expected": 469
+  },
+  {
+   "input": [
+    13,
+    43
+   ],
+   "expected": 235
+  },
+  {
+   "input": [
+    51,
+    56
+   ],
+   "expected": 442
+  }
+ ]
+}

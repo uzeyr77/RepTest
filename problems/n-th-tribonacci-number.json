@@ -1,0 +1,102 @@
+{
+ "title": "N-th Tribonacci Number",
+ "function_name": "tribonacci",
+ "cases": [
+  {
+   "input": [
+    3
+   ],
+   "expected": 2
+  },
+  {
+   "input": [
+    21
+   ],
+   "expected": 121415
+  },
+  {
+   "input": [
+    0
+   ],
+   "expected": 0
+  },
+  {
+   "input": [
+    1
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    2
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    37
+   ],
+   "expected": 2082876103
+  },
+  {
+   "input": [
+    11
+   ],
+   "expected": 274
+  },
+  {
+   "input": [
+    10
+   ],
+   "expected": 149
+  },
+  {
+   "input": [
+    23
+   ],
+   "expected": 410744
+  },
+  {
+   "input": [
+    18
+   ],
+   "expected": 19513
+  },
+  {
+   "input": [
+    28
+   ],
+   "expected": 8646064
+  },
+  {
+   "input": [
+    14
+   ],
+   "expected": 1705
+  },
+  {
+   "input": [
+    30
+   ],
+   "expected": 29249425
+  },
+  {
+   "input": [
+    16
+   ],
+   "expected": 5768
+  },
+  {
+   "input": [
+    8
+   ],
+   "expected": 44
+  },
+  {
+   "input": [
+    34
+   ],
+   "expected": 334745777
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "title": "Perfect Squares",
+ "function_name": "numSquares",
+ "cases": [
+  {
+   "input": [
+    13
+   ],
+   "expected": 2
+  },
+  {
+   "input": [
+    6
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    1
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    2
+   ],
+   "expected": 2
+  },
+  {
+   "input": [
+    3
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    4
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    12
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    7927
+   ],
+   "expected": 4
+  },
+  {
+   "input": [
+    1086
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    1791
+   ],
+   "expected": 4
+  },
+  {
+   "input": [
+    1886
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    288
+   ],
+   "expected": 2
+  },
+  {
+   "input": [
+    1517
+   ],
+   "expected": 2
+  },
+  {
+   "input": [
+    607
+   ],
+   "expected": 4
+  },
+  {
+   "input": [
+    377
+   ],
+   "expected": 2
+  },
+  {
+   "input": [
+    1569
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    175
+   ],
+   "expected": 4
+  },
+  {
+   "input": [
+    1588
+   ],
+   "expected": 2
+  },
+  {
+   "input": [
+    1699
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    325
+   ],
+   "expected": 2
+  },
+  {
+   "input": [
+    1826
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    276
+   ],
+   "expected": 3
+  }
+ ]
+}

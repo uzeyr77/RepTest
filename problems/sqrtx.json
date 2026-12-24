@@ -1,0 +1,150 @@
+{
+ "title": "Sqrt(x)",
+ "function_name": "mySqrt",
+ "cases": [
+  {
+   "input": [
+    9
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    13
+   ],
+   "expected": 3
+  },
+  {
+   "input": [
+    0
+   ],
+   "expected": 0
+  },
+  {
+   "input": [
+    1
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    2
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    3
+   ],
+   "expected": 1
+  },
+  {
+   "input": [
+    4
+   ],
+   "expected": 2
+  },
+  {
+   "input": [
+    8
+   ],
+   "expected": 2
+  },
+  {
+   "input": [
+    2147395599
+   ],
+   "expected": 46339
+  },
+  {
+   "input": [
+    2147483647
+   ],
+   "expected": 46340
+  },
+  {
+   "input": [
+    167036036
+   ],
+   "expected": 12924
+  },
+  {
+   "input": [
+    380690081
+   ],
+   "expected": 19511
+  },
+  {
+   "input": [
+    130
+   ],
+   "expected": 11
+  },
+  {
+   "input": [
+    95
+   ],
+   "expected": 9
+  },
+  {
+   "input": [
+    102
+   ],
+   "expected": 10
+  },
+  {
+   "input": [
+    1956088836
+   ],
+   "expected": 44227
+  },
+  {
+   "input": [
+    1638621008
+   ],
+   "expected": 40479
+  },
+  {
+   "input": [
+    890030423
+   ],
+   "expected": 29833
+  },
+  {
+   "input": [
+    50
+   ],
+   "expected": 7
+  },
+  {
+   "input": [
+    955612679
+   ],
+   "expected": 30912
+  },
+  {
+   "input": [
+    949301423
+   ],
+   "expected": 30810
+  },
+  {
+   "input": [
+    188
+   ],
+   "expected": 13
+  },
+  {
+   "input": [
+    148
+   ],
+   "expected": 12
+  },
+  {
+   "input": [
+    52
+   ],
+   "expected": 7
+  }
+ ]
+}

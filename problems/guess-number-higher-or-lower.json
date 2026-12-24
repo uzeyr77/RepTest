@@ -1,0 +1,140 @@
+{
+ "title": "Guess Number Higher or Lower",
+ "function_name": "guessNumber",
+ "api": "guess",
+ "cases": [
+  {
+   "input": [
+    5
+   ],
+   "expected": 3,
+   "pick": 3
+  },
+  {
+   "input": [
+    15
+   ],
+   "expected": 10,
+   "pick": 10
+  },
+  {
+   "input": [
+    1
+   ],
+   "expected": 1,
+   "pick": 1
+  },
+  {
+   "input": [
+    2
+   ],
+   "expected": 2,
+   "pick": 2
+  },
+  {
+   "input": [
+    2147483647
+   ],
+   "expected": 2147483647,
+   "pick": 2147483647
+  },
+  {
+   "input": [
+    2147483647
+   ],
+   "expected": 1,
+   "pick": 1
+  },
+  {
+   "input": [
+    49
+   ],
+   "expected": 45,
+   "pick": 45
+  },
+  {
+   "input": [
+    1581959731
+   ],
+   "expected": 1240320452,
+   "pick": 1240320452
+  },
+  {
+   "input": [
+    60
+   ],
+   "expected": 42,
+   "pick": 42
+  },
+  {
+   "input": [
+    802113671
+   ],
+   "expected": 749703429,
+   "pick": 749703429
+  },
+  {
+   "input": [
+    1548989917
+   ],
+   "expected": 1535514246,
+   "pick": 1535514246
+  },
+  {
+   "input": [
+    1392332350
+   ],
+   "expected": 1121536947,
+   "pick": 1121536947
+  },
+  {
+   "input": [
+    1600837138
+   ],
+   "expected": 408748845,
+   "pick": 408748845
+  },
+  {
+   "input": [
+    93
+   ],
+   "expected": 61,
+   "pick": 61
+  },
+  {
+   "input": [
+    1582367785
+   ],
+   "expected": 369545860,
+   "pick": 369545860
+  },
+  {
+   "input": [
+    1369621627
+   ],
+   "expected": 70124498,
+   "pick": 70124498
+  },
+  {
+   "input": [
+    1510217128
+   ],
+   "expected": 1496094322,
+   "pick": 1496094322
+  },
+  {
+   "input": [
+    88
+   ],
+   "expected": 26,
+   "pick": 26
+  },
+  {
+   "input": [
+    2103904150
+   ],
+   "expected": 1016135846,
+   "pick": 1016135846
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "title": "Longest Happy String",
+ "function_name": "longestDiverseString",
+ "compare": "happy_string",
+ "cases": [
+  {
+   "input": [
+    3,
+    4,
+    2
+   ],
+   "expected": "bababcabc"
+  },
+  {
+   "input": [
+    0,
+    1,
+    5
+   ],
+   "expected": "ccbcc"
+  },
+  {
+   "input": [
+    0,
+    0,
+    1
+   ],
+   "expected": "c"
+  },
+  {
+   "input": [
+    0,
+    0,
+    7
+   ],
+   "expected": "cc"
+  },
+  {
+   "input": [
+    7,
+    1,
+    0
+   ],
+   "expected": "aabaa"
+  },
+  {
+   "input": [
+    2,
+    2,
+    1
+   ],
+   "expected": "ababc"
+  },
+  {
+   "input": [
+    3,
+    6,
+    1
+   ],
+   "expected": "bbabbababc"
+  },
+  {
+   "input": [
+    0,
+    6,
+    1
+   ],
+   "expected": "bbcbb"
+  },
+  {
+   "input": [
+    1,
+    4,
+    2
+   ],
+   "expected": "bbcbabc"
+  },
+  {
+   "input": [
+    4,
+    1,
+    1
+   ],
+   "expected": "aabaac"
+  },
+  {
+   "input": [
+    0,
+    2,
+    3
+   ],
+   "expected": "cbcbc"
+  },
+  {
+   "input": [
+    2,
+    0,
+    3
+   ],
+   "expected": "cacac"
+  },
+  {
+   "input": [
+    5,
+    4,
+    0
+   ],
+   "expected": "aabababab"
+  },
+  {
+   "input": [
+    0,
+    6,
+    5
+   ],
+   "expected": "bbcbcbcbcbc"
+  },
+  {
+   "input": [
+    6,
+    4,
+    5
+   ],
+   "expected": "aacabcabcabcabc"
+  },
+  {
+   "input": [
+    2,
+    6,
+    6
+   ],
+   "expected": "bcbcbcbcabcabc"
+  },
+  {
+   "input": [
+    2,
+    3,
+    0
+   ],
+   "expected": "babab"
+  },
+  {
+   "input": [
+    6,
+    6,
+    4
+   ],
+   "expected": "abababcabcabcabc"
+  },
+  {
+   "input": [
+    7,
+    2,
+    6
+   ],
+   "expected": "aacacacacabcabc"
+  },
+  {
+   "input": [
+    1,
+    7,
+    7
+   ],
+   "expected": "bcbcbcbcbcbcabc"
+  }
+ ]
+}

@@ -1,0 +1,220 @@
+{
+ "title": "Longest Common Prefix",
+ "function_name": "longestCommonPrefix",
+ "cases": [
+  {
+   "input": [
+    [
+     "bat",
+     "bag",
+     "bank",
+     "band"
+    ]
+   ],
+   "expected": "ba"
+  },
+  {
+   "input": [
+    [
+     "dance",
+     "dag",
+     "danger",
+     "damage"
+    ]
+   ],
+   "expected": "da"
+  },
+  {
+   "input": [
+    [
+     "neet",
+     "feet"
+    ]
+   ],
+   "expected": ""
+  },
+  {
+   "input": [
+    [
+     ""
+    ]
+   ],
+   "expected": ""
+  },
+  {
+   "input": [
+    [
+     "a"
+    ]
+   ],
+   "expected": "a"
+  },
+  {
+   "input": [
+    [
+     "ab",
+     "a"
+    ]
+   ],
+   "expected": "a"
+  },
+  {
+   "input": [
+    [
+     "",
+     "b"
+    ]
+   ],
+   "expected": ""
+  },
+  {
+   "input": [
+    [
+     "abc",
+     "abc"
+    ]
+   ],
+   "expected": "abc"
+  },
+  {
+   "input": [
+    [
+     "ab",
+     "cd"
+    ]
+   ],
+   "expected": ""
+  },
+  {
+   "input": [
+    [
+     "baaba",
+     "baa",
+     "baabb",
+     "baaaa",
+     "baaaab"
+    ]
+   ],
+   "expected": "baa"
+  },
+  {
+   "input": [
+    [
+     "baaa",
+     "babb"
+    ]
+   ],
+   "expected": "ba"
+  },
+  {
+   "input": [
+    [
+     "aa"
+    ]
+   ],
+   "expected": "aa"
+  },
+  {
+   "input": [
+    [
+     "bbaa",
+     "ba",
+     "b",
+     "baa"
+    ]
+   ],
+   "expected": "b"
+  },
+  {
+   "input": [
+    [
+     "ab",
+     "b",
+     "ab",
+     "b",
+     ""
+    ]
+   ],
+   "expected": ""
+  },
+  {
+   "input": [
+    [
+     "b",
+     "ab",
+     "b",
+     "baa"
+    ]
+   ],
+   "expected": ""
+  },
+  {
+   "input": [
+    [
+     "b",
+     "b",
+     "ba"
+    ]
+   ],
+   "expected": "b"
+  },
+  {
+   "input": [
+    [
+     "bbbbb",
+     "bbba"
+    ]
+   ],
+   "expected": "bbb"
+  },
+  {
+   "input": [
+    [
+     "bbbaa",
+     "bbba",
+     "bbaab",
+     "bbb",
+     "bba"
+    ]
+   ],
+   "expected": "bb"
+  },
+  {
+   "input": [
+    [
+     "bbbaa",
+     "bbba"
+    ]
+   ],
+   "expected": "bbba"
+  },
+  {
+   "input": [
+    [
+     "abaaaa",
+     "aba",
+     "aba"
+    ]
+   ],
+   "expected": "aba"
+  },
+  {
+   "input": [
+    [
+     "aa",
+     "abaa",
+     "aaab"
+    ]
+   ],
+   "expected": "a"
+  },
+  {
+   "input": [
+    [
+     "ab"
+    ]
+   ],
+   "expected": "ab"
+  }
+ ]
+}
