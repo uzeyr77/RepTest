@@ -22,7 +22,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # -I leaves the re
 
 from harness import problem as problem_file  # noqa: E402
 from harness.base_setup import BASE_SETUP, CLASSES  # noqa: E402
-from harness.compare import matches  # noqa: E402
+from harness.compare import PREFIX_MODES, matches  # noqa: E402
 from harness.structures import KINDS, StructureCycle, find_in_tree  # noqa: E402
 
 RECURSION_LIMIT = 100_000  # deep recursion on trees and DFS is normal in solutions
@@ -110,15 +110,34 @@ def returned(spec: dict, output, i: int):
 
 # --- the three modes ---------------------------------------------------------------
 
+def guess_api(pick: int):
+    """NeetCode's guess(num): -1 if num is higher than the pick, 1 if lower, else 0."""
+    def guess(num: int) -> int:
+        return -1 if num > pick else 1 if num < pick else 0
+    return guess
+
+
+def prefix_answer(output, args: list, i: int) -> list:
+    """[k, the first k values of argument 0], for the k_prefix modes."""
+    if not isinstance(output, int) or isinstance(output, bool) or not 0 <= output <= len(args[0]):
+        raise Fail(failed("wrong_answer", i, detail=f"returned {short(output)}, not a count "
+                                                   f"between 0 and {len(args[0])}"))
+    return [output, list(args[0][:output])]
+
+
 def run_calls(spec: dict, Cls: type, ns: dict) -> None:
     """One method call per case (most problems)."""
     name = spec["function_name"]
     arg_kinds = spec["args"]
     for i, case in enumerate(spec["cases"]):
         args = build_args(spec, case, ns, i)
+        if spec["api"] == "guess":
+            ns["guess"] = guess_api(case["pick"])   # the submission's globals are ns
         given = node_ids(arg_kinds[0], args[0]) if spec["fresh_copy"] else set()
         output = call(getattr(Cls(), name), i, *args)
-        if spec["compare"] == "in_place":
+        if spec["compare"] in PREFIX_MODES:
+            got = prefix_answer(output, args, i)
+        elif spec["compare"] == "in_place":
             try:
                 got = to_json_side(arg_kinds[0] if arg_kinds else None, args[0])
             except StructureCycle as e:

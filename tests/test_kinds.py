@@ -286,6 +286,142 @@ def test_palindrome(got, ok):
     assert matches("palindrome", got, "bab", ["babad"]) is ok
 
 
+@pytest.mark.parametrize("got,ok", [("aba", True), ("aab", False), ("abb", False), ("", False)])
+def test_reorganized(got, ok):
+    assert matches("reorganized", got, "aba", ["aab"]) is ok
+
+
+def test_reorganized_impossible():
+    assert matches("reorganized", "", "", ["aaab"])
+    assert not matches("reorganized", "aaba", "", ["aaab"])
+
+
+@pytest.mark.parametrize("got,ok", [("ccaccbcc", True), ("ccbccacc", True), ("cccaccbc", False),
+                                    ("ccaccbc", False), ("ccaccdcc", False), ("ccaacbcc", False)])
+def test_happy_string(got, ok):
+    assert matches("happy_string", got, "ccaccbcc", [1, 1, 7]) is ok
+
+
+MATRIX_INPUTS = [3, [[1, 2], [3, 2]], [[2, 1], [3, 2]]]
+
+
+@pytest.mark.parametrize("got,ok", [
+    ([[3, 0, 0], [0, 0, 1], [0, 2, 0]], True),
+    ([[0, 0, 1], [3, 0, 0], [0, 2, 0]], True),
+    ([[0, 0, 1], [0, 2, 0], [3, 0, 0]], False),      # 3 must be above 2
+    ([[3, 0, 0], [0, 0, 1], [0, 2, 2]], False),      # 2 twice
+    ([[3, 0], [0, 1]], False),
+])
+def test_matrix_conditions(got, ok):
+    assert matches("matrix_conditions", got, [[3, 0, 0], [0, 0, 1], [0, 2, 0]], MATRIX_INPUTS) is ok
+
+
+def test_matrix_conditions_impossible():
+    inputs = [3, [[1, 2], [2, 3], [3, 1], [2, 3]], [[2, 1]]]
+    assert matches("matrix_conditions", [], [], inputs)
+    assert not matches("matrix_conditions", [[1, 0, 0], [0, 2, 0], [0, 0, 3]], [], inputs)
+
+
+@pytest.mark.parametrize("got,ok", [
+    ([5, 4, 6, 2, None, None, 7], True),
+    ([5, 2, 6, None, 4, None, 7], True),
+    ([5, 4, 6, 2, None, None, 1], False),     # 1 is right of 6
+    ([5, 4, 6, None, None, None, 7], False),  # 2 is missing
+    ([], False),
+])
+def test_bst(got, ok):
+    assert matches("bst", got, [5, 4, 6, 2, None, None, 7], [[5, 3, 6, 2, 4, None, 7], 3]) is ok
+
+
+def test_bst_empty():
+    assert matches("bst", [], [], [[1], 1])
+
+
+def test_each_unordered():
+    assert matches("each_unordered", [[1, 0], [3, 2]], [[0, 1], [2, 3]])
+    assert not matches("each_unordered", [[2, 3], [0, 1]], [[0, 1], [2, 3]])
+
+
+REMOVE = {"function_name": "removeElement", "compare": "k_prefix_unordered",
+          "cases": [{"input": [[3, 2, 2, 3], 3], "expected": [2, [2, 2]]},
+                    {"input": [[0, 1, 2, 2, 3, 0, 4, 2], 2], "expected": [5, [0, 1, 3, 0, 4]]}]}
+
+
+def test_count_and_first_values(tmp_path):
+    code = """
+class Solution:
+    def removeElement(self, nums, val):
+        keep = [x for x in nums if x != val][::-1]
+        nums[:len(keep)] = keep
+        return len(keep)
+"""
+    assert run(tmp_path, REMOVE, code)["status"] == "passed"
+    in_order = dict(REMOVE, compare="k_prefix")
+    assert run(tmp_path, in_order, code)["reason"] == "wrong_answer"
+
+
+def test_count_and_first_values_needs_a_count(tmp_path):
+    r = run(tmp_path, REMOVE, "class Solution:\n    def removeElement(self, nums, val): return None\n")
+    assert r["reason"] == "wrong_answer" and "not a count" in r["detail"]
+    r = run(tmp_path, REMOVE, "class Solution:\n    def removeElement(self, nums, val): return 99\n")
+    assert r["reason"] == "wrong_answer"
+
+
+def test_guess_api(tmp_path):
+    spec = {"function_name": "guessNumber", "api": "guess",
+            "cases": [{"input": [10], "pick": 6, "expected": 6}, {"input": [1], "pick": 1, "expected": 1}]}
+    code = """
+class Solution:
+    def guessNumber(self, n: int) -> int:
+        lo, hi = 1, n
+        while True:
+            mid = (lo + hi) // 2
+            r = guess(mid)
+            if r == 0: return mid
+            if r < 0: hi = mid - 1
+            else: lo = mid + 1
+"""
+    assert run(tmp_path, spec, code)["status"] == "passed"
+    no_pick = dict(spec, cases=[{"input": [10], "expected": 6}])
+    assert run(tmp_path, no_pick, code)["reason"] == "bad_test_file"
+
+
+def test_mountain_array(tmp_path):
+    spec = {"function_name": "findInMountainArray", "args": [None, "mountain_array"],
+            "cases": [{"input": [2, [1, 2, 3, 4, 5, 3, 1]], "expected": 1},
+                      {"input": [3, [0, 1, 2, 4, 2, 1]], "expected": -1}]}
+    code = """
+class Solution:
+    def findInMountainArray(self, target, mountainArr):
+        for i in range(mountainArr.length()):
+            if mountainArr.get(i) == target: return i
+        return -1
+"""
+    assert run(tmp_path, spec, code)["status"] == "passed"
+
+
+QUAD = {"function_name": "construct", "returns": "quad_tree",
+        "cases": [{"input": [[[0, 1], [1, 0]]], "expected": [[0, None], [1, 0], [1, 1], [1, 1], [1, 0]]},
+                  {"input": [[[1, 1], [1, 1]]], "expected": [[1, 1]]}]}
+
+
+def test_quad_tree(tmp_path):
+    code = """
+class Solution:
+    def construct(self, grid):
+        def go(r, c, n):
+            vals = {grid[i][j] for i in range(r, r + n) for j in range(c, c + n)}
+            if len(vals) == 1:
+                return Node(vals.pop() == 1, True)
+            h = n // 2
+            return Node(True, False, go(r, c, h), go(r, c + h, h), go(r + h, c, h), go(r + h, c + h, h))
+        return go(0, 0, len(grid))
+"""
+    assert run(tmp_path, QUAD, code)["status"] == "passed"
+    half_built = "class Solution:\n    def construct(self, grid): return Node(1, False)\n"
+    assert run(tmp_path, QUAD, half_built)["reason"] == "wrong_answer"
+
+
 def test_checker_through_the_harness(tmp_path):
     spec = {"function_name": "findOrder", "compare": "course_order",
             "cases": [{"input": [2, [[1, 0]]], "expected": [0, 1]}]}

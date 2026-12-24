@@ -20,6 +20,9 @@
   "class_name" (default "Solution"). The encoder must return a string, and decoding
   it must give back expected (Encode and Decode Strings, Serialize and Deserialize).
 
+"api": "guess" defines the guess(num) function NeetCode provides (Guess Number Higher
+or Lower), answering for each case's "pick".
+
 A file that breaks these rules is our fault, never the submission's, so it raises
 BadTestFile and no result is sent.
 """
@@ -28,10 +31,11 @@ import json
 from pathlib import Path
 from typing import Any
 
-from harness.compare import MODES
+from harness.compare import MODES, PREFIX_MODES
 from harness.structures import ARG_KINDS, KINDS, RETURN_KINDS
 
 CALL_MODES = ("call", "design", "roundtrip")
+APIS = ("guess",)
 
 
 class BadTestFile(Exception):
@@ -77,6 +81,11 @@ def check(data: Any, name: str = "test file") -> None:
         methods = data.get("methods")
         if not (isinstance(methods, list) and len(methods) == 2 and all(isinstance(m, str) and m for m in methods)):
             fail("roundtrip needs methods: [encoder, decoder]")
+    api = data.setdefault("api", None)
+    if api is not None and (api not in APIS or mode != "call"):
+        fail(f"api must be null or one of {', '.join(APIS)}, with mode call")
+    if data["compare"] in PREFIX_MODES and mode != "call":
+        fail(f"{data['compare']} needs mode call")
     cases = data.get("cases")
     if not isinstance(cases, list) or not cases:
         fail("cases must be a non-empty list")
@@ -92,6 +101,12 @@ def check(data: Any, name: str = "test file") -> None:
                      f"the constructor, and one expected value per operation")
         elif len(args) > len(case["input"]):
             fail(f"case {i} has fewer inputs than args lists")
+        if api == "guess" and (not isinstance(case.get("pick"), int) or isinstance(case["pick"], bool)):
+            fail(f"case {i} needs a whole-number pick for the guess api")
+        if data["compare"] in PREFIX_MODES and not (
+                isinstance(case["expected"], list) and len(case["expected"]) == 2
+                and isinstance(case["expected"][1], list)):
+            fail(f"case {i} needs expected [k, first k values]")
 
 
 def classes_needed(data: dict[str, Any]) -> list[str]:

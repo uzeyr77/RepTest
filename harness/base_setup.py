@@ -54,5 +54,30 @@ class Interval(object):
         self.end = end
 """
 
+# Construct Quad Tree, as NeetCode's starter code defines it.
+QUAD_NODE = """\
+class Node:
+    def __init__(self, val=False, isLeaf=False, topLeft=None, topRight=None, bottomLeft=None, bottomRight=None):
+        self.val = val
+        self.isLeaf = isLeaf
+        self.topLeft = topLeft
+        self.topRight = topRight
+        self.bottomLeft = bottomLeft
+        self.bottomRight = bottomRight
+"""
+
+# Find in Mountain Array's interface. LeetCode also caps get() at 100 calls; that cap
+# isn't enforced, since NeetCode's isn't confirmed.
+MOUNTAIN_ARRAY = """\
+class MountainArray:
+    def __init__(self, values):
+        self._values = list(values)
+    def get(self, index: int) -> int:
+        return self._values[index]
+    def length(self) -> int:
+        return len(self._values)
+"""
+
 CLASSES = {"TreeNode": TREE_NODE, "ListNode": LIST_NODE, "RandomNode": RANDOM_NODE,
-           "GraphNode": GRAPH_NODE, "Interval": INTERVAL}
+           "GraphNode": GRAPH_NODE, "Interval": INTERVAL, "QuadNode": QUAD_NODE,
+           "MountainArray": MOUNTAIN_ARRAY}

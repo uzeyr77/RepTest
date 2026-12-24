@@ -17,15 +17,35 @@ Problems with more than one right answer are checked against their input instead
                     letter once, or "" exactly when expected is "" (Foreign Dictionary)
 - palindrome:       a palindromic substring of s as long as expected (Longest
                     Palindromic Substring)
+- reorganized:      a rearrangement of s with no two equal letters side by side, or ""
+                    exactly when expected is "" (Reorganize String)
+- happy_string:     as long as expected, at most a, b and c of each letter, and no
+                    letter three times in a row (Longest Happy String)
+- matrix_conditions: a k x k matrix holding 1..k once each, zeros elsewhere, that meets
+                    every row and column condition, or [] exactly when expected is []
+                    (Build a Matrix With Conditions)
+- bst:              a valid binary search tree holding the same values as expected, in
+                    level order (Insert into a BST, Delete Node in a BST)
+
+Two more modes:
+
+- each_unordered:   groups in order, any order inside each group (Critical and
+                    Pseudo-Critical Edges)
+- k_prefix, k_prefix_unordered: the method returns k and leaves the answer in the first
+                    k slots of argument 0. got and expected are [k, those k values];
+                    the second mode takes the k values in any order (Remove Element)
 """
 
 import json
-from collections import defaultdict
+from collections import Counter, defaultdict, deque
 from typing import Any
 
 FLOAT_TOLERANCE = 1e-5
-CHECKERS = ("course_order", "alien_order", "palindrome")
-MODES = ("exact", "unordered", "unordered_nested", "float", "in_place", *CHECKERS)
+CHECKERS = ("course_order", "alien_order", "palindrome", "reorganized", "happy_string",
+            "matrix_conditions", "bst")
+PREFIX_MODES = ("k_prefix", "k_prefix_unordered")
+MODES = ("exact", "unordered", "unordered_nested", "each_unordered", "float", "in_place",
+         *PREFIX_MODES, *CHECKERS)
 
 
 def normalise(value: Any) -> Any:
@@ -88,7 +108,85 @@ def palindrome(got: Any, expected: Any, inputs: list) -> bool:
             and got in s)
 
 
-_CHECK = {"course_order": course_order, "alien_order": alien_order, "palindrome": palindrome}
+def reorganized(got: Any, expected: Any, inputs: list) -> bool:
+    s = inputs[0]
+    if expected == "":
+        return got == ""
+    return (isinstance(got, str) and Counter(got) == Counter(s)
+            and all(x != y for x, y in zip(got, got[1:])))
+
+
+def happy_string(got: Any, expected: Any, inputs: list) -> bool:
+    limits = dict(zip("abc", inputs[:3]))
+    if not isinstance(got, str) or len(got) != len(expected) or set(got) - set("abc"):
+        return False
+    counts = Counter(got)
+    return (all(counts[c] <= limits[c] for c in "abc")
+            and not any(c * 3 in got for c in "abc"))
+
+
+def matrix_conditions(got: Any, expected: Any, inputs: list) -> bool:
+    k, row_conditions, col_conditions = inputs[0], inputs[1], inputs[2]
+    if expected == []:
+        return got == []
+    if not (isinstance(got, list) and len(got) == k
+            and all(isinstance(r, list) and len(r) == k for r in got)):
+        return False
+    where = {}
+    for i, r in enumerate(got):
+        for j, v in enumerate(r):
+            if v != 0:
+                if not isinstance(v, int) or isinstance(v, bool) or v in where:
+                    return False
+                where[v] = (i, j)
+    if set(where) != set(range(1, k + 1)):
+        return False
+    return (all(where[a][0] < where[b][0] for a, b in row_conditions)
+            and all(where[a][1] < where[b][1] for a, b in col_conditions))
+
+
+def _tree_from_level_order(values: list) -> tuple[list, dict, dict]:
+    """(vals, left, right) by node index, from LeetCode level order."""
+    if not values or values[0] is None:
+        return [], {}, {}
+    vals, left, right = [values[0]], {}, {}
+    queue, i = deque([0]), 1
+    while queue and i < len(values):
+        node = queue.popleft()
+        for side in (left, right):
+            if i < len(values):
+                if values[i] is not None:
+                    vals.append(values[i])
+                    side[node] = len(vals) - 1
+                    queue.append(len(vals) - 1)
+                i += 1
+    return vals, left, right
+
+
+def bst(got: Any, expected: Any, inputs: list) -> bool:
+    if not isinstance(got, list):
+        return False
+    vals, left, right = _tree_from_level_order(got)
+    if Counter(map(_key, vals)) != Counter(_key(v) for v in expected if v is not None):
+        return False
+    if not vals:
+        return True
+    stack = [(0, None, None)]   # every node strictly between its bounds
+    while stack:
+        node, low, high = stack.pop()
+        v = vals[node]
+        if (low is not None and v <= low) or (high is not None and v >= high):
+            return False
+        if node in left:
+            stack.append((left[node], low, v))
+        if node in right:
+            stack.append((right[node], v, high))
+    return True
+
+
+_CHECK = {"course_order": course_order, "alien_order": alien_order, "palindrome": palindrome,
+          "reorganized": reorganized, "happy_string": happy_string,
+          "matrix_conditions": matrix_conditions, "bst": bst}
 
 
 def matches(mode: str, got: Any, expected: Any, inputs: list | None = None) -> bool:
@@ -104,6 +202,13 @@ def matches(mode: str, got: Any, expected: Any, inputs: list | None = None) -> b
         if not isinstance(got, list):
             return False
         return _sorted([_sorted(g) for g in got]) == _sorted([_sorted(e) for e in expected])
+    if mode == "each_unordered":
+        return (isinstance(got, list) and len(got) == len(expected)
+                and all(_sorted(g) == _sorted(e) for g, e in zip(got, expected)))
+    if mode == "k_prefix":
+        return got == expected
+    if mode == "k_prefix_unordered":
+        return got[0] == expected[0] and _sorted(got[1]) == _sorted(expected[1])
     if mode == "float":
         return _close(got, expected)
     raise ValueError(f"unknown compare mode {mode!r}")

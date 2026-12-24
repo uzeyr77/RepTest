@@ -14,6 +14,11 @@ Each kind in a test file's "args" or "returns" has a JSON form:
   node_in_tree       an argument only: the value of a node inside the first argument's
                      tree, passed as that node (Lowest Common Ancestor)
   node_val           a return only: the returned node, compared by its val
+  quad_tree          a return only: [[isLeaf, val], ...] in level order, 1 or 0 each,
+                     with val null on a node that isn't a leaf (its val can be
+                     anything) and a leaf's missing children left out (Construct Quad Tree)
+  mountain_array     an argument only: values passed as a MountainArray with get(i) and
+                     length() (Find in Mountain Array)
 
 Nodes are made from the class in the submission's own namespace, so `isinstance`
 checks and node construction in the submission work.
@@ -221,6 +226,36 @@ def intervals_to_list(intervals: list) -> list:
     return [[i.start, i.end] for i in intervals]
 
 
+# --- quad trees -----------------------------------------------------------------------
+
+QUAD_CHILDREN = ("topLeft", "topRight", "bottomLeft", "bottomRight")
+
+
+def quad_tree_nodes(root: Any) -> Iterator[Any]:
+    queue, seen = deque([root] if root is not None else []), 0
+    while queue:
+        node = queue.popleft()
+        seen += 1
+        if seen > MAX_NODES:
+            raise StructureCycle("quad tree")
+        yield node
+        if not node.isLeaf:
+            children = [getattr(node, c) for c in QUAD_CHILDREN]
+            if any(c is None for c in children):
+                raise ValueError("a node that isn't a leaf needs four children")
+            queue.extend(children)
+
+
+def quad_tree_to_list(root: Any) -> list:
+    return [[1, int(bool(n.val))] if n.isLeaf else [0, None] for n in quad_tree_nodes(root)]
+
+
+# --- mountain arrays ------------------------------------------------------------------
+
+def build_mountain_array(values: list, MountainArray: type) -> Any:
+    return MountainArray(values)
+
+
 # --- the kinds ------------------------------------------------------------------------
 
 class Kind(NamedTuple):
@@ -241,6 +276,8 @@ KINDS = {
     "intervals": Kind("Interval", "Interval", build_intervals, intervals_to_list),
     "node_in_tree": Kind("TreeNode", "TreeNode", None, None),   # resolved by child.py
     "node_val": Kind("TreeNode", "TreeNode", None, node_val),
+    "quad_tree": Kind("QuadNode", "Node", None, quad_tree_to_list, quad_tree_nodes),
+    "mountain_array": Kind("MountainArray", "MountainArray", build_mountain_array, None),
 }
 ARG_KINDS = {k for k, v in KINDS.items() if v.build is not None} | {"node_in_tree"}
 RETURN_KINDS = {k for k, v in KINDS.items() if v.back is not None}
